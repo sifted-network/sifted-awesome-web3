@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-11-26"
 date: "2026-11-26"
 source: "Cointelegraph"
-count: 13
+count: 10
 ---
 
 # Cointelegraph - 2026-11-26
 
-13 items collected.
+10 items collected.
 
 ---
 
@@ -128,41 +128,5 @@ A vote on Kyrgyzstan could make an exchange’s home country the deciding factor
 Nasdaq’s Roland Chai backed exploring common EU rules for tokenized securities and said its Swedish subsidiary had applied for a DLT license.
 
 📖 [Read original article](https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 11. 7 bizarre things crypto whales spent a fortune on
-
-**Author:** Cointelegraph by Christina Comben  
-**Published:** 11/26/2026, 1:30:00 PM  
-**Categories:** Magazine  
-
-The crypto rich have spent their fortunes on everything from dinosaur skeletons to rotting fruit, with some purchases defying belief.
-
-📖 [Read original article](https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 12. Vitalik Buterin calls for verifiable chips as hardware wallet threats evolve
-
-**Author:** Cointelegraph by Ezra Reguerra  
-**Published:** 11/26/2026, 12:13:59 PM  
-**Categories:** Latest News  
-
-Buterin warned that future attacks could use lookalike chips with hidden malicious functions, making hardware tampering harder to detect.
-
-📖 [Read original article](https://cointelegraph.com/news/vitalik-buterin-verifiable-chips-hardware-wallet-threats-evolve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 13. Standard Chartered’s Zodia Custody suffers data breach
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 11/26/2026, 11:37:06 AM  
-**Categories:** Latest News  
-
-Zodia Custody’s CEO said the breach exposed names and email addresses of some clients and employees and was detected by the company Monday.
-
-📖 [Read original article](https://cointelegraph.com/news/standard-chartered-zodia-suffers-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
