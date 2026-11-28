@@ -2,12 +2,12 @@
 title: "CoinDesk - 2026-11-26"
 date: "2026-11-26"
 source: "CoinDesk"
-count: 12
+count: 9
 ---
 
 # CoinDesk - 2026-11-26
 
-12 items collected.
+9 items collected.
 
 ---
 
@@ -116,41 +116,5 @@ Bitcoin is holding near $60,800 after rebounding from Wednesday's $57,500 low, w
 U.S. export controls have halted Nvidia server shipments to four Southeast Asian countries and put billions in data centre financing under review.
 
 📖 [Read original article](https://www.coindesk.com/markets/2026/11/26/nvidia-shipment-freeze-and-u-s-chip-curbs-put-ai-stocks-under-pressure)
-
----
-
-## 10. New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
-
-**Author:** Olivier Acuna  
-**Published:** 11/26/2026, 10:40:33 AM  
-**Categories:** Policy, Fraud, Crime, News  
-
-AWS Mining and NovaTech founders Cynthia and Eddie Petion were ordered to pay $1.37 billion after defrauding hundreds of thousands of people, including 11,000 New Yorkers.
-
-📖 [Read original article](https://www.coindesk.com/policy/2026/11/26/new-york-attorney-general-wins-usd1-4-billion-ruling-against-founders-of-crypto-trading-firm-novatech)
-
----
-
-## 11. $7 billion of bitcoin options expire Friday, and the biggest bets look starkly different from October
-
-**Author:** Omkar Godbole  
-**Published:** 11/26/2026, 8:01:33 AM  
-**Categories:** Markets, Bitcoin News, News  
-
-Bitcoin options positioning has flipped bearish ahead of Friday’s $7 billion expiry, with traders piling into downside protection as volatility rises.
-
-📖 [Read original article](https://www.coindesk.com/markets/2026/11/26/usd7-billion-of-bitcoin-options-expire-friday-and-the-biggest-bets-look-starkly-different-from-october)
-
----
-
-## 12. Zcash developers want to phase out older privacy system as a precaution against future attacks
-
-**Author:** Shaurya Malwa  
-**Published:** 11/26/2026, 7:09:25 AM  
-**Categories:** Tech, News  
-
-Zakura is pushing to stop new payments into Sapling sooner, citing the possibility that AI-assisted discoveries could weaken the math protecting it.
-
-📖 [Read original article](https://www.coindesk.com/tech/2026/11/26/zcash-developers-want-users-to-move-usd300-million-out-of-an-older-privacy-system)
 
 ---
