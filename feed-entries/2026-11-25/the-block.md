@@ -2,12 +2,12 @@
 title: "The Block - 2026-11-25"
 date: "2026-11-25"
 source: "The Block"
-count: 3
+count: 2
 ---
 
 # The Block - 2026-11-25
 
-3 items collected.
+2 items collected.
 
 ---
 
@@ -32,17 +32,5 @@ Sens. Warren and Van Hollen sent two letters to SEC Chair Atkins demanding he re
 Braiins warns that an attacker is redirecting miners' compute power to steal bitcoin mining rewards.
 
 📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723)
-
----
-
-## 3. Fidelity files for spot Chainlink ETF with planned Nasdaq listing
-
-**Author:** Yogita Khatri  
-**Published:** 11/25/2026, 7:32:42 PM  
-**Categories:** Companies, Deals, Finance firms, Institutional Investors, Markets, Organizations, Private equity, Investment Firms, News  
-
-Fidelity has filed with the U.S. Securities and Exchange Commission to launch a spot Chainlink exchange-traded fund.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-11-25-fidelity-chainlink-etf-nasdaq-listing-446735)
 
 ---
