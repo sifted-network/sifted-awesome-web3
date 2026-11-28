@@ -2,12 +2,12 @@
 title: "The Block - 2026-11-26"
 date: "2026-11-26"
 source: "The Block"
-count: 10
+count: 9
 ---
 
 # The Block - 2026-11-26
 
-10 items collected.
+9 items collected.
 
 ---
 
@@ -116,17 +116,5 @@ Galaxy now treats a daily close below $58,525, the June 30 closing low, as the s
 The current 119th Congress is expected to adjourn in the coming weeks, leaving little time for full passage before the session ends.
 
 📖 [Read original article](https://www.theblock.co/news/regulation/2026-11-25-house-committee-advances-strategic-bitcoin-reserve-bill-446778)
-
----
-
-## 10. LayerZero adds Samsung Card, Kakao Pay, ZAN as validators for upcoming Zero blockchain
-
-**Author:** Danny Park  
-**Published:** 11/26/2026, 2:22:43 AM  
-**Categories:** Companies, Crypto Ecosystems, News  
-
-Zero uses ZK proofs to separate execution from verification, removing a layer of redundancy by leaving validators to only verify the proofs.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-11-25-layerzero-kakaopay-samsung-446770)
 
 ---
