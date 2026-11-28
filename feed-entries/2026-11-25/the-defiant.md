@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-11-25"
 date: "2026-11-25"
 source: "The Defiant"
-count: 36
+count: 25
 ---
 
 # The Defiant - 2026-11-25
 
-36 items collected.
+25 items collected.
 
 ---
 
@@ -308,137 +308,5 @@ Bloomberg says the pending financing would pay for GPUs at a Georgia data center
 The pool operator says unencrypted connections let an impostor divert miners' work, and urges operators to secure primary and backup pool links.
 
 📖 [Read original article](https://thedefiant.io/news/security/braiins-says-attacker-hijacked-hashrate-at-1-000-sites)
-
----
-
-## 26. Base Drives Morpho Blue’s 66% Monthly Fee Increase
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 5:28:03 PM  
-**Categories:** -  
-
-Base accounted for 83% of the increase in a metric combining borrower interest and liquidation bonuses—not Morpho’s own revenue.
-
-📖 [Read original article](https://thedefiant.io/news/defi/base-drives-morpho-blue-s-66-monthly-fee-increase)
-
----
-
-## 27. Bitway's BTW Rallies Nearly 84% as Bitcoin Drops 7%
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 5:13:44 PM  
-**Categories:** -  
-
-CoinGecko reports $6.49 million in daily trading against a $1.35 billion circulating valuation, while the rebound has yet to erase BTW's 30-day loss.
-
-📖 [Read original article](https://thedefiant.io/news/tokens/bitway-s-btw-rallies-nearly-84-as-bitcoin-drops-7)
-
----
-
-## 28. FCC Conditionally Approves SpaceX's Million-Satellite AI Plan
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 5:13:13 PM  
-**Categories:** -  
-
-The conditional Starmind grant covers backup radio links, requires more safety information for higher orbits and sets a 2040 deployment deadline.
-
-📖 [Read original article](https://thedefiant.io/frontier/infrastructure/fcc-conditionally-approves-spacex-s-million-satellite-ai-plan)
-
----
-
-## 29. How Anthropic's Tokens Traded Through Their First Sessions and Weekend
-
-**Author:** RedStone  
-**Published:** 11/25/2026, 4:24:44 PM  
-**Categories:** -  
-
-Anthropic's eight tokens tracked Nasdaq within about 1% at every close in their first three sessions. Underneath, the price was set on a perpetual that traded 24 times their combined volume, and the first weekend left two order books for the same share about 0.6% apart.
-
-📖 [Read original article](https://thedefiant.io/news/research-and-opinion/how-anthropic-s-tokens-traded-through-their-first-sessions-and-weekend)
-
----
-
-## 30. stUSDS Seller Accepts Roughly 11% Discount on Curve
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 4:05:38 PM  
-**Categories:** -  
-
-Sky.money displayed $0 withdrawal liquidity, while a posted CoW Swap orderbook snapshot showed a gap between sellers’ asking prices and buyers’ bids.
-
-📖 [Read original article](https://thedefiant.io/news/defi/stusds-seller-accepts-roughly-11-discount-on-curve)
-
----
-
-## 31. Coinbase Wallet Adds USDC Paycheck Deposits on Base
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 3:22:48 PM  
-**Categories:** -  
-
-The US rollout converts incoming dollars one-for-one into USDC. Users must pass identity checks, and the resulting crypto balance is not an insured bank deposit.
-
-📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/coinbase-wallet-adds-usdc-paycheck-deposits-on-base)
-
----
-
-## 32. Nasdaq 100 Tests Bear-Market Line as Chip Shares Slide
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 3:12:36 PM  
-**Categories:** -  
-
-The index was back above the 20% drawdown line by 10:01 a.m. ET, while earlier readings showed sharp daily losses in Nvidia and semiconductor shares.
-
-📖 [Read original article](https://thedefiant.io/frontier/markets/nasdaq-100-tests-bear-market-line-as-chip-shares-slide)
-
----
-
-## 33. US Growth Revised to 4.3% Ahead of Fed Rate Decision
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 2:54:35 PM  
-**Categories:** -  
-
-Stronger investment and consumer spending drove the GDP upgrade as core PCE inflation topped forecasts ahead of the Fed’s Dec. 8–9 meeting.
-
-📖 [Read original article](https://thedefiant.io/news/markets/us-growth-revised-to-4-3-ahead-of-fed-rate-decision)
-
----
-
-## 34. US PCE Inflation Hits 3.8%; Core Exceeds Forecast
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 1:47:07 PM  
-**Categories:** -  
-
-Core inflation reached 3.3%, above the 3.2% consensus, ahead of a December Fed meeting for which markets already favored a rate increase.
-
-📖 [Read original article](https://thedefiant.io/news/markets/us-pce-inflation-hits-3-8-core-exceeds-forecast)
-
----
-
-## 35. LayerZero's ZRO Falls 27%, More Than Wormhole or Axelar
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 1:25:35 PM  
-**Categories:** -  
-
-W and AXL fell less over the same week, while BTC and ETH lost about 8%. Newly opened Zero staking offers holders no early exit.
-
-📖 [Read original article](https://thedefiant.io/news/markets/layerzero-s-zro-falls-27-more-than-wormhole-or-axelar)
-
----
-
-## 36. Bit Digital Sells 29,825 ETH to Halve Galaxy Debt
-
-**Author:** The Defiant  
-**Published:** 11/25/2026, 1:13:23 PM  
-**Categories:** -  
-
-The company retains about 134,532 ETH and equivalents, including liquid-staking tokens pledged against its remaining $50 million Galaxy loan.
-
-📖 [Read original article](https://thedefiant.io/news/cefi/bit-digital-sells-29-825-eth-to-halve-galaxy-debt)
 
 ---
