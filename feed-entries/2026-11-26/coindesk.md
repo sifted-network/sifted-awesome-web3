@@ -2,12 +2,12 @@
 title: "CoinDesk - 2026-11-26"
 date: "2026-11-26"
 source: "CoinDesk"
-count: 9
+count: 7
 ---
 
 # CoinDesk - 2026-11-26
 
-9 items collected.
+7 items collected.
 
 ---
 
@@ -92,29 +92,5 @@ Your day-ahead look for Nov. 26, 2026
 The firm previously estimated it handled 4% of global crypto exchange trading volume and raised $17 million after the FTX collapse.
 
 📖 [Read original article](https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources)
-
----
-
-## 8. Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
-
-**Author:** Oliver Knight,Omkar Godbole  
-**Published:** 11/26/2026, 11:17:22 AM  
-**Categories:** Markets, Crypto Markets Today, News  
-
-Bitcoin is holding near $60,800 after rebounding from Wednesday's $57,500 low, while DeFi and infrastructure tokens are gaining nearly twice as much.
-
-📖 [Read original article](https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving)
-
----
-
-## 9. Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
-
-**Author:** James Van Straten  
-**Published:** 11/26/2026, 10:56:08 AM  
-**Categories:** Markets, Artificial Intelligence, News  
-
-U.S. export controls have halted Nvidia server shipments to four Southeast Asian countries and put billions in data centre financing under review.
-
-📖 [Read original article](https://www.coindesk.com/markets/2026/11/26/nvidia-shipment-freeze-and-u-s-chip-curbs-put-ai-stocks-under-pressure)
 
 ---
