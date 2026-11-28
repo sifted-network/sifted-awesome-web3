@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-11-25"
 date: "2026-11-25"
 source: "Decrypt"
-count: 12
+count: 11
 ---
 
 # Decrypt - 2026-11-25
 
-12 items collected.
+11 items collected.
 
 ---
 
@@ -140,17 +140,5 @@ Bitcoin fell below $58,000 as stronger U.S. growth, accelerating inflation and p
 The law taxes crypto profits at 18% plus a 5% military levy, cuts the rate for older holdings and puts stablecoins under the central bank.
 
 📖 [Read original article](https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027)
-
----
-
-## 12. Morning Minute: Ethereum Focuses on Security As AI Threats Rise
-
-**Author:** Tyler Warner  
-**Published:** 11/25/2026, 1:41:38 PM  
-**Categories:** , , Opinion  
-
-The Ethereum Foundation pulls its quantum-resistance deadline forward to end 2028, as AI labs say their next models are too dangerous.
-
-📖 [Read original article](https://decrypt.co/383945/morning-minute-ethereum-focuses-on-security-as-ai-threats-rise)
 
 ---
