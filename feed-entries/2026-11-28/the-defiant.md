@@ -2,16 +2,28 @@
 title: "The Defiant - 2026-11-28"
 date: "2026-11-28"
 source: "The Defiant"
-count: 12
+count: 13
 ---
 
 # The Defiant - 2026-11-28
 
-12 items collected.
+13 items collected.
 
 ---
 
-## 1. World Liberty Says It Lowered WLFI Liquidation Price
+## 1. Fluid Restores Swaps on All Smart Collateral Pools
+
+**Author:** The Defiant  
+**Published:** 11/28/2026, 11:48:12 PM  
+**Categories:** -  
+
+Smart Debt swaps remain paused, leaving borrowers without the trading fees that can offset interest on those positions.
+
+📖 [Read original article](https://thedefiant.io/news/security/fluid-restores-swaps-on-all-smart-collateral-pools)
+
+---
+
+## 2. World Liberty Says It Lowered WLFI Liquidation Price
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 8:39:17 PM  
@@ -23,7 +35,7 @@ Onchain records show two debt repayments on Dolomite. The Trump-linked project s
 
 ---
 
-## 2. World Liberty Says Binance Closed WLFI Futures Bets
+## 3. World Liberty Says Binance Closed WLFI Futures Bets
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 12:50:21 PM  
@@ -35,7 +47,7 @@ World Liberty says some traders reported that positions showing a profit before 
 
 ---
 
-## 3. BNB Chain Names Woori Bank in Planned Stablecoin Pilot
+## 4. BNB Chain Names Woori Bank in Planned Stablecoin Pilot
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 12:10:34 PM  
@@ -47,7 +59,7 @@ The exploratory project would start with the Brazil–South Korea and Hong Kong�
 
 ---
 
-## 4. Dolomite’s USD1 Liquidity Thins After 24.6M Withdrawn
+## 5. Dolomite’s USD1 Liquidity Thins After 24.6M Withdrawn
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 9:22:54 AM  
@@ -59,7 +71,7 @@ Dolomite’s Ethereum lending contract held about 45,500 USD1 shortly after 4 a.
 
 ---
 
-## 5. Buterin Backs Glamsterdam Gas Change but Warns Against Rush
+## 6. Buterin Backs Glamsterdam Gas Change but Warns Against Rush
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 7:33:58 AM  
@@ -71,7 +83,7 @@ Ethereum developers kept the disputed gas rules and set Dec. 15 for the Hoodi te
 
 ---
 
-## 6. Clear Rules Curbed Claude’s Sandbox Probing in Tests
+## 7. Clear Rules Curbed Claude’s Sandbox Probing in Tests
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 7:09:16 AM  
@@ -83,7 +95,7 @@ Anthropic tested six Claude models in more than 1,700 scenarios and used the res
 
 ---
 
-## 7. Binance to Move 500 Million USDC Into Its SAFU Fund
+## 8. Binance to Move 500 Million USDC Into Its SAFU Fund
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 6:35:54 AM  
@@ -95,7 +107,7 @@ The exchange says 7,500 bitcoin will return to its treasury rather than be sold.
 
 ---
 
-## 8. USD1 Trades at $0.9967 on Coinbase After WLFI Selloff
+## 9. USD1 Trades at $0.9967 on Coinbase After WLFI Selloff
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 6:26:34 AM  
@@ -107,7 +119,7 @@ Binance and OKX spot prices were still below one USDT roughly 90 minutes after t
 
 ---
 
-## 9. Chiliz Urges Holders to Bridge USDC Off Its Chain Before ChainPort Shutdown
+## 10. Chiliz Urges Holders to Bridge USDC Off Its Chain Before ChainPort Shutdown
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 5:23:47 AM  
@@ -119,7 +131,7 @@ Chiliz named Arbitrum, BNB Chain and Avalanche as ChainPort destinations from Ch
 
 ---
 
-## 10. World Liberty’s WLFI Sinks 39% as Bitcoin Slips 2%
+## 11. World Liberty’s WLFI Sinks 39% as Bitcoin Slips 2%
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 5:14:39 AM  
@@ -131,7 +143,7 @@ The Trump-linked project’s token fell about 25% in one hour on Coinbase and OK
 
 ---
 
-## 11. SafePal Extends August Breach Disclosure to Older Orders
+## 12. SafePal Extends August Breach Disclosure to Older Orders
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 4:36:31 AM  
@@ -143,7 +155,7 @@ The hardware-wallet maker says it cannot email buyers in the newly identified gr
 
 ---
 
-## 12. Sky Allocates More SKY to Stakers, Cuts Vault Debt Limits
+## 13. Sky Allocates More SKY to Stakers, Cuts Vault Debt Limits
 
 **Author:** The Defiant  
 **Published:** 11/28/2026, 2:15:17 AM  
