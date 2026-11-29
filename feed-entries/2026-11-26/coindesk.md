@@ -2,12 +2,12 @@
 title: "CoinDesk - 2026-11-26"
 date: "2026-11-26"
 source: "CoinDesk"
-count: 7
+count: 3
 ---
 
 # CoinDesk - 2026-11-26
 
-7 items collected.
+3 items collected.
 
 ---
 
@@ -44,53 +44,5 @@ More bitcoin is sitting untouched onchain as the price holds around $60,000, som
 
 
 📖 [Read original article](https://www.coindesk.com/coindesk-indices/2026/11/26/crypto-for-advisors-four-questions-to-ask-before-trusting-a-crypto-exchange)
-
----
-
-## 4. Spain gives anti-laundering unit power to freeze crypto accounts without a judge
-
-**Author:** Francisco Rodrigues  
-**Published:** 11/26/2026, 2:05:58 PM  
-**Categories:** Finance, Crypto News, News  
-
-Under existing rules, Sepblac could only suspend accounts when requested by a foreign financial intelligence unit.
-
-📖 [Read original article](https://www.coindesk.com/business/2026/11/26/spain-gives-anti-laundering-unit-power-to-freeze-crypto-accounts-without-a-judge)
-
----
-
-## 5. Standard Chartered's Zodia Custody suffers data breach, exposing client information
-
-**Author:** Olivier Acuna  
-**Published:** 11/26/2026, 12:38:51 PM  
-**Categories:** Tech, Standard chartered, Data Breaches, News  
-
-The breach exposed client and employee contact information at Standard Chartered's crypto custodian, which said no unauthorized transactions took place.
-
-📖 [Read original article](https://www.coindesk.com/tech/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information)
-
----
-
-## 6. Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
-
-**Author:** Omkar Godbole  
-**Published:** 11/26/2026, 12:14:46 PM  
-**Categories:** Crypto Daybook Americas, Crypto Daybook Americas, News  
-
-Your day-ahead look for Nov. 26, 2026
-
-📖 [Read original article](https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help)
-
----
-
-## 7. Hong Kong-based crypto trading firm Auros is winding down operations
-
-**Author:** Ian Allison,Omkar Godbole,Shaurya Malwa  
-**Published:** 11/26/2026, 11:27:50 AM  
-**Categories:** Markets, News  
-
-The firm previously estimated it handled 4% of global crypto exchange trading volume and raised $17 million after the FTX collapse.
-
-📖 [Read original article](https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources)
 
 ---
