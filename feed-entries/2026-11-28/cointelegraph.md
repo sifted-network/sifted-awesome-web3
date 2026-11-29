@@ -2,28 +2,16 @@
 title: "Cointelegraph - 2026-11-28"
 date: "2026-11-28"
 source: "Cointelegraph"
-count: 4
+count: 3
 ---
 
 # Cointelegraph - 2026-11-28
 
-4 items collected.
+3 items collected.
 
 ---
 
-## 1. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Michael Millard  
-**Published:** 11/28/2026, 1:55:00 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 2. Justin Sun calls for Trump family-linked WLFI token to be delisted
+## 1. Justin Sun calls for Trump family-linked WLFI token to be delisted
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 11/28/2026, 1:28:00 PM  
@@ -35,7 +23,7 @@ Sun also urged exchanges to issue warnings, restrict deposits and require disclo
 
 ---
 
-## 3. ASEAN+3 agrees on initiative to explore crypto payments cooperation
+## 2. ASEAN+3 agrees on initiative to explore crypto payments cooperation
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 11/28/2026, 10:31:00 AM  
@@ -47,7 +35,7 @@ A working group will examine enhancing connectivity between domestic digital pay
 
 ---
 
-## 4. Binance plans Asia hub in Bhutan, receives preliminary approval
+## 3. Binance plans Asia hub in Bhutan, receives preliminary approval
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 11/28/2026, 7:43:00 AM  
