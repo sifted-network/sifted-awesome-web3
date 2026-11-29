@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-11-26"
 date: "2026-11-26"
 source: "The Defiant"
-count: 34
+count: 33
 ---
 
 # The Defiant - 2026-11-26
 
-34 items collected.
+33 items collected.
 
 ---
 
@@ -404,17 +404,5 @@ About 376,530 ZEC remained in the legacy privacy pool on Thursday. The proposed 
 A Nov. 23 vote expanded the community staking committee's powers, but recovery beyond an operator's collateral can still depend on future rewards or bond top-ups.
 
 📖 [Read original article](https://thedefiant.io/news/defi/lido-widens-operator-penalties-after-slashing-exposed-gap)
-
----
-
-## 34. Tempo's Native Multisig Goes Live on Testnet
-
-**Author:** The Defiant  
-**Published:** 11/26/2026, 1:09:41 AM  
-**Categories:** -  
-
-Configurable accounts add approval thresholds and key changes without moving funds. Mainnet activation is scheduled for Dec. 8, and adding signers to existing accounts is optional.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/tempo-s-native-multisig-goes-live-on-testnet)
 
 ---
