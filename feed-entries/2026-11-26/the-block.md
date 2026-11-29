@@ -2,12 +2,12 @@
 title: "The Block - 2026-11-26"
 date: "2026-11-26"
 source: "The Block"
-count: 9
+count: 8
 ---
 
 # The Block - 2026-11-26
 
-9 items collected.
+8 items collected.
 
 ---
 
@@ -104,17 +104,5 @@ In today's newsletter, Fidelity files for spot Chainlink ETF; Musk's X wins ruli
 Galaxy now treats a daily close below $58,525, the June 30 closing low, as the start of a move toward a materially lower low.
 
 📖 [Read original article](https://www.theblock.co/news/markets/2026-11-26-galaxy-walks-back-bitcoin-bottom-call-446786)
-
----
-
-## 9. House Committee advances Strategic Bitcoin Reserve bill with narrow path to passage
-
-**Author:** Danny Park  
-**Published:** 11/26/2026, 3:03:01 AM  
-**Categories:** Policy, Regulation, News  
-
-The current 119th Congress is expected to adjourn in the coming weeks, leaving little time for full passage before the session ends.
-
-📖 [Read original article](https://www.theblock.co/news/regulation/2026-11-25-house-committee-advances-strategic-bitcoin-reserve-bill-446778)
 
 ---
