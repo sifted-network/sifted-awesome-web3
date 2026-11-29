@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-11-26"
 date: "2026-11-26"
 source: "Cointelegraph"
-count: 10
+count: 6
 ---
 
 # Cointelegraph - 2026-11-26
 
-10 items collected.
+6 items collected.
 
 ---
 
@@ -80,53 +80,5 @@ Japan’s financial regulator is exploring measures to curb illicit finance risk
 A new decree would allow Spain’s financial intelligence unit to suspend crypto accounts, with firms facing fines for noncompliance.
 
 📖 [Read original article](https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 7. Crypto on notice as hawkish Fed risks December ‘meltdown’
-
-**Author:** Cointelegraph by William Suberg  
-**Published:** 11/26/2026, 5:39:53 PM  
-**Categories:** Markets  
-
-Economist Robin Brooks warned of dire consequences for stocks if the Federal Reserve fails to deliver dovish cues before the FOMC blackout period.
-
-📖 [Read original article](https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 8. BIS chief Pablo Hernández de Cos set to become next ECB president: FT
-
-**Author:** Cointelegraph by Nate Kostar  
-**Published:** 11/26/2026, 4:40:44 PM  
-**Categories:** Latest News  
-
-The Spanish economist has questioned the viability of stablecoins for widespread payments while backing the development of a digital euro.
-
-📖 [Read original article](https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 9. How EU brokers could lose access to Kyrgyz crypto exchanges
-
-**Author:** Cointelegraph by Adrian Zmudzinski  
-**Published:** 11/26/2026, 3:45:07 PM  
-**Categories:** Latest News  
-
-A vote on Kyrgyzstan could make an exchange’s home country the deciding factor in whether a European broker can use it to settle a trade.
-
-📖 [Read original article](https://cointelegraph.com/news/how-eu-brokers-could-lose-access-to-kyrgyz-crypto-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 10. Nasdaq exec pushes for common EU rules on tokenized securities
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 11/26/2026, 1:47:56 PM  
-**Categories:** Latest News  
-
-Nasdaq’s Roland Chai backed exploring common EU rules for tokenized securities and said its Swedish subsidiary had applied for a DLT license.
-
-📖 [Read original article](https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
