@@ -2,12 +2,12 @@
 title: "The Block - 2026-11-27"
 date: "2026-11-27"
 source: "The Block"
-count: 7
+count: 5
 ---
 
 # The Block - 2026-11-27
 
-7 items collected.
+5 items collected.
 
 ---
 
@@ -68,29 +68,5 @@ Japan’s central bank warned that stablecoins and tokenized deposits need safeg
 Developers also discussed whether post-quantum readiness should trump other proposals set for the subsequent Ethereum upgrade, Hegotá.
 
 📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051)
-
----
-
-## 6. China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation
-
-**Author:** Timmy Shen  
-**Published:** 11/27/2026, 4:18:40 AM  
-**Categories:** Policy, Regulation, News  
-
-The decision comes after the group met in May in Uzbekistan and identified cross-border digital payments as a new area of cooperation.
-
-📖 [Read original article](https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029)
-
----
-
-## 7. JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more
-
-**Author:** Yogita Khatri  
-**Published:** 11/27/2026, 2:20:00 AM  
-**Categories:** News  
-
-In today's newsletter, JPMorgan flags bitcoin 'capitulation' as Strategy's NAV multiple sinks; Democrats step up opposition to SEC's crypto plans; and more.
-
-📖 [Read original article](https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025)
 
 ---
