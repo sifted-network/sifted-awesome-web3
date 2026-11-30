@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-11-27"
 date: "2026-11-27"
 source: "Cointelegraph"
-count: 16
+count: 12
 ---
 
 # Cointelegraph - 2026-11-27
 
-16 items collected.
+12 items collected.
 
 ---
 
@@ -152,53 +152,5 @@ ESMA’s new MiCA register will replace manual reporting and introduce automated
 The judgment follows an August 2025 default ruling against the founders over a Ponzi scheme that targeted Haitian and other immigrant communities.
 
 📖 [Read original article](https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 13. Japan’s crypto security group taps SEAL to speed up hack response
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 11/27/2026, 5:22:36 AM  
-**Categories:** Latest News  
-
-The partnership comes weeks after a third-party data breach exposed hundreds of thousands of customer email addresses belonging to two Japanese crypto exchanges.
-
-📖 [Read original article](https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 14. Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 11/27/2026, 4:47:36 AM  
-**Categories:** Latest News  
-
-Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts.
-
-📖 [Read original article](https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 15. AI is driving a flood of crypto bug reports. Now it’s helping sort them
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 11/27/2026, 1:47:38 AM  
-**Categories:** Latest News  
-
-Bug bounty platform HackerOne said it’s increasing its triage throughput with AI agents after a record quarter of reports in the third quarter.
-
-📖 [Read original article](https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 16. Privacy coins face diverging fortunes as KuCoin moves to drop Monero
-
-**Author:** Cointelegraph by Isabelle Castro  
-**Published:** 11/27/2026, 12:35:39 AM  
-**Categories:** Latest News  
-
-As KuCoin joins exchanges dropping Monero ahead of new EU restrictions, Grayscale argues that Zcash’s privacy design sets it apart.
-
-📖 [Read original article](https://cointelegraph.com/news/privacy-coins-kucoin-drop-monero-grayscale-zcash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
