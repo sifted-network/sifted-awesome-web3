@@ -2,12 +2,12 @@
 title: "CoinDesk - 2026-11-27"
 date: "2026-11-27"
 source: "CoinDesk"
-count: 13
+count: 10
 ---
 
 # CoinDesk - 2026-11-27
 
-13 items collected.
+10 items collected.
 
 ---
 
@@ -128,41 +128,5 @@ U.S. equity futures extended Wednesday’s rebound after markets closed for Than
 Monero (XMR) crashed over 11% on Thursday, its biggest drop since early June. Back-to-back exchange delistings seem to have catalyzed the price slide.
 
 📖 [Read original article](https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why)
-
----
-
-## 11. Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
-
-**Author:** Shaurya Malwa  
-**Published:** 11/27/2026, 5:06:32 AM  
-**Categories:** Markets, News  
-
-The vaults that would hold lenders' money are on track to switch on Dec. 9. The loan system that draws from them still needs one more validator to start its own two-week clock.
-
-📖 [Read original article](https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins)
-
----
-
-## 12. Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
-
-**Author:** Omkar Godbole,AI Boost  
-**Published:** 11/27/2026, 4:45:47 AM  
-**Categories:** Markets, Binance, News  
-
-Binance says it has fully lifted withdrawal suspensions imposed after October’s $6.3 billion hack, though a small number of networks remain paused for unrelated maintenance.
-
-📖 [Read original article](https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack)
-
----
-
-## 13. Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
-
-**Author:** Shaurya Malwa  
-**Published:** 11/27/2026, 4:29:47 AM  
-**Categories:** Tech, News  
-
-Developers have agreed to keep the planned storage charges despite concerns about some existing smart contracts, ending seven weeks of delays to the next major test.
-
-📖 [Read original article](https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know)
 
 ---
