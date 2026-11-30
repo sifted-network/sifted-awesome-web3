@@ -2,16 +2,16 @@
 title: "Cointelegraph - 2026-11-29"
 date: "2026-11-29"
 source: "Cointelegraph"
-count: 6
+count: 5
 ---
 
 # Cointelegraph - 2026-11-29
 
-6 items collected.
+5 items collected.
 
 ---
 
-## 1. Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest
+## 1. Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
 
 **Author:** Cointelegraph by Andrew Fenton  
 **Published:** 11/29/2026, 11:10:47 PM  
@@ -23,19 +23,7 @@ Rumors that AI models are on the verge of breaking Lattice or RSA cryptography r
 
 ---
 
-## 2. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Michael Millard  
-**Published:** 11/29/2026, 1:22:00 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 3. Crypto ATM kiosks face potential January deadline in Massachusetts: Report
+## 2. Crypto ATM kiosks face potential January deadline in Massachusetts: Report
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 11/29/2026, 1:18:00 PM  
@@ -47,7 +35,7 @@ States and municipalities have been cracking down on crypto ATM operators in res
 
 ---
 
-## 4. AI agents can already move money — who is accountable when they get it wrong?
+## 3. AI agents can already move money — who is accountable when they get it wrong?
 
 **Author:** Cointelegraph by Paul Boots  
 **Published:** 11/29/2026, 11:30:00 AM  
@@ -59,7 +47,7 @@ As AI agents take on more financial decisions, firms need safeguards to ensure h
 
 ---
 
-## 5. Pots Money IBS exploit drains $5.71M in USDT on BNB Chain
+## 4. Pots Money IBS exploit drains $5.71M in USDT on BNB Chain
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 11/29/2026, 10:38:00 AM  
@@ -71,7 +59,7 @@ PeckShieldAlert said the stolen funds remained in an identified wallet while IBS
 
 ---
 
-## 6. Musk says Google is interested in renting more computing capacity from SpaceX
+## 5. Musk says Google is interested in renting more computing capacity from SpaceX
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 11/29/2026, 7:55:00 AM  
