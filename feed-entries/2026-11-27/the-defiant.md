@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-11-27"
 date: "2026-11-27"
 source: "The Defiant"
-count: 30
+count: 28
 ---
 
 # The Defiant - 2026-11-27
 
-30 items collected.
+28 items collected.
 
 ---
 
@@ -344,29 +344,5 @@ The State Council called for a bigger role for state-backed funds in stabilizing
 Average daily pack volume in the 30 days through Nov. 26 was 31% below the pace before the eight-day October surge.
 
 📖 [Read original article](https://thedefiant.io/news/nfts-and-web3/collector-crypt-pack-volume-drops-46-after-october-peak)
-
----
-
-## 29. Bluefin to Shut Down Perpetual Futures on Sui Dec. 4
-
-**Author:** The Defiant  
-**Published:** 11/27/2026, 3:02:07 AM  
-**Categories:** -  
-
-Bluefin told traders to close positions before 4 p.m. ET. Aftermath Finance and DipCoin each handled more Sui perps volume than Bluefin in DefiLlama’s 30-day snapshot.
-
-📖 [Read original article](https://thedefiant.io/news/defi/bluefin-to-shut-down-perpetual-futures-on-sui-dec-4)
-
----
-
-## 30. OpenAI Says Its $1.2 Million Audit Found 948 Linux Flaws
-
-**Author:** The Defiant  
-**Published:** 11/27/2026, 2:10:07 AM  
-**Categories:** -  
-
-OpenAI sent maintainers 304 findings it classified as critical. Its upstream tally tracked fixes already in the kernel, not how many of its proposed patches were accepted.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/openai-says-its-1-2-million-audit-found-948-linux-flaws)
 
 ---
