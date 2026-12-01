@@ -2,16 +2,64 @@
 title: "The Block - 2026-11-30"
 date: "2026-11-30"
 source: "The Block"
-count: 7
+count: 11
 ---
 
 # The Block - 2026-11-30
 
-7 items collected.
+11 items collected.
 
 ---
 
-## 1. Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool
+## 1. CFTC nominees clear Senate Committee as prediction markets, staffing take center stage
+
+**Author:** Sarah Wynn  
+**Published:** 11/30/2026, 11:50:40 PM  
+**Categories:** Policy, Regulation, U.S. Policymaking, CFTC, Senate Agriculture Committee, News  
+
+The Senate Agriculture Committee took one step closer to confirming President Donald Trump's picks to lead the CFTC.
+
+📖 [Read original article](https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148)
+
+---
+
+## 2. Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide
+
+**Author:** Jason Shubnell  
+**Published:** 11/30/2026, 10:02:28 PM  
+**Categories:** Companies, Markets, People, Policy, Donald Trump, News  
+
+Trump Media repurchased $883.5M in convertible notes with cash and about $450M in bitcoin-backed financing, leaving none outstanding.
+
+📖 [Read original article](https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153)
+
+---
+
+## 3. Crypto mining and AI-related stocks surge as bitcoin trades below $60,000
+
+**Author:** Jason Shubnell  
+**Published:** 11/30/2026, 7:30:11 PM  
+**Categories:** Companies, Crypto Ecosystems, Crypto Infrastructure, Equities, Infrastructure, Market Updates, Markets, Public Equities, Crypto Treasuries, Equity Movers, Mining, News  
+
+Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010.
+
+📖 [Read original article](https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135)
+
+---
+
+## 4. TD Cowen expects Democrats to investigate World Liberty Financial after token plunge
+
+**Author:** Yogita Khatri  
+**Published:** 11/30/2026, 6:03:17 PM  
+**Categories:** Companies, Crypto Ecosystems, DeFi, Equities, Markets, People, Policy, Regulation, Analyst Reports, Donald Trump, exclusive, World Liberty Financial, News  
+
+"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty," said Jaret Seiberg of TD Cowen.
+
+📖 [Read original article](https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119)
+
+---
+
+## 5. Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool
 
 **Author:** Kyle Baird  
 **Published:** 11/30/2026, 4:30:24 PM  
@@ -23,7 +71,7 @@ Settlement is expected this week, and the acquired tokens start unlocking in Sep
 
 ---
 
-## 2. DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks
+## 6. DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks
 
 **Author:** Jason Shubnell  
 **Published:** 11/30/2026, 3:50:02 PM  
@@ -35,7 +83,7 @@ DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD
 
 ---
 
-## 3. Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift
+## 7. Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift
 
 **Author:** Brian Danga  
 **Published:** 11/30/2026, 2:47:51 PM  
@@ -47,7 +95,7 @@ Bitmine now holds 4.98% of Ethereum's supply after adding 7,640 ETH, bringing co
 
 ---
 
-## 4. Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum
+## 8. Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum
 
 **Author:** James Hunt  
 **Published:** 11/30/2026, 2:18:05 PM  
@@ -59,7 +107,7 @@ Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does
 
 ---
 
-## 5. Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions
+## 9. Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions
 
 **Author:** James Hunt  
 **Published:** 11/30/2026, 1:09:38 PM  
@@ -71,7 +119,7 @@ Strategy's total holdings account for more than 4% of bitcoin's supply cap, with
 
 ---
 
-## 6. DeFi Basics
+## 10. DeFi Basics
 
 **Author:** The Block Research  
 **Published:** 11/30/2026, 12:48:17 PM  
@@ -83,7 +131,7 @@ DeFi 101 explains what DeFi is and how decentralized finance replaces intermedia
 
 ---
 
-## 7. LayerZero developing hash-based prover to add second post-quantum path
+## 11. LayerZero developing hash-based prover to add second post-quantum path
 
 **Author:** Danny Park  
 **Published:** 11/30/2026, 9:28:48 AM  
