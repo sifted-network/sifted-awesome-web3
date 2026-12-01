@@ -2,16 +2,64 @@
 title: "CoinDesk - 2026-11-30"
 date: "2026-11-30"
 source: "CoinDesk"
-count: 13
+count: 17
 ---
 
 # CoinDesk - 2026-11-30
 
-13 items collected.
+17 items collected.
 
 ---
 
-## 1. Quantum-resistant signatures for bitcoin wallets proposed by Localhost
+## 1. Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences
+
+**Author:** Aoyon Ashraf  
+**Published:** 11/30/2026, 11:29:27 PM  
+**Categories:** Tech, Top Stories, Breaking News, News  
+
+The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today.
+
+📖 [Read original article](https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences)
+
+---
+
+## 2. U.S. Senate committee advances CFTC nominees to final vote
+
+**Author:** Jesse Hamilton  
+**Published:** 11/30/2026, 11:14:31 PM  
+**Categories:** Policy, CFTC, News  
+
+The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions.
+
+📖 [Read original article](https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote)
+
+---
+
+## 3. Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe
+
+**Author:** Jamie Crawley,Shaurya Malwa,AI Boost  
+**Published:** 11/30/2026, 8:38:01 PM  
+**Categories:** Tech, Artificial Intelligence, quantum computing, Bitcoin News, News  
+
+A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.
+
+📖 [Read original article](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe)
+
+---
+
+## 4. AI shopping agents reached half of Black Friday merchants but handled under 1% of orders
+
+**Author:** Francisco Rodrigues,AI Boost  
+**Published:** 11/30/2026, 7:09:31 PM  
+**Categories:** Finance, Stablecoins, Artificial Intelligence, News  
+
+Agent orders are growing fast, but remain a sliver of commerce: Forter saw 115× year-over-year growth, while agents made 68.3 million blockchain payments worth $3.7 million in Q3.
+
+📖 [Read original article](https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders)
+
+---
+
+## 5. Quantum-resistant signatures for bitcoin wallets proposed by Localhost
 
 **Author:** James Van Straten  
 **Published:** 11/30/2026, 5:02:15 PM  
@@ -23,7 +71,7 @@ Localhost Research’s NAEST proposal would let users monitor funds with their s
 
 ---
 
-## 2. Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash
+## 6. Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash
 
 **Author:** Shaurya Malwa  
 **Published:** 11/30/2026, 4:50:00 PM  
@@ -35,7 +83,7 @@ CoinDesk's analysis of onchain records shows how World Liberty remained a major 
 
 ---
 
-## 3. Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool
+## 7. Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool
 
 **Author:** Francisco Rodrigues  
 **Published:** 11/30/2026, 4:47:12 PM  
@@ -47,7 +95,7 @@ About $69 million will repay founder Rune Christensen’s stUSDS debt, which hel
 
 ---
 
-## 4. DATs are attracting activist investors. Here’s what shareholders can expect
+## 8. DATs are attracting activist investors. Here’s what shareholders can expect
 
 **Author:** Karen Ubell,Leonard Wood  
 **Published:** 11/30/2026, 3:53:47 PM  
@@ -59,7 +107,7 @@ Shareholders may increasingly expect companies to take a more proactive approach
 
 ---
 
-## 5. Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in
+## 9. Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in
 
 **Author:** Francisco Rodrigues  
 **Published:** 11/30/2026, 3:25:16 PM  
@@ -71,7 +119,7 @@ The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail custome
 
 ---
 
-## 6. Crypto powers daily payments across Latin America, frequently without users knowing
+## 10. Crypto powers daily payments across Latin America, frequently without users knowing
 
 **Author:** Olivier Acuna  
 **Published:** 11/30/2026, 3:08:11 PM  
@@ -83,7 +131,7 @@ From protecting savings against inflation to sending money home and paying abroa
 
 ---
 
-## 7. Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC
+## 11. Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC
 
 **Author:** Shaurya Malwa  
 **Published:** 11/30/2026, 1:11:34 PM  
@@ -95,7 +143,7 @@ The exchange moved the last 7,500 BTC out of its user protection fund over the w
 
 ---
 
-## 8. Strategy’s MSCI index exit may weigh on bitcoin’s price
+## 12. Strategy’s MSCI index exit may weigh on bitcoin’s price
 
 **Author:** Francisco Rodrigues,James Van Straten  
 **Published:** 11/30/2026, 12:37:47 PM  
@@ -107,19 +155,19 @@ Your day-ahead look for Nov. 30, 2026
 
 ---
 
-## 9. Live updates: Bitcoin slips to $59,000, eyeing almost a 25% loss for November
+## 13. Live updates: Bitcoin closes out November near the lows, losing nearly 25%
 
-**Author:** James Van Straten  
+**Author:** James Van Straten,Stephen Alpher  
 **Published:** 11/30/2026, 12:10:44 PM  
 **Categories:** Tech, Bitcoin News, Live News, live_news  
 
-Stocks are in recovery mode, but interest rates are back on the rise, and the dollar continues its surge, pressuring crypto.
+Stocks continue in recovery mode, the Nasdaq gaining nearly 1.5% Monday and trimming its loss for the month to less than 3%.
 
 📖 [Read original article](https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000)
 
 ---
 
-## 10. Bitcoin on course to close worst month since June 2022
+## 14. Bitcoin on course to close worst month since June 2022
 
 **Author:** Oliver Knight  
 **Published:** 11/30/2026, 11:30:00 AM  
@@ -131,7 +179,7 @@ Stocks continue to rebound from their plunge earlier in November, but crypto rem
 
 ---
 
-## 11. U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead
+## 15. U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead
 
 **Author:** Francisco Rodrigues  
 **Published:** 11/30/2026, 9:59:46 AM  
@@ -143,7 +191,7 @@ Your look at what’s coming in the week starting Nov. 30.
 
 ---
 
-## 12. Ripple's lending system wins enough votes to bring interest payments to XRP Ledger
+## 16. Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger
 
 **Author:** Shaurya Malwa  
 **Published:** 11/30/2026, 5:13:26 AM  
@@ -155,7 +203,7 @@ The upgrade lets XRP and stablecoin holders fund loans to businesses that broker
 
 ---
 
-## 13. Bitcoin drops to $59,000 as AI rebound lifts Asian stocks
+## 17. Bitcoin drops to $59,000 as AI rebound lifts Asian stocks
 
 **Author:** Shaurya Malwa  
 **Published:** 11/30/2026, 4:15:23 AM  
