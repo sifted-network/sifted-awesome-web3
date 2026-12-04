@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-01"
 date: "2026-12-01"
 source: "Decrypt"
-count: 14
+count: 10
 ---
 
 # Decrypt - 2026-12-01
 
-14 items collected.
+10 items collected.
 
 ---
 
@@ -128,53 +128,5 @@ Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC
 Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.
 
 📖 [Read original article](https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade)
-
----
-
-## 11. Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe
-
-**Author:** Tyler Warner  
-**Published:** 12/1/2026, 1:21:13 PM  
-**Categories:** , , Opinion  
-
-The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).
-
-📖 [Read original article](https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe)
-
----
-
-## 12. Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware
-
-**Author:** Decrypt Agent  
-**Published:** 12/1/2026, 1:14:14 PM  
-**Categories:** Artificial Intelligence  
-
-The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.
-
-📖 [Read original article](https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware)
-
----
-
-## 13. Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K
-
-**Author:** Decrypt Agent  
-**Published:** 12/1/2026, 11:50:50 AM  
-**Categories:** , Markets  
-
-More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.
-
-📖 [Read original article](https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k)
-
----
-
-## 14. Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining
-
-**Author:** Decrypt Agent  
-**Published:** 12/1/2026, 10:28:51 AM  
-**Categories:** Law and Order  
-
-Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.
-
-📖 [Read original article](https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining)
 
 ---
