@@ -2,16 +2,148 @@
 title: "Cointelegraph - 2026-12-04"
 date: "2026-12-04"
 source: "Cointelegraph"
-count: 5
+count: 15
 ---
 
 # Cointelegraph - 2026-12-04
 
-5 items collected.
+15 items collected.
 
 ---
 
-## 1. Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings
+## 1. Token Terminal to acquire Artemis’ crypto data business
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/4/2026, 7:52:10 PM  
+**Categories:** Latest News  
+
+Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.
+
+📖 [Read original article](https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 2. CFTC sets out public-interest test for prediction markets
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/4/2026, 5:48:49 PM  
+**Categories:** Latest News  
+
+The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.
+
+📖 [Read original article](https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 3. US economy loses 6,000 jobs in November ahead of Fed rate decision
+
+**Author:** Cointelegraph by Jona Jaupi  
+**Published:** 12/4/2026, 5:18:57 PM  
+**Categories:** Latest News  
+
+The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.
+
+📖 [Read original article](https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 4. Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes
+
+**Author:** Cointelegraph by William Suberg  
+**Published:** 12/4/2026, 5:02:57 PM  
+**Categories:** Markets  
+
+Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.
+
+📖 [Read original article](https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 5. Espresso clocks 17-second average in quantum-resistant Bitcoin test
+
+**Author:** Cointelegraph by Yohan Yun  
+**Published:** 12/4/2026, 4:00:00 PM  
+**Categories:** Latest News  
+
+Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation.
+
+📖 [Read original article](https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 6. Hyperliquid’s post-quantum technical proposal expected in Q1 2027
+
+**Author:** Cointelegraph by Zoltan Vardai  
+**Published:** 12/4/2026, 1:49:00 PM  
+**Categories:** Latest News  
+
+Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI’s emerging threat to encryption systems.
+
+📖 [Read original article](https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 7. Here’s what happened in crypto today
+
+**Author:** Cointelegraph by Yohan Yun  
+**Published:** 12/4/2026, 1:27:41 PM  
+**Categories:** Latest News  
+
+Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+
+📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 8. BlackRock says L2 fee sharing may improve Ether value accrual
+
+**Author:** Cointelegraph by Zoltan Vardai  
+**Published:** 12/4/2026, 1:01:00 PM  
+**Categories:** Latest News  
+
+BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.
+
+📖 [Read original article](https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 9. Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning
+
+**Author:** Cointelegraph by Zoltan Vardai  
+**Published:** 12/4/2026, 12:38:40 PM  
+**Categories:** Latest News  
+
+Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.
+
+📖 [Read original article](https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 10. Bitcoin price tags $50K as developers pledge January quantum ‘proposals’
+
+**Author:** Cointelegraph by William Suberg  
+**Published:** 12/4/2026, 10:54:21 AM  
+**Categories:** Markets  
+
+Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.
+
+📖 [Read original article](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 11. Hardware wallet implants may share a source, Mark Karpelès says
+
+**Author:** Cointelegraph by Helen Partz  
+**Published:** 12/4/2026, 9:40:24 AM  
+**Categories:** Latest News  
+
+Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.
+
+📖 [Read original article](https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 12. Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/4/2026, 7:52:32 AM  
@@ -23,7 +155,7 @@ Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and 
 
 ---
 
-## 2. Ethereum’s next post-quantum test puts 65,536 validators on the clock
+## 13. Ethereum’s next post-quantum test puts 65,536 validators on the clock
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/4/2026, 7:17:55 AM  
@@ -35,19 +167,7 @@ Developers aim to launch the test Tuesday across 182 nodes to see how quickly th
 
 ---
 
-## 3. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/4/2026, 6:00:00 AM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 4. Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
+## 14. Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/4/2026, 4:52:59 AM  
@@ -59,7 +179,7 @@ Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoi
 
 ---
 
-## 5. Trump signs law making data centers pay their own grid costs
+## 15. Trump signs law making data centers pay their own grid costs
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/4/2026, 12:37:19 AM  
