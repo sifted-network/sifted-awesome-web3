@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-03"
 date: "2026-12-03"
 source: "The Defiant"
-count: 76
+count: 68
 ---
 
 # The Defiant - 2026-12-03
 
-76 items collected.
+68 items collected.
 
 ---
 
@@ -824,101 +824,5 @@ Both fell more than 5% over 24 hours. CoinGlass tracked about $389 million in de
 CoinGlass tracked about $247 million in forced closures of bullish bitcoin and ether positions in one hour. Bitcoin stayed above its November low on Coinbase.
 
 📖 [Read original article](https://thedefiant.io/news/markets/bitcoin-drops-below-57-000-as-leveraged-longs-unwind)
-
----
-
-## 69. Bitcoin Slides Below $58,000 as Encryption Rumors Swirl
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:57:28 AM  
-**Categories:** -  
-
-Bitcoin fell 2.1% on Coinbase between midnight and 12:45 a.m. ET on Dec. 3. A Cloudflare warning offered no proof that AI had broken the safeguards used to sign Bitcoin transactions.
-
-📖 [Read original article](https://thedefiant.io/news/markets/bitcoin-slides-below-58-000-as-encryption-rumors-swirl)
-
----
-
-## 70. Foxconn Confirms Server Breach, Says Operations Normal
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:42:03 AM  
-**Categories:** -  
-
-WhiteArmor claims it stole 55 GB of data and demanded $15 million in bitcoin. Foxconn has not confirmed the scope of the alleged theft.
-
-📖 [Read original article](https://thedefiant.io/frontier/technology/foxconn-confirms-server-breach-says-operations-normal)
-
----
-
-## 71. Cloudflare CEO Flags RSA and Elliptic-Curve Risks
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 4:45:04 AM  
-**Categories:** -  
-
-Matthew Prince urged a move to post-quantum standards. US officials said recent AI advances posed no immediate and widespread threat to the cryptography implicated in industry disclosures, but did not name the algorithms.
-
-📖 [Read original article](https://thedefiant.io/news/security/cloudflare-ceo-flags-rsa-and-elliptic-curve-risks)
-
----
-
-## 72. Apple, Google and OpenAI Back Faster Post-Quantum Shift
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 4:19:12 AM  
-**Categories:** -  
-
-The eight companies say they are working to help governments and organizations adopt NIST standards. Their statement sets no rollout schedule.
-
-📖 [Read original article](https://thedefiant.io/frontier/technology/apple-google-and-openai-back-faster-post-quantum-shift)
-
----
-
-## 73. What the NSA’s Post-Quantum Push Means for Bitcoin
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 4:01:38 AM  
-**Categories:** -  
-
-Neither US statement named an affected algorithm. Stacks co-founder Muneeb Ali said he would put more resources into Bitcoin’s upgrade work.
-
-📖 [Read original article](https://thedefiant.io/news/security/what-the-nsa-s-post-quantum-push-means-for-bitcoin)
-
----
-
-## 74. Yuga Labs Pledges 138 Million APE as ApeChain Stays Halted
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 2:48:37 AM  
-**Categories:** -  
-
-Yuga’s CEO said the company would use its own tokens to back the APE released on Ethereum. He did not announce payouts to holders or stakers.
-
-📖 [Read original article](https://thedefiant.io/news/hacks/yuga-labs-pledges-138-million-ape-as-apechain-stays-halted)
-
----
-
-## 75. Lutnick Agrees to Public Senate Hearing on Nvidia Chips
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 1:00:50 AM  
-**Categories:** -  
-
-The Dec. 17 appearance replaces a closed-door interview. Axios reported that the full Senate Banking Committee will hear from the commerce secretary, but the questioning format is still unsettled.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/lutnick-agrees-to-public-senate-hearing-on-nvidia-chips)
-
----
-
-## 76. US Private Data Center Construction Hits Record $105.2 Billion Pace
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 12:57:19 AM  
-**Categories:** -  
-
-In October, private construction spending nearly doubled year over year for data centers but fell 10.1% for general offices.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/us-private-data-center-construction-hits-record-105-2-billion-pace)
 
 ---
