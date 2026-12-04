@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-03"
 date: "2026-12-03"
 source: "Cointelegraph"
-count: 17
+count: 15
 ---
 
 # Cointelegraph - 2026-12-03
 
-17 items collected.
+15 items collected.
 
 ---
 
@@ -188,29 +188,5 @@ Eight tech companies backed a faster rollout of US cryptography standards after 
 Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.
 
 📖 [Read original article](https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 16. Ex-White House crypto adviser leaves door open to partial CLARITY revival
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/3/2026, 5:46:06 AM  
-**Categories:** Latest News  
-
-Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.
-
-📖 [Read original article](https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 17. California becomes 14th state to sue Kalshi over sports contracts
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/3/2026, 1:41:54 AM  
-**Categories:** Latest News  
-
-California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company.
-
-📖 [Read original article](https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
