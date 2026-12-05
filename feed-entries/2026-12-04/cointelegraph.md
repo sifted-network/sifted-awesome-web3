@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-04"
 date: "2026-12-04"
 source: "Cointelegraph"
-count: 20
+count: 19
 ---
 
 # Cointelegraph - 2026-12-04
 
-20 items collected.
+19 items collected.
 
 ---
 
@@ -23,19 +23,7 @@ Buying back discounted shares could leave Metaplanet with fewer coins in its tre
 
 ---
 
-## 2. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Ana Paula Pereira  
-**Published:** 12/4/2026, 10:28:34 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 3. FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution
+## 2. FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/4/2026, 9:48:33 PM  
@@ -47,7 +35,7 @@ The US Treasury’s order restricting transfers involving MEXC will now take eff
 
 ---
 
-## 4. Binance warns Chrome flaw could expose Android users’ saved passwords
+## 3. Binance warns Chrome flaw could expose Android users’ saved passwords
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/4/2026, 9:18:52 PM  
@@ -59,7 +47,7 @@ Binance urged Android users to update their software, warning that opening a mal
 
 ---
 
-## 5. ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
+## 4. ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/4/2026, 8:39:45 PM  
@@ -71,7 +59,7 @@ Memecoin trading proved Solana could support institutional-scale activity, helpi
 
 ---
 
-## 6. Bitcoin exchange inflows reach highest level since FTX collapse
+## 5. Bitcoin exchange inflows reach highest level since FTX collapse
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/4/2026, 8:15:03 PM  
@@ -83,7 +71,7 @@ Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 
 
 ---
 
-## 7. Token Terminal to acquire Artemis’ crypto data business
+## 6. Token Terminal to acquire Artemis’ crypto data business
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/4/2026, 7:52:10 PM  
@@ -95,7 +83,7 @@ Artemis will focus on AI-powered investment research across asset classes, with 
 
 ---
 
-## 8. CFTC sets out public-interest test for prediction markets
+## 7. CFTC sets out public-interest test for prediction markets
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/4/2026, 5:48:49 PM  
@@ -107,7 +95,7 @@ The rule comes as the US Senate advances nominees who would restore bipartisan r
 
 ---
 
-## 9. US economy loses 6,000 jobs in November ahead of Fed rate decision
+## 8. US economy loses 6,000 jobs in November ahead of Fed rate decision
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/4/2026, 5:18:57 PM  
@@ -119,7 +107,7 @@ The US economy lost 6,000 jobs in November, but traders still expect the Federal
 
 ---
 
-## 10. Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes
+## 9. Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes
 
 **Author:** Cointelegraph by William Suberg  
 **Published:** 12/4/2026, 5:02:57 PM  
@@ -131,7 +119,7 @@ Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell o
 
 ---
 
-## 11. Espresso clocks 17-second average in quantum-resistant Bitcoin test
+## 10. Espresso clocks 17-second average in quantum-resistant Bitcoin test
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/4/2026, 4:00:00 PM  
@@ -143,7 +131,7 @@ Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for s
 
 ---
 
-## 12. Hyperliquid’s post-quantum technical proposal expected in Q1 2027
+## 11. Hyperliquid’s post-quantum technical proposal expected in Q1 2027
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/4/2026, 1:49:00 PM  
@@ -155,7 +143,7 @@ Hyperliquid is the latest crypto protocol to accelerate its post-quantum securit
 
 ---
 
-## 13. BlackRock says L2 fee sharing may improve Ether value accrual
+## 12. BlackRock says L2 fee sharing may improve Ether value accrual
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/4/2026, 1:01:00 PM  
@@ -167,7 +155,7 @@ BlackRock said redirecting some L2 fees would strengthen ETH value accrual for t
 
 ---
 
-## 14. Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning
+## 13. Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/4/2026, 12:38:40 PM  
@@ -179,7 +167,7 @@ Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about
 
 ---
 
-## 15. Bitcoin price tags $50K as developers pledge January quantum ‘proposals’
+## 14. Bitcoin price tags $50K as developers pledge January quantum ‘proposals’
 
 **Author:** Cointelegraph by William Suberg  
 **Published:** 12/4/2026, 10:54:21 AM  
@@ -191,7 +179,7 @@ Bitcoin fell to $50,000 for the first time since August 2024 while onchain reali
 
 ---
 
-## 16. Hardware wallet implants may share a source, Mark Karpelès says
+## 15. Hardware wallet implants may share a source, Mark Karpelès says
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/4/2026, 9:40:24 AM  
@@ -203,7 +191,7 @@ Three implant variants share elements that could point to the same attacker or r
 
 ---
 
-## 17. Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings
+## 16. Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/4/2026, 7:52:32 AM  
@@ -215,7 +203,7 @@ Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and 
 
 ---
 
-## 18. Ethereum’s next post-quantum test puts 65,536 validators on the clock
+## 17. Ethereum’s next post-quantum test puts 65,536 validators on the clock
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/4/2026, 7:17:55 AM  
@@ -227,7 +215,7 @@ Developers aim to launch the test Tuesday across 182 nodes to see how quickly th
 
 ---
 
-## 19. Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
+## 18. Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/4/2026, 4:52:59 AM  
@@ -239,7 +227,7 @@ Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoi
 
 ---
 
-## 20. Trump signs law making data centers pay their own grid costs
+## 19. Trump signs law making data centers pay their own grid costs
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/4/2026, 12:37:19 AM  
