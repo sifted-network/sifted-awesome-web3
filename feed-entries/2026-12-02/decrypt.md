@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-02"
 date: "2026-12-02"
 source: "Decrypt"
-count: 12
+count: 9
 ---
 
 # Decrypt - 2026-12-02
 
-12 items collected.
+9 items collected.
 
 ---
 
@@ -116,41 +116,5 @@ Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain
 Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer.
 
 📖 [Read original article](https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines)
-
----
-
-## 10. Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day
-
-**Author:** Tyler Warner  
-**Published:** 12/2/2026, 1:33:23 PM  
-**Categories:** Opinion  
-
-Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.
-
-📖 [Read original article](https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day)
-
----
-
-## 11. FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams
-
-**Author:** Decrypt Agent  
-**Published:** 12/2/2026, 11:56:48 AM  
-**Categories:** , , Law and Order  
-
-Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said.
-
-📖 [Read original article](https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams)
-
----
-
-## 12. OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress
-
-**Author:** Decrypt Agent  
-**Published:** 12/2/2026, 10:53:15 AM  
-**Categories:** , Coins  
-
-Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter.
-
-📖 [Read original article](https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress)
 
 ---
