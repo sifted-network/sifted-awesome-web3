@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-03"
 date: "2026-12-03"
 source: "Cointelegraph"
-count: 15
+count: 10
 ---
 
 # Cointelegraph - 2026-12-03
 
-15 items collected.
+10 items collected.
 
 ---
 
@@ -128,65 +128,5 @@ Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing 
 Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.
 
 📖 [Read original article](https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 11. Crypto teams set timelines for quantum defenses after NSA warning
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/3/2026, 1:46:01 PM  
-**Categories:** Latest News  
-
-Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.
-
-📖 [Read original article](https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 12. Bitcoin falls to 28-month low of $52K on quantum, AI security fears
-
-**Author:** Cointelegraph by William Suberg  
-**Published:** 12/3/2026, 12:02:13 PM  
-**Categories:** Markets  
-
-Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 13. Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/3/2026, 11:23:21 AM  
-**Categories:** Latest News  
-
-Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.
-
-📖 [Read original article](https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 14. Anthropic, Google, Microsoft join US push for post-quantum cryptography
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/3/2026, 9:13:18 AM  
-**Categories:** Latest News  
-
-Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.
-
-📖 [Read original article](https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 15. Bitcoin breaks below $56K after NSA urges quantum security upgrade
-
-**Author:** Cointelegraph by William Suberg  
-**Published:** 12/3/2026, 8:21:03 AM  
-**Categories:** Markets  
-
-Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
