@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-03"
 date: "2026-12-03"
 source: "Cointelegraph"
-count: 10
+count: 7
 ---
 
 # Cointelegraph - 2026-12-03
 
-10 items collected.
+7 items collected.
 
 ---
 
@@ -92,41 +92,5 @@ Crypto stocks fell sharply while cybersecurity and quantum computing shares rall
 The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.
 
 📖 [Read original article](https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 8. Who gets paid when stablecoins reach Jamaica?
-
-**Author:** Cointelegraph by Adrian Zmudzinski  
-**Published:** 12/3/2026, 5:21:49 PM  
-**Categories:** Latest News  
-
-Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.
-
-📖 [Read original article](https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 9. Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels
-
-**Author:** Cointelegraph by William Suberg  
-**Published:** 12/3/2026, 4:54:43 PM  
-**Categories:** Markets  
-
-Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 10. Sky co-founder resigns as foundation director after liquidity crunch
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/3/2026, 2:19:39 PM  
-**Categories:** Latest News  
-
-Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.
-
-📖 [Read original article](https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
