@@ -2,16 +2,64 @@
 title: "The Block - 2026-12-04"
 date: "2026-12-04"
 source: "The Block"
-count: 14
+count: 18
 ---
 
 # The Block - 2026-12-04
 
-14 items collected.
+18 items collected.
 
 ---
 
-## 1. AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says
+## 1. Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000
+
+**Author:** Kyle Baird  
+**Published:** 12/4/2026, 10:50:41 PM  
+**Categories:** Companies, Crypto Ecosystems, Layer 1s, Markets, Public Equities, Token Projects, Bitcoin, Crypto Treasuries, News  
+
+Twenty One has acquired 521.14 BTC across four purchases since mid-November.
+
+📖 [Read original article](https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750)
+
+---
+
+## 2. Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion
+
+**Author:** Jason Shubnell  
+**Published:** 12/4/2026, 10:13:31 PM  
+**Categories:** Companies, Crypto Ecosystems, Equities, Layer 1s, Market Updates, Markets, Public Equities, Token Projects, Bitcoin, Crypto Treasuries, Equity Movers, Strategy, News  
+
+Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.
+
+📖 [Read original article](https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739)
+
+---
+
+## 3. Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs
+
+**Author:** Sarah Wynn  
+**Published:** 12/4/2026, 9:46:45 PM  
+**Categories:** Crypto Ecosystems, DeFi, Markets, People, Policy, Regulation, Hyperliquid, SEC, News  
+
+Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.
+
+📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740)
+
+---
+
+## 4. Democrats push to block World Liberty Financial bank charter after crypto turmoil
+
+**Author:** Sarah Wynn  
+**Published:** 12/4/2026, 8:37:43 PM  
+**Categories:** Companies, Crypto Ecosystems, DeFi, Policy, Regulation, U.S. Policymaking, CFTC, Congress, OCC, World Liberty Financial, News  
+
+Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.
+
+📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714)
+
+---
+
+## 5. AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says
 
 **Author:** Kyle Baird  
 **Published:** 12/4/2026, 7:40:40 PM  
@@ -23,7 +71,7 @@ Crypto executives pushed back on quantum 'fearmongering' while urging faster sec
 
 ---
 
-## 2. Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion
+## 6. Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion
 
 **Author:** Jason Shubnell  
 **Published:** 12/4/2026, 7:15:59 PM  
@@ -35,7 +83,7 @@ Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,9
 
 ---
 
-## 3. Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks
+## 7. Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks
 
 **Author:** Yogita Khatri  
 **Published:** 12/4/2026, 6:22:11 PM  
@@ -47,7 +95,7 @@ Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030,
 
 ---
 
-## 4. CFTC moves to cement sports betting oversight with public interest rule
+## 8. CFTC moves to cement sports betting oversight with public interest rule
 
 **Author:** Sarah Wynn  
 **Published:** 12/4/2026, 4:49:11 PM  
@@ -59,7 +107,7 @@ The CFTC said it approved the rule, first proposed in June, which will limit con
 
 ---
 
-## 5. F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals
+## 9. F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals
 
 **Author:** Kyle Baird  
 **Published:** 12/4/2026, 4:28:51 PM  
@@ -71,7 +119,7 @@ Bitcoin's push toward quantum-resistant cryptography is gaining support from min
 
 ---
 
-## 6. ‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum
+## 10. ‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum
 
 **Author:** Danny Park  
 **Published:** 12/4/2026, 4:16:47 PM  
@@ -83,7 +131,7 @@ EthLabs researchers said Ethereum has been preparing for post-quantum readiness 
 
 ---
 
-## 7. Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction
+## 11. Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction
 
 **Author:** James Hunt  
 **Published:** 12/4/2026, 4:00:00 PM  
@@ -95,7 +143,7 @@ Espresso Systems said it sent the quantum-safe Bitcoin transaction that develope
 
 ---
 
-## 8. Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight
+## 12. Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight
 
 **Author:** Jason Shubnell  
 **Published:** 12/4/2026, 3:41:36 PM  
@@ -107,7 +155,7 @@ The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the C
 
 ---
 
-## 9. Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security
+## 13. Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security
 
 **Author:** Brian Danga  
 **Published:** 12/4/2026, 1:59:19 PM  
@@ -119,7 +167,7 @@ Ripple is bringing forward its quantum security plans as blockchains and exchang
 
 ---
 
-## 10. Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI
+## 14. Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI
 
 **Author:** James Hunt  
 **Published:** 12/4/2026, 12:39:57 PM  
@@ -131,7 +179,7 @@ Elon Musk praised bitcoin's "excellent design" at Tesla's annual meeting, saying
 
 ---
 
-## 11. Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’
+## 15. Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’
 
 **Author:** James Hunt  
 **Published:** 12/4/2026, 11:31:59 AM  
@@ -143,7 +191,7 @@ The bitcoin ETFs witnessed one of the highest trading days in their history, gen
 
 ---
 
-## 12. Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
+## 16. Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
 
 **Author:** Brian Danga  
 **Published:** 12/4/2026, 10:52:21 AM  
@@ -155,7 +203,7 @@ Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantu
 
 ---
 
-## 13. Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target
+## 17. Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target
 
 **Author:** Danny Park  
 **Published:** 12/4/2026, 7:25:25 AM  
@@ -167,7 +215,7 @@ Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the
 
 ---
 
-## 14. JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more
+## 18. JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more
 
 **Author:** Yogita Khatri  
 **Published:** 12/4/2026, 6:00:00 AM  
