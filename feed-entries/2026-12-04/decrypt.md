@@ -2,16 +2,40 @@
 title: "Decrypt - 2026-12-04"
 date: "2026-12-04"
 source: "Decrypt"
-count: 9
+count: 11
 ---
 
 # Decrypt - 2026-12-04
 
-9 items collected.
+11 items collected.
 
 ---
 
-## 1. Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes
+## 1. Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels
+
+**Author:** Jose Antonio Lanz  
+**Published:** 12/4/2026, 10:06:02 PM  
+**Categories:** , Business  
+
+The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.
+
+📖 [Read original article](https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation)
+
+---
+
+## 2. CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule
+
+**Author:** Decrypt Staff  
+**Published:** 12/4/2026, 9:05:03 PM  
+**Categories:** Law and Order  
+
+The final rule greenlights bets on game outcomes, scores and season stats as "unlikely" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.
+
+📖 [Read original article](https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule)
+
+---
+
+## 3. Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/4/2026, 8:06:06 PM  
@@ -23,7 +47,7 @@ ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over
 
 ---
 
-## 2. Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?
+## 4. Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/4/2026, 6:44:59 PM  
@@ -35,7 +59,7 @@ Bitcoin has lost more than 60% of its value since its all-time high, as cryptogr
 
 ---
 
-## 3. Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount
+## 5. Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/4/2026, 6:15:47 PM  
@@ -47,7 +71,7 @@ Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings abou
 
 ---
 
-## 4. Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'
+## 6. Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'
 
 **Author:** Decrypt Staff  
 **Published:** 12/4/2026, 5:36:03 PM  
@@ -59,7 +83,7 @@ The billionaire investor says crypto never delivered the apps he expected, but h
 
 ---
 
-## 5. Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin
+## 7. Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/4/2026, 4:57:10 PM  
@@ -71,7 +95,7 @@ Google plans to stop trusting certain digital certificates in March as quantum f
 
 ---
 
-## 6. Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks
+## 8. Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks
 
 **Author:** Decrypt Agent  
 **Published:** 12/4/2026, 3:45:42 PM  
@@ -83,7 +107,7 @@ The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassn
 
 ---
 
-## 7. Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January
+## 9. Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January
 
 **Author:** Tyler Warner  
 **Published:** 12/4/2026, 1:17:47 PM  
@@ -95,7 +119,7 @@ The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeli
 
 ---
 
-## 8. Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target
+## 10. Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target
 
 **Author:** Decrypt Agent  
 **Published:** 12/4/2026, 12:27:35 PM  
@@ -107,7 +131,7 @@ The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fun
 
 ---
 
-## 9. 'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips
+## 11. 'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips
 
 **Author:** Decrypt Agent  
 **Published:** 12/4/2026, 10:36:15 AM  
