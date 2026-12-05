@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-04"
 date: "2026-12-04"
 source: "The Block"
-count: 18
+count: 15
 ---
 
 # The Block - 2026-12-04
 
-18 items collected.
+15 items collected.
 
 ---
 
@@ -188,41 +188,5 @@ Elon Musk praised bitcoin's "excellent design" at Tesla's annual meeting, saying
 The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.
 
 📖 [Read original article](https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147)
-
----
-
-## 16. Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
-
-**Author:** Brian Danga  
-**Published:** 12/4/2026, 10:52:21 AM  
-**Categories:** Companies, Exchanges, Funds, Markets, Metaverse & NFT, NFT Marketplaces, Public Equities, Bitcoin ETF, Coinbase, News  
-
-Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
-
----
-
-## 17. Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target
-
-**Author:** Danny Park  
-**Published:** 12/4/2026, 7:25:25 AM  
-**Categories:** Companies, Markets, News  
-
-Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130)
-
----
-
-## 18. JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more
-
-**Author:** Yogita Khatri  
-**Published:** 12/4/2026, 6:00:00 AM  
-**Categories:** News  
-
-In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.
-
-📖 [Read original article](https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758)
 
 ---
