@@ -2,16 +2,184 @@
 title: "The Defiant - 2026-12-05"
 date: "2026-12-05"
 source: "The Defiant"
-count: 24
+count: 38
 ---
 
 # The Defiant - 2026-12-05
 
-24 items collected.
+38 items collected.
 
 ---
 
-## 1. Ether Hits Lowest Coinbase Price Since January 2023
+## 1. Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 10:03:52 PM  
+**Categories:** -  
+
+The token traded 19% above its Dec. 3 high on Binance. It had already cleared that mark before Anthropic shared its joint cryptography statement with OpenAI on X.
+
+📖 [Read original article](https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide)
+
+---
+
+## 2. Algorand Extends Rally to 71% in a Week as Bitcoin Sinks
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 9:24:19 PM  
+**Categories:** -  
+
+ALGO rose 39% in the 24 hours through Saturday afternoon on Coinbase, while bitcoin fell 10% and the total crypto market lost nearly 9% of its value.
+
+📖 [Read original article](https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks)
+
+---
+
+## 3. Cloudflare Moves Its Post-Quantum Target Up to 2027
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 8:01:26 PM  
+**Categories:** -  
+
+CEO Matthew Prince expects Cloudflare’s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a website’s identity.
+
+📖 [Read original article](https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027)
+
+---
+
+## 4. Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 7:54:52 PM  
+**Categories:** -  
+
+The blockchain analytics firm again put Thursday’s losses at about $4 billion, bringing its two-day tally to roughly $9 billion.
+
+📖 [Read original article](https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says)
+
+---
+
+## 5. MI6 Chief Warns of AI Risks to Infrastructure and Cryptography
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 6:58:16 PM  
+**Categories:** -  
+
+Blaise Metreweli urged businesses and individuals to follow cybersecurity guidance. Her advice to ‘stock up on the basics’ came in a separate appeal for emergency preparedness.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography)
+
+---
+
+## 6. Matt Huang Urges Bitcoin to Plan Post-Quantum Shift
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 6:12:23 PM  
+**Categories:** -  
+
+Huang says the theoretical attacks span multiple elliptic curves. OpenAI, Anthropic and US agencies haven’t named the affected algorithms.
+
+📖 [Read original article](https://thedefiant.io/news/security/matt-huang-urges-bitcoin-to-plan-post-quantum-shift)
+
+---
+
+## 7. White House Shares AI Labs' Update on Cryptography Risks
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 5:43:44 PM  
+**Categories:** -  
+
+OpenAI and Anthropic say the findings don’t affect US post-quantum standards. The labs moved up their own upgrades to the first half of 2027.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/white-house-shares-ai-labs-update-on-cryptography-risks)
+
+---
+
+## 8. OpenAI and Anthropic Say AI Tests Found Cryptography Flaws
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 5:31:44 PM  
+**Categories:** -  
+
+The labs say NIST’s post-quantum standards are unaffected and have moved up their own transition to the first half of 2027.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/openai-and-anthropic-say-ai-tests-found-cryptography-flaws)
+
+---
+
+## 9. Bitcoin and Ether Rebound as Crypto Longs Take a Hit
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 5:04:34 PM  
+**Categories:** -  
+
+Bitcoin and ether recovered from Saturday morning lows, but the crypto market was still worth $1.62 trillion, down about 15% in 24 hours.
+
+📖 [Read original article](https://thedefiant.io/news/markets/bitcoin-and-ether-rebound-as-crypto-longs-take-a-hit)
+
+---
+
+## 10. Threshold Plan Would Fund tBTC Security, Change Signing
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 4:49:13 PM  
+**Categories:** -  
+
+Alongside the operating budget, the proposal calls for grants of up to 10 million T a month. New wallets would keep the same Bitcoin address types.
+
+📖 [Read original article](https://thedefiant.io/news/defi/threshold-plan-would-fund-tbtc-security-change-signing)
+
+---
+
+## 11. Iran Orders Halt to Online Rial Withdrawals at 8 Crypto Exchanges
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 4:25:46 PM  
+**Categories:** -  
+
+The three-day order runs until noon Tuesday, Tehran time. AbanTether, one of the exchanges named in local reporting, said rial withdrawals would remain available but could be delayed.
+
+📖 [Read original article](https://thedefiant.io/news/regulation/iran-orders-halt-to-online-rial-withdrawals-at-8-crypto-exchanges)
+
+---
+
+## 12. NEAR Users Can Switch to Post-Quantum Keys in Place
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 4:06:22 PM  
+**Categories:** -  
+
+Support went live on mainnet in July. Users can keep their address and assets, but adding a new key does not disable the old one.
+
+📖 [Read original article](https://thedefiant.io/news/blockchains/near-users-can-switch-to-post-quantum-keys-in-place)
+
+---
+
+## 13. Bitcoin Falls Below $41,000 on Coinbase and Bitstamp
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 3:42:38 PM  
+**Categories:** -  
+
+Coinbase and Bitstamp both registered fresh lows at 8:09 a.m. ET Saturday. At its trough, bitcoin was 49% below its Nov. 4 close on Coinbase.
+
+📖 [Read original article](https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-and-bitstamp)
+
+---
+
+## 14. LlamaRisk Seeks to Halt New WETH Loans on Aave V3’s Ethereum Core
+
+**Author:** The Defiant  
+**Published:** 12/5/2026, 3:31:27 PM  
+**Categories:** -  
+
+Aave V3’s Ethereum Core market showed just $18.6 million in WETH available for withdrawals. The proposed cap would block new loans without forcing existing borrowers to repay.
+
+📖 [Read original article](https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core)
+
+---
+
+## 15. Ether Hits Lowest Coinbase Price Since January 2023
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 1:27:56 PM  
@@ -23,7 +191,7 @@ Ether broke $1,300 and hit $1,242.22 on Coinbase Saturday morning. Bitcoin also 
 
 ---
 
-## 2. Bitcoin Falls Below $41,000 on Coinbase, Hits Lowest Since January 2024
+## 16. Bitcoin Falls Below $41,000 on Coinbase, Hits Lowest Since January 2024
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 1:23:26 PM  
@@ -35,7 +203,7 @@ Saturday’s drop undercut Friday’s $41,679 low on Coinbase. Bitstamp also rec
 
 ---
 
-## 3. Aave V3 and V4 Saw Under $1 in New Bad Debt: Report
+## 17. Aave V3 and V4 Saw Under $1 in New Bad Debt: Report
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 12:53:51 PM  
@@ -47,7 +215,7 @@ Aave’s risk adviser found that one market maker bought the collateral from the
 
 ---
 
-## 4. Arkham Doubts Satoshi Moved 50 BTC Mined in 2009
+## 18. Arkham Doubts Satoshi Moved 50 BTC Mined in 2009
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 11:29:35 AM  
@@ -59,7 +227,7 @@ Arkham says 124 other early mining rewards were spent in a similar way. It calle
 
 ---
 
-## 5. Bitcoin’s Original Block 1 Mining Reward Is Still Unspent
+## 19. Bitcoin’s Original Block 1 Mining Reward Is Still Unspent
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 10:41:16 AM  
@@ -71,7 +239,7 @@ The 50 BTC that moved Friday came from Block 31,371, mined on Christmas Eve 2009
 
 ---
 
-## 6. Ether Hits Lowest Since January 2023 on Coinbase
+## 20. Ether Hits Lowest Since January 2023 on Coinbase
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 10:02:28 AM  
@@ -83,7 +251,7 @@ Ether fell to $1,313.14, about $164 below Thursday’s low. In one liquidation o
 
 ---
 
-## 7. Aave Founder Reports $511 Million in Collateral Seized
+## 21. Aave Founder Reports $511 Million in Collateral Seized
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 9:36:07 AM  
@@ -95,7 +263,7 @@ Stani Kulechov said liquidators repaid $488 million in debt across 14 networks. 
 
 ---
 
-## 8. Base Targets Q1 2027 for Quantum-Resistant Signatures
+## 22. Base Targets Q1 2027 for Quantum-Resistant Signatures
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 8:41:25 AM  
@@ -107,7 +275,7 @@ The Ethereum Layer 2 aims to upgrade its core network by midyear and says users 
 
 ---
 
-## 9. Binance Plans Cold-Wallet Move to Cut Quantum Risk
+## 23. Binance Plans Cold-Wallet Move to Cut Quantum Risk
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 8:38:18 AM  
@@ -119,7 +287,7 @@ The exchange says customers don’t need to move funds. It also pledged at least
 
 ---
 
-## 10. NFTStrategy Exploit Drains Three Vaults, 344 Chimpers Frozen
+## 24. NFTStrategy Exploit Drains Three Vaults, 344 Chimpers Frozen
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 8:23:08 AM  
@@ -131,7 +299,7 @@ Ethereum records show a net loss of 362 Chimpers, 35 Quirkies and 13 Sweeps. The
 
 ---
 
-## 11. Bitcoin Jumps Back Above $44,000 After Binance Multiyear Low
+## 25. Bitcoin Jumps Back Above $44,000 After Binance Multiyear Low
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 8:16:57 AM  
@@ -143,7 +311,7 @@ Bitcoin fell below $42,000 on Coinbase shortly after 6 p.m. ET Friday, then reco
 
 ---
 
-## 12. TSMC Says Arizona Investment Remains $265 Billion
+## 26. TSMC Says Arizona Investment Remains $265 Billion
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 7:40:10 AM  
@@ -155,7 +323,7 @@ The chipmaker broke ground on its fifth Phoenix factory and said the $100 billio
 
 ---
 
-## 13. Monero Drops 24% as Bitcoin, Ether and Zcash Slide
+## 27. Monero Drops 24% as Bitcoin, Ether and Zcash Slide
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 7:18:33 AM  
@@ -167,7 +335,7 @@ The privacy coin touched a 2026 low of $261.31 on Kraken, a week after breaking 
 
 ---
 
-## 14. Cronos Holders Vote on Plan to Burn 50 Billion CRO
+## 28. Cronos Holders Vote on Plan to Burn 50 Billion CRO
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 6:08:14 AM  
@@ -179,7 +347,7 @@ The burn would draw on the Strategic Reserve, not open-market purchases. Early t
 
 ---
 
-## 15. AWS Brings Anthropic’s Claude Into Customer Data Centers
+## 29. AWS Brings Anthropic’s Claude Into Customer Data Centers
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 5:10:58 AM  
@@ -191,7 +359,7 @@ Claude’s prompts and responses stay on-site, but AWS still installs and operat
 
 ---
 
-## 16. OpenAI Research Chief Says It Has Not Proved P=BQP
+## 30. OpenAI Research Chief Says It Has Not Proved P=BQP
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 4:43:31 AM  
@@ -203,7 +371,7 @@ Mark Chen said the rumor should not distract from US guidance to move critical s
 
 ---
 
-## 17. Bitcoin Falls Below $42,000 Before Rebounding to $45,000
+## 31. Bitcoin Falls Below $42,000 Before Rebounding to $45,000
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 3:45:28 AM  
@@ -215,7 +383,7 @@ Bitcoin touched $41,679 on Coinbase and $41,666 on Bitstamp in the same minute F
 
 ---
 
-## 18. Volmex’s Bitcoin Volatility Gauge Hits Record in Selloff
+## 32. Volmex’s Bitcoin Volatility Gauge Hits Record in Selloff
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 3:33:46 AM  
@@ -227,7 +395,7 @@ The BVIV index hit 146.56, above its FTX-era high of 111.89, before retreating t
 
 ---
 
-## 19. OKX Offers $10 Million or More for Proposed Quantum Fund
+## 33. OKX Offers $10 Million or More for Proposed Quantum Fund
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 3:12:07 AM  
@@ -239,7 +407,7 @@ Founder and CEO Star Xu asked Coinbase, Kraken and Binance to help create a fund
 
 ---
 
-## 20. Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff
+## 34. Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 1:53:27 AM  
@@ -251,7 +419,7 @@ The two assets traded places repeatedly on Friday as ether’s price fell nearly
 
 ---
 
-## 21. Liquidators Receive About 40,287 WETH From Two Aave Loans
+## 35. Liquidators Receive About 40,287 WETH From Two Aave Loans
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 1:30:21 AM  
@@ -263,7 +431,7 @@ The two wallets still had about 140,088 wrapped ether pledged on Aave and owed a
 
 ---
 
-## 22. Crypto Market Sheds $257 Billion as Bitcoin Drops 17%
+## 36. Crypto Market Sheds $257 Billion as Bitcoin Drops 17%
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 1:22:23 AM  
@@ -275,7 +443,7 @@ Ether fell 13.4% over the same 24 hours. The selloff left the crypto market abou
 
 ---
 
-## 23. House Releases Nvidia Chip Testimony as Filing Slips
+## 37. House Releases Nvidia Chip Testimony as Filing Slips
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 1:03:29 AM  
@@ -287,7 +455,7 @@ Nvidia cited weaknesses in its financial reporting controls and said it aims to 
 
 ---
 
-## 24. Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin
+## 38. Trump Media-Linked Wallet Moves More Than 1,000 Bitcoin
 
 **Author:** The Defiant  
 **Published:** 12/5/2026, 12:15:27 AM  
