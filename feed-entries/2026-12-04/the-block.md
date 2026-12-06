@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-04"
 date: "2026-12-04"
 source: "The Block"
-count: 15
+count: 11
 ---
 
 # The Block - 2026-12-04
 
-15 items collected.
+11 items collected.
 
 ---
 
@@ -140,53 +140,5 @@ EthLabs researchers said Ethereum has been preparing for post-quantum readiness 
 Espresso Systems said it sent the quantum-safe Bitcoin transaction that developer Mononaut spotted in the mempool this week.
 
 📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625)
-
----
-
-## 12. Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight
-
-**Author:** Jason Shubnell  
-**Published:** 12/4/2026, 3:41:36 PM  
-**Categories:** Crypto Ecosystems, DeFi, Markets, Policy, Regulation, CFTC, Hyperliquid, Perpetuals, News  
-
-The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181)
-
----
-
-## 13. Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security
-
-**Author:** Brian Danga  
-**Published:** 12/4/2026, 1:59:19 PM  
-**Categories:** Companies, Crypto Ecosystems, Exchanges, Layer 2s and Scaling, Markets, People, Token Projects, Binance, Brad Garlinghouse, Ripple, Starknet, XRP, News  
-
-Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.
-
-📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165)
-
----
-
-## 14. Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI
-
-**Author:** James Hunt  
-**Published:** 12/4/2026, 12:39:57 PM  
-**Categories:** Companies, Crypto Ecosystems, Layer 1s, Markets, Metaverse & NFT, People, People, People, Policy, Token Projects, Bitcoin, Elon Musk, News  
-
-Elon Musk praised bitcoin's "excellent design" at Tesla's annual meeting, saying his guess was that its long-term future was "good."
-
-📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156)
-
----
-
-## 15. Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’
-
-**Author:** James Hunt  
-**Published:** 12/4/2026, 11:31:59 AM  
-**Categories:** Crypto Ecosystems, Funds, Layer 1s, Markets, Token Projects, Bitcoin, Bitcoin ETF, News  
-
-The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147)
 
 ---
