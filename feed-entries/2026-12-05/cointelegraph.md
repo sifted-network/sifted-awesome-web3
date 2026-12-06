@@ -2,28 +2,16 @@
 title: "Cointelegraph - 2026-12-05"
 date: "2026-12-05"
 source: "Cointelegraph"
-count: 4
+count: 3
 ---
 
 # Cointelegraph - 2026-12-05
 
-4 items collected.
+3 items collected.
 
 ---
 
-## 1. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Michael Millard  
-**Published:** 12/5/2026, 2:31:00 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 2. Binance announces post-quantum upgrade for blockchain security
+## 1. Binance announces post-quantum upgrade for blockchain security
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/5/2026, 2:23:00 PM  
@@ -35,7 +23,7 @@ The plan includes a cold-wallet migration and at least $10 million for blockchai
 
 ---
 
-## 3. Bronx man charged with $6M crypto theft in Coinbase impersonation fraud
+## 2. Bronx man charged with $6M crypto theft in Coinbase impersonation fraud
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/5/2026, 10:23:00 AM  
@@ -47,7 +35,7 @@ The suspect and his co-conspirators allegedly stole crypto from more than 50 Coi
 
 ---
 
-## 4. Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report
+## 3. Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/5/2026, 7:46:00 AM  
