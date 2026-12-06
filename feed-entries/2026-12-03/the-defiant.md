@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-03"
 date: "2026-12-03"
 source: "The Defiant"
-count: 17
+count: 15
 ---
 
 # The Defiant - 2026-12-03
 
-17 items collected.
+15 items collected.
 
 ---
 
@@ -188,29 +188,5 @@ The proposed base chain would hold STRK and take over settlement from Ethereum, 
 A senator pressed Jensen Huang on the gift during a chip export hearing. A House lawmaker said the administration sought the money before it opened the door to H200 sales in China.
 
 📖 [Read original article](https://thedefiant.io/frontier/ai/nvidia-s-huang-defends-25-million-ballroom-donation)
-
----
-
-## 16. StarkWare Proposes Moving Starknet Settlement Off Ethereum
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:21:51 PM  
-**Categories:** -  
-
-The new chain, designed to resist quantum attacks, is targeted for early 2027. STRK holders would have to approve the settlement switch.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/starkware-proposes-moving-starknet-settlement-off-ethereum)
-
----
-
-## 17. Axelar Proposes Dropping Support for 23 Blockchains
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:05:34 PM  
-**Categories:** -  
-
-Voting closes Dec. 6. If the plan passes, Axelar says users should move Axelar-bridged assets off the affected chains before Jan. 14, ahead of separate votes to cut the connections.
-
-📖 [Read original article](https://thedefiant.io/news/infrastructure/axelar-proposes-dropping-support-for-23-blockchains)
 
 ---
