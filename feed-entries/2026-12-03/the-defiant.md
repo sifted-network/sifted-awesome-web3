@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-03"
 date: "2026-12-03"
 source: "The Defiant"
-count: 15
+count: 6
 ---
 
 # The Defiant - 2026-12-03
 
-15 items collected.
+6 items collected.
 
 ---
 
@@ -80,113 +80,5 @@ Testifying under oath, the Nvidia CEO said he did not recall federal officials q
 Quantum-resistant signing is already on Sui’s test network. The foundation is targeting the first quarter of 2027 for mainnet, and users don’t need to act now.
 
 📖 [Read original article](https://thedefiant.io/news/blockchains/sui-says-it-s-speeding-up-post-quantum-plans-after-nsa-advisory)
-
----
-
-## 7. Coinbase Speeds Up Post-Quantum Push With ‘Code Red’
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 6:11:33 PM  
-**Categories:** -  
-
-Brian Armstrong told staff to strengthen customer asset protections through year-end, but set no launch date for new transaction signatures.
-
-📖 [Read original article](https://thedefiant.io/news/security/coinbase-speeds-up-post-quantum-push-with-code-red)
-
----
-
-## 8. Ai2 Releases Molmo 3 With 3D Vision and Open Weights
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 6:04:42 PM  
-**Categories:** -  
-
-Ai2 says the models can estimate depth and outline objects. The weights are downloadable, but the linked repositories don’t yet provide the new training data or training code.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/ai2-releases-molmo-3-with-3d-vision-and-open-weights)
-
----
-
-## 9. Bitcoin Signature Claim Stops Short of a Break
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 6:03:43 PM  
-**Categories:** -  
-
-Tux Pacific floated a lower security estimate for the curve Bitcoin and Ethereum use, but her own notes don’t show what it would take to recover a real key.
-
-📖 [Read original article](https://thedefiant.io/news/security/bitcoin-signature-claim-stops-short-of-a-break)
-
----
-
-## 10. Senators Press Nvidia’s Huang on Chip Exports to China
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:51:41 PM  
-**Categories:** -  
-
-The Nvidia CEO told senators he believed computers containing its chips were being smuggled. He also called remote access to advanced chips overseas a feature of the previous US policy, not a loophole.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/senators-press-nvidia-s-huang-on-chip-exports-to-china)
-
----
-
-## 11. CoinMarketCap Reports $3.6 Billion in Crypto Liquidations
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:51:38 PM  
-**Categories:** -  
-
-Bitcoin contracts accounted for roughly three-quarters of CoinMarketCap’s 24-hour tally. Bets on rising crypto prices made up $3.2 billion of the total.
-
-📖 [Read original article](https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations)
-
----
-
-## 12. Google Releases MedGemma 2 for Local Healthcare AI
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:50:19 PM  
-**Categories:** -  
-
-The Gemma 4-based update lets developers build apps that query authorized patient records and cite hospital guidelines.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai)
-
----
-
-## 13. About 1,300 Early Bitcoin Move After Nearly 17 Years
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:43:10 PM  
-**Categories:** -  
-
-Kairos Research traced the old mining rewards to fresh addresses and saw no transfers to exchanges in its initial review, even as bitcoin fell about 10%.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/about-1-300-early-bitcoin-move-after-nearly-17-years)
-
----
-
-## 14. StarkWare Targets January Testnet for Post-Quantum Chain
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:31:26 PM  
-**Categories:** -  
-
-The proposed base chain would hold STRK and take over settlement from Ethereum, while Starknet’s existing Layer 2 would still run applications.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/starkware-targets-january-testnet-for-post-quantum-chain)
-
----
-
-## 15. Nvidia’s Huang Defends $25 Million Ballroom Donation
-
-**Author:** The Defiant  
-**Published:** 12/3/2026, 5:29:51 PM  
-**Categories:** -  
-
-A senator pressed Jensen Huang on the gift during a chip export hearing. A House lawmaker said the administration sought the money before it opened the door to H200 sales in China.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/nvidia-s-huang-defends-25-million-ballroom-donation)
 
 ---
