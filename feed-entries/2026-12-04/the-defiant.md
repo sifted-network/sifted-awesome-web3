@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-04"
 date: "2026-12-04"
 source: "The Defiant"
-count: 29
+count: 22
 ---
 
 # The Defiant - 2026-12-04
 
-29 items collected.
+22 items collected.
 
 ---
 
@@ -272,89 +272,5 @@ The cash-settled contracts start at 0.01 share of exposure. Kraken plans to expa
 Strategy and Coinbase extended their losses Friday after a Thursday session in which four cybersecurity stocks gained more than 11%.
 
 📖 [Read original article](https://thedefiant.io/news/markets/bitcoin-hovers-near-51-000-after-10-selloff)
-
----
-
-## 23. Threshold Proposal Would Cut tBTC Bridge Operators to 10
-
-**Author:** The Defiant  
-**Published:** 12/4/2026, 4:15:09 PM  
-**Categories:** -  
-
-The plan would lower the signer budget and require operators joining new wallets to keep operator keys and the keys that encrypt signing shares off disk.
-
-📖 [Read original article](https://thedefiant.io/news/security/threshold-proposal-would-cut-tbtc-bridge-operators-to-10)
-
----
-
-## 24. Tech Firms Back Faster Post-Quantum Shift After AI Findings
-
-**Author:** The Defiant  
-**Published:** 12/4/2026, 4:06:45 PM  
-**Categories:** -  
-
-US cyber officials called for faster security upgrades on Dec. 2. They said recent AI advances did not pose an immediate and widespread threat to the cryptography affected by the findings.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/tech-firms-back-faster-post-quantum-shift-after-ai-findings)
-
----
-
-## 25. About 4,900 BTC Moves From 2009 and 2010 Addresses
-
-**Author:** The Defiant  
-**Published:** 12/4/2026, 4:01:26 PM  
-**Categories:** -  
-
-BTCparser logged outgoing funds from 98 early Bitcoin addresses. Thirty-four also appear on a 2020 signature list rebutting Craig Wright’s claim to be Satoshi.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/about-4-900-btc-moves-from-2009-and-2010-addresses)
-
----
-
-## 26. CFTC Proposes New Rules for Direct Derivatives Clearing
-
-**Author:** The Defiant  
-**Published:** 12/4/2026, 4:00:46 PM  
-**Categories:** -  
-
-The retail protection proposal covers marketing, incentives and customer safeguards. A separate final rule governs how the CFTC reviews certain prediction-market contracts.
-
-📖 [Read original article](https://thedefiant.io/converge/regulation/cftc-proposes-new-rules-for-direct-derivatives-clearing)
-
----
-
-## 27. Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals
-
-**Author:** The Defiant  
-**Published:** 12/4/2026, 3:52:01 PM  
-**Categories:** -  
-
-The Brazilian exchange plans to reopen crypto deposits Dec. 11 and credit transfers sent during the pause that followed its November hack.
-
-📖 [Read original article](https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals)
-
----
-
-## 28. Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance
-
-**Author:** The Defiant  
-**Published:** 12/4/2026, 3:25:12 PM  
-**Categories:** -  
-
-The authors of Proposal 1063 estimate it would bring annualized issuance from about 12.8% to roughly 10%, leaving fewer new ATOM for staking rewards.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance)
-
----
-
-## 29. Ethereum Teams Back Dropping Hegotá’s Anti-Censorship Feature
-
-**Author:** The Defiant  
-**Published:** 12/4/2026, 3:24:10 PM  
-**Categories:** -  
-
-Six execution-client teams backed removing FOCIL, leaving formal sign-off to a consensus call. Execution call facilitator Ansgar Dietrichs floated March or April for a smaller upgrade; no date was agreed.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature)
 
 ---
