@@ -2,16 +2,28 @@
 title: "Cointelegraph - 2026-12-06"
 date: "2026-12-06"
 source: "Cointelegraph"
-count: 6
+count: 7
 ---
 
 # Cointelegraph - 2026-12-06
 
-6 items collected.
+7 items collected.
 
 ---
 
-## 1. Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest
+## 1. Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
+
+**Author:** Cointelegraph by Felix Ng  
+**Published:** 12/6/2026, 11:49:31 PM  
+**Categories:** Latest News  
+
+Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.
+
+📖 [Read original article](https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 2. Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest
 
 **Author:** Cointelegraph by Andrew Fenton  
 **Published:** 12/6/2026, 11:18:18 PM  
@@ -23,7 +35,7 @@ The crypto industry is in the fight of its life as the race to PQAI begins. Some
 
 ---
 
-## 2. Here’s what happened in crypto today
+## 3. Here’s what happened in crypto today
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/6/2026, 2:20:00 PM  
@@ -35,7 +47,7 @@ Need to know what happened in crypto today? Here is the latest news on daily tre
 
 ---
 
-## 3. Payward wins conditional OCC approval for US national trust bank
+## 4. Payward wins conditional OCC approval for US national trust bank
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/6/2026, 2:08:00 PM  
@@ -47,7 +59,7 @@ The conditional approval marks progress toward establishing a federally regulate
 
 ---
 
-## 4. France’s DeFi liability proposal could leave platforms paying
+## 5. France’s DeFi liability proposal could leave platforms paying
 
 **Author:** Cointelegraph by Konstantins Vasilenko  
 **Published:** 12/6/2026, 2:00:00 PM  
@@ -59,7 +71,7 @@ France’s proposed DeFi rules could make licensed crypto platforms liable for p
 
 ---
 
-## 5. Meta has cut 1.5M teen accounts following Australia social media ban: Reuters
+## 6. Meta has cut 1.5M teen accounts following Australia social media ban: Reuters
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/6/2026, 10:40:00 AM  
@@ -71,7 +83,7 @@ Regulations went into effect last December to address concerns about children’
 
 ---
 
-## 6. OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat
+## 7. OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/6/2026, 7:40:00 AM  
