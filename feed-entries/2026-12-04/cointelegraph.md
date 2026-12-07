@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-04"
 date: "2026-12-04"
 source: "Cointelegraph"
-count: 19
+count: 17
 ---
 
 # Cointelegraph - 2026-12-04
 
-19 items collected.
+17 items collected.
 
 ---
 
@@ -212,29 +212,5 @@ Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and 
 Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.
 
 📖 [Read original article](https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 18. Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/4/2026, 4:52:59 AM  
-**Categories:** Latest News  
-
-Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.
-
-📖 [Read original article](https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 19. Trump signs law making data centers pay their own grid costs
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/4/2026, 12:37:19 AM  
-**Categories:** Latest News  
-
-The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.
-
-📖 [Read original article](https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
