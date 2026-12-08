@@ -2,16 +2,64 @@
 title: "The Block - 2026-12-07"
 date: "2026-12-07"
 source: "The Block"
-count: 10
+count: 14
 ---
 
 # The Block - 2026-12-07
 
-10 items collected.
+14 items collected.
 
 ---
 
-## 1. DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027
+## 1. Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge
+
+**Author:** Sarah Wynn  
+**Published:** 12/7/2026, 9:01:03 PM  
+**Categories:** Crypto Ecosystems, DeFi, Policy, Regulation, CFTC, Kalshi, Prediction Markets, News  
+
+In the filing on Monday, Kalshi said the Supreme Court could intervene if the lower courts remain divided following the CFTC's rulemaking.
+
+📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152)
+
+---
+
+## 2. TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act
+
+**Author:** Yogita Khatri  
+**Published:** 12/7/2026, 8:41:02 PM  
+**Categories:** Congress, Markets, People, Policy, Regulation, U.S. Policymaking, CFTC, Clarity Act, SEC, News  
+
+The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.
+
+📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159)
+
+---
+
+## 3. Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments
+
+**Author:** Yogita Khatri  
+**Published:** 12/7/2026, 7:33:03 PM  
+**Categories:** Companies, Crypto Ecosystems, Markets, Public Equities, Web3, AI, Crypto Treasuries, News  
+
+Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.
+
+📖 [Read original article](https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139)
+
+---
+
+## 4. DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall
+
+**Author:** Jason Shubnell  
+**Published:** 12/7/2026, 6:40:03 PM  
+**Categories:** Companies, Crypto Ecosystems, Equities, Layer 1s, Market Updates, Markets, Public Equities, Token Projects, Crypto Treasuries, Equity Movers, Solana, News  
+
+DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.
+
+📖 [Read original article](https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134)
+
+---
+
+## 5. DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027
 
 **Author:** Jason Shubnell  
 **Published:** 12/7/2026, 4:46:42 PM  
@@ -23,7 +71,7 @@ DTCC is moving tokenized equities closer to functional parity with traditional s
 
 ---
 
-## 2. Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy
+## 6. Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy
 
 **Author:** James Hunt  
 **Published:** 12/7/2026, 4:30:15 PM  
@@ -35,7 +83,7 @@ Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BT
 
 ---
 
-## 3. BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push
+## 7. BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push
 
 **Author:** Jason Shubnell  
 **Published:** 12/7/2026, 4:17:54 PM  
@@ -47,7 +95,7 @@ The Bitcoin Security Consortium, which includes financial heavyweights, pledged 
 
 ---
 
-## 4. Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end
+## 8. Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end
 
 **Author:** James Hunt  
 **Published:** 12/7/2026, 3:38:54 PM  
@@ -59,7 +107,7 @@ Elon Musk said Bitcoin had time to upgrade its cryptography and forecast "univer
 
 ---
 
-## 5. Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH
+## 9. Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH
 
 **Author:** Brian Danga  
 **Published:** 12/7/2026, 2:56:59 PM  
@@ -71,7 +119,7 @@ Bitmine bought 8,623 ETH, bringing its treasury to 6.1 million ETH as Tom Lee cr
 
 ---
 
-## 6. Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears
+## 10. Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears
 
 **Author:** James Hunt  
 **Published:** 12/7/2026, 1:09:43 PM  
@@ -83,7 +131,7 @@ Strategy's total holdings account for more than 4% of bitcoin's supply cap, but 
 
 ---
 
-## 7. Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt
+## 11. Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt
 
 **Author:** Brian Danga  
 **Published:** 12/7/2026, 11:03:45 AM  
@@ -95,7 +143,7 @@ The Smarter Web Company sold 805 BTC, reducing its bitcoin holdings by 28%, to f
 
 ---
 
-## 8. Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion
+## 12. Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion
 
 **Author:** Timmy Shen  
 **Published:** 12/7/2026, 10:32:16 AM  
@@ -107,7 +155,7 @@ Seturion aims to build a pan-European blockchain-based platform designed to supp
 
 ---
 
-## 9. Lloyds launches blockchain wallet for tokenized deposits and money market funds
+## 13. Lloyds launches blockchain wallet for tokenized deposits and money market funds
 
 **Author:** James Hunt  
 **Published:** 12/7/2026, 10:21:59 AM  
@@ -119,7 +167,7 @@ Lloyds has launched a blockchain wallet for corporate clients to use tokenized d
 
 ---
 
-## 10. Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record
+## 14. Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record
 
 **Author:** Timmy Shen  
 **Published:** 12/7/2026, 6:11:51 AM  
