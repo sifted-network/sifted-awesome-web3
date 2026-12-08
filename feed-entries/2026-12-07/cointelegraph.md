@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-07"
 date: "2026-12-07"
 source: "Cointelegraph"
-count: 17
+count: 11
 ---
 
 # Cointelegraph - 2026-12-07
 
-17 items collected.
+11 items collected.
 
 ---
 
@@ -140,77 +140,5 @@ Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 mill
 Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.
 
 📖 [Read original article](https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 12. Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/7/2026, 11:38:28 AM  
-**Categories:** Latest News  
-
-Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.
-
-📖 [Read original article](https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 13. BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week
-
-**Author:** Cointelegraph by William Suberg  
-**Published:** 12/7/2026, 10:36:57 AM  
-**Categories:** Markets  
-
-Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.
-
-📖 [Read original article](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 14. UK targets near-final tokenized securities framework by mid-2028
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/7/2026, 10:08:30 AM  
-**Categories:** Latest News  
-
-The FCA will publish guidance on tokenized versions of existing securities in the first quarter of 2027 and plans to consult on tokenized gold in the first half.
-
-📖 [Read original article](https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 15. Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/7/2026, 8:40:22 AM  
-**Categories:** Markets  
-
-US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 16. BN254 explained: What Ethereum’s warning means for crypto
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/7/2026, 6:00:11 AM  
-**Categories:** Latest News  
-
-Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.
-
-📖 [Read original article](https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 17. NSA mulls restrictions on AI-powered cryptography research: Reuters
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/7/2026, 12:57:00 AM  
-**Categories:** Latest News  
-
-Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.
-
-📖 [Read original article](https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
