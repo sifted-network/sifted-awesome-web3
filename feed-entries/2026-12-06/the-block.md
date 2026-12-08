@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-06"
 date: "2026-12-06"
 source: "The Block"
-count: 4
+count: 3
 ---
 
 # The Block - 2026-12-06
 
-4 items collected.
+3 items collected.
 
 ---
 
@@ -44,17 +44,5 @@ The report follows OpenAI and Anthropic's disclosure on Saturday that their unre
 Buterin said "whisper networks" point to elliptic curves, the math behind most crypto signatures, having been "significantly weakened."
 
 📖 [Read original article](https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816)
-
----
-
-## 4. Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds
-
-**Author:** Zack Abrams  
-**Published:** 12/6/2026, 5:14:44 PM  
-**Categories:** Crypto Ecosystems, DeFi, News  
-
-The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.
-
-📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811)
 
 ---
