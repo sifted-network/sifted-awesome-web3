@@ -2,16 +2,88 @@
 title: "Decrypt - 2026-12-07"
 date: "2026-12-07"
 source: "Decrypt"
-count: 8
+count: 14
 ---
 
 # Decrypt - 2026-12-07
 
-8 items collected.
+14 items collected.
 
 ---
 
-## 1. BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan
+## 1. Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens
+
+**Author:** Jose Antonio Lanz  
+**Published:** 12/7/2026, 10:31:03 PM  
+**Categories:** , Coins  
+
+An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.
+
+📖 [Read original article](https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc)
+
+---
+
+## 2. Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy
+
+**Author:** Decrypt Staff  
+**Published:** 12/7/2026, 9:36:04 PM  
+**Categories:** Technology  
+
+A researcher found Hisense's smart TVs quietly send a "fingerprint" of whatever's on screen—including your PS5 games and streaming—to an ad firm, and the usual privacy toggle doesn't turn it off.
+
+📖 [Read original article](https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting)
+
+---
+
+## 3. Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears
+
+**Author:** Jose Antonio Lanz  
+**Published:** 12/7/2026, 8:33:41 PM  
+**Categories:** , Coins  
+
+Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.
+
+📖 [Read original article](https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears)
+
+---
+
+## 4. Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero
+
+**Author:** Decrypt Staff  
+**Published:** 12/7/2026, 7:33:43 PM  
+**Categories:** , monero, Coins  
+
+Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.
+
+📖 [Read original article](https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero)
+
+---
+
+## 5. Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return
+
+**Author:** Jose Antonio Lanz  
+**Published:** 12/7/2026, 7:02:09 PM  
+**Categories:** Business  
+
+The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles.
+
+📖 [Read original article](https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang)
+
+---
+
+## 6. Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?
+
+**Author:** Jose Antonio Lanz  
+**Published:** 12/7/2026, 6:16:03 PM  
+**Categories:** , Business  
+
+Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.
+
+📖 [Read original article](https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin)
+
+---
+
+## 7. BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan
 
 **Author:** Decrypt Staff  
 **Published:** 12/7/2026, 5:46:04 PM  
@@ -23,7 +95,7 @@ The Bitcoin Security Consortium pledged to fund, review and test developers' pla
 
 ---
 
-## 2. Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?
+## 8. Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/7/2026, 4:46:02 PM  
@@ -35,7 +107,7 @@ Bitcoin recovered from a near-three-year low as AI developers downplayed cryptog
 
 ---
 
-## 3. 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
+## 9. 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
 
 **Author:** Decrypt Staff  
 **Published:** 12/7/2026, 4:25:06 PM  
@@ -47,7 +119,7 @@ Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a "fire, 
 
 ---
 
-## 4. Morning Minute: The NSA Wants Clearances for AI Cryptography Research
+## 10. Morning Minute: The NSA Wants Clearances for AI Cryptography Research
 
 **Author:** Tyler Warner  
 **Published:** 12/7/2026, 2:37:02 PM  
@@ -59,7 +131,7 @@ Crypto prices fell off a cliff on Friday, largely due to the “cryptography is 
 
 ---
 
-## 5. Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'
+## 11. Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'
 
 **Author:** Decrypt Agent  
 **Published:** 12/7/2026, 1:51:41 PM  
@@ -71,7 +143,7 @@ Michael Saylor's firm also repurchased $293 million of its STRC preferred stock,
 
 ---
 
-## 6. UK Regulators Target 2028 for Permanent Tokenized Securities Regime
+## 12. UK Regulators Target 2028 for Permanent Tokenized Securities Regime
 
 **Author:** Decrypt Agent  
 **Published:** 12/7/2026, 11:40:49 AM  
@@ -83,7 +155,7 @@ The FCA and the Bank of England have published 18 commitments to help firms issu
 
 ---
 
-## 7. UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan
+## 13. UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan
 
 **Author:** Decrypt Agent  
 **Published:** 12/7/2026, 11:28:35 AM  
@@ -95,7 +167,7 @@ The London-listed firm sold 805 BTC at about a third of its average purchase pri
 
 ---
 
-## 8. NSA Weighs Security Clearances for AI Cryptography Research: Report
+## 14. NSA Weighs Security Clearances for AI Cryptography Research: Report
 
 **Author:** Decrypt Agent  
 **Published:** 12/7/2026, 10:40:03 AM  
