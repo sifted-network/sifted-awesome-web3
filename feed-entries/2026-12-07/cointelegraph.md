@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-07"
 date: "2026-12-07"
 source: "Cointelegraph"
-count: 11
+count: 6
 ---
 
 # Cointelegraph - 2026-12-07
 
-11 items collected.
+6 items collected.
 
 ---
 
@@ -80,65 +80,5 @@ Nine Bitcoin Security Consortium members have pledged resources to help implemen
 Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.
 
 📖 [Read original article](https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 7. Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse
-
-**Author:** Cointelegraph by William Suberg  
-**Published:** 12/7/2026, 5:17:35 PM  
-**Categories:** Markets  
-
-Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 8. NYSE parent ICE to allow USDC as collateral for crypto futures
-
-**Author:** Cointelegraph by Nate Kostar  
-**Published:** 12/7/2026, 4:52:29 PM  
-**Categories:** Latest News  
-
-The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.
-
-📖 [Read original article](https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 9. UK to extend digital securities sandbox to 2032 under Project Athena
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/7/2026, 1:51:07 PM  
-**Categories:** Latest News  
-
-The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.
-
-📖 [Read original article](https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 10. Strategy buys 500 Bitcoin despite $24B in unrealized losses
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/7/2026, 1:29:45 PM  
-**Categories:** Latest News  
-
-Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.
-
-📖 [Read original article](https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 11. Bitcoin’s AI security risks are harder to predict than quantum threats
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/7/2026, 1:08:46 PM  
-**Categories:** Latest News  
-
-Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.
-
-📖 [Read original article](https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
