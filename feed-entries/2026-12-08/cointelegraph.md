@@ -2,16 +2,76 @@
 title: "Cointelegraph - 2026-12-08"
 date: "2026-12-08"
 source: "Cointelegraph"
-count: 19
+count: 23
 ---
 
 # Cointelegraph - 2026-12-08
 
-19 items collected.
+23 items collected.
 
 ---
 
-## 1. Bitcoin consolidates near $47K as traders await Fed’s tone on rates
+## 1. GameStop empties Bitcoin holdings less than 18 months after first buy
+
+**Author:** Cointelegraph by Felix Ng  
+**Published:** 12/8/2026, 11:35:03 PM  
+**Categories:** Latest News  
+
+GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.
+
+📖 [Read original article](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 2. Here’s what happened in crypto today
+
+**Author:** Cointelegraph by Ana Paula Pereira  
+**Published:** 12/8/2026, 10:34:51 PM  
+**Categories:** Latest News  
+
+Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+
+📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 3. Nexo eyes two crypto exchange deals before year-end as funding tightens
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/8/2026, 9:19:13 PM  
+**Categories:** Latest News  
+
+The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.
+
+📖 [Read original article](https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 4. Tether plans stake in Ethena Labs to widen its DeFi reach
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/8/2026, 7:36:24 PM  
+**Categories:** Latest News  
+
+Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.
+
+📖 [Read original article](https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 5. Crypto in 401(k)s gets new ground rules from US Labor Department
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/8/2026, 6:14:25 PM  
+**Categories:** Latest News  
+
+The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.
+
+📖 [Read original article](https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 6. Bitcoin consolidates near $47K as traders await Fed’s tone on rates
 
 **Author:** Cointelegraph by William Suberg  
 **Published:** 12/8/2026, 5:01:59 PM  
@@ -23,7 +83,7 @@ Thin crypto liquidity could amplify volatility as traders await the Fed’s rate
 
 ---
 
-## 2. SEC proposes broker-dealer overhaul to bring crypto, securities under one roof
+## 7. SEC proposes broker-dealer overhaul to bring crypto, securities under one roof
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/8/2026, 4:18:59 PM  
@@ -35,7 +95,7 @@ The US SEC’s proposed rules could make it easier for traditional financial fir
 
 ---
 
-## 3. Should Bitcoin honor old keys if quantum computers can forge signatures?
+## 8. Should Bitcoin honor old keys if quantum computers can forge signatures?
 
 **Author:** Cointelegraph by Adrian Zmudzinski  
 **Published:** 12/8/2026, 3:43:28 PM  
@@ -47,7 +107,7 @@ BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant 
 
 ---
 
-## 4. Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi
+## 9. Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/8/2026, 3:29:27 PM  
@@ -59,7 +119,7 @@ Blockchain security firm Immunefi confirmed 37 critical security flaws in Novemb
 
 ---
 
-## 5. ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms
+## 10. ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/8/2026, 2:20:01 PM  
@@ -71,19 +131,7 @@ A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend
 
 ---
 
-## 6. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Yohan Yun  
-**Published:** 12/8/2026, 2:18:07 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 7. Zcash poll sees near-unanimous support for quantum security measures
+## 11. Zcash poll sees near-unanimous support for quantum security measures
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/8/2026, 1:43:40 PM  
@@ -95,7 +143,7 @@ Zcash developers are accelerating efforts to protect the network against cryptog
 
 ---
 
-## 8. Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu
+## 12. Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/8/2026, 1:30:00 PM  
@@ -107,7 +155,7 @@ CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and wei
 
 ---
 
-## 9. Qivalis begins euro stablecoin rollout on Ethereum with select partners
+## 13. Qivalis begins euro stablecoin rollout on Ethereum with select partners
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/8/2026, 12:33:11 PM  
@@ -119,7 +167,7 @@ Partners can now integrate EURqi into their systems as Qivalis tests issuance an
 
 ---
 
-## 10. EU weighs KuCoin transaction ban in new Russia sanctions package
+## 14. EU weighs KuCoin transaction ban in new Russia sanctions package
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/8/2026, 12:11:06 PM  
@@ -131,7 +179,7 @@ Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian e
 
 ---
 
-## 11. ApeChain plans restart after $9.9M exploit and OpenAI security checks
+## 15. ApeChain plans restart after $9.9M exploit and OpenAI security checks
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/8/2026, 11:00:47 AM  
@@ -143,7 +191,7 @@ Yuga Labs said a patch passed initial tests and was under external review ahead 
 
 ---
 
-## 12. Singapore’s largest bank opens its gold vault to retail with 1-gram tokens
+## 16. Singapore’s largest bank opens its gold vault to retail with 1-gram tokens
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/8/2026, 10:31:57 AM  
@@ -155,7 +203,7 @@ DBS and POSB customers can trade gold tokens through the digibank app, with each
 
 ---
 
-## 13. BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures
+## 17. BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/8/2026, 10:03:06 AM  
@@ -167,7 +215,7 @@ Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 byt
 
 ---
 
-## 14. Fidelity’s $340M haul drags Bitcoin ETFs out of slump
+## 18. Fidelity’s $340M haul drags Bitcoin ETFs out of slump
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/8/2026, 8:31:57 AM  
@@ -179,7 +227,7 @@ US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s 
 
 ---
 
-## 15. Ionic Digital sells remaining Bitcoin for $175M to fund data center push
+## 19. Ionic Digital sells remaining Bitcoin for $175M to fund data center push
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/8/2026, 7:43:49 AM  
@@ -191,7 +239,7 @@ Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans 
 
 ---
 
-## 16. Can Bitcoin ETFs meet redemptions during a quantum upgrade?
+## 20. Can Bitcoin ETFs meet redemptions during a quantum upgrade?
 
 **Author:** Cointelegraph by Adrian Zmudzinski  
 **Published:** 12/8/2026, 5:57:10 AM  
@@ -203,7 +251,7 @@ BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redempt
 
 ---
 
-## 17. Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography
+## 21. Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/8/2026, 4:57:35 AM  
@@ -215,7 +263,7 @@ The proposal would introduce two new signature schemes and introduce a “tripwi
 
 ---
 
-## 18. Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap
+## 22. Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/8/2026, 3:22:43 AM  
@@ -227,7 +275,7 @@ Founding members of the “Post-Quantum Readiness Group” will work toward comm
 
 ---
 
-## 19. Tornado Cash bleeds $44M after Ethereum’s cryptography warning
+## 23. Tornado Cash bleeds $44M after Ethereum’s cryptography warning
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/8/2026, 12:57:41 AM  
