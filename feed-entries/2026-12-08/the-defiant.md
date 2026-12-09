@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-08"
 date: "2026-12-08"
 source: "The Defiant"
-count: 61
+count: 51
 ---
 
 # The Defiant - 2026-12-08
 
-61 items collected.
+51 items collected.
 
 ---
 
@@ -620,125 +620,5 @@ Squads says Falcon-512 works in a mainnet test but isn’t available to Altitude
 The publisher seeks damages and a court order to destroy AI models and training datasets that incorporate the Times works at issue.
 
 📖 [Read original article](https://thedefiant.io/frontier/ai/new-york-times-sues-spacex-s-ai-unit-over-grok-copyright-claims)
-
----
-
-## 52. Yuga Wallet Holds 142 Million APE as ApeChain Stays Halted
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 8:46:50 AM  
-**Categories:** -  
-
-The Ethereum wallet holds enough ApeCoin to cover the Dec. 2 bridge loss. Yuga’s CEO is targeting a Tuesday restart, but ApeChain’s NFT staking withdrawals remain blocked.
-
-📖 [Read original article](https://thedefiant.io/news/hacks/yuga-wallet-holds-142-million-ape-as-apechain-stays-halted)
-
----
-
-## 53. FASB Draft Would Keep Some Loaned Crypto on Balance Sheets
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 7:14:47 AM  
-**Categories:** -  
-
-For qualifying loans, fair value would reflect the risk that borrowers won’t meet their obligations. The draft would also extend fair-value accounting to certain wrapped and receipt tokens.
-
-📖 [Read original article](https://thedefiant.io/converge/regulation/fasb-draft-would-keep-some-loaned-crypto-on-balance-sheets)
-
----
-
-## 54. Polygon Moves Salvador Mainnet Fork Target to Dec. 14
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 6:02:47 AM  
-**Categories:** -  
-
-Mainnet nodes running beta builds would split off at the old fork block. Salvador lets anyone trigger the return of native POL from five blocked addresses.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/polygon-moves-salvador-mainnet-fork-target-to-dec-14)
-
----
-
-## 55. DBS Brings Tokenized Gold to Singapore Retail Investors
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 6:01:51 AM  
-**Categories:** -  
-
-The minimum purchase is one gram of gold held in a DBS vault. The bank is still working on letting customers redeem tokens for bullion.
-
-📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/dbs-brings-tokenized-gold-to-singapore-retail-investors)
-
----
-
-## 56. Fluid Restores Smart Debt Swaps After Security Pause
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 4:43:27 AM  
-**Categories:** -  
-
-The fix went live on Ethereum about seven hours before Fluid’s announcement. Smart Debt borrowers can again earn swap fees to offset interest.
-
-📖 [Read original article](https://thedefiant.io/news/security/fluid-restores-smart-debt-swaps-after-security-pause)
-
----
-
-## 57. DeFi’s Total Value Locked Falls Below $60 Billion
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 4:36:54 AM  
-**Categories:** -  
-
-DefiLlama’s daily data show a nearly 65% drop from the October 2025 high. That’s a decline in dollar value, not a measure of withdrawals.
-
-📖 [Read original article](https://thedefiant.io/news/defi/defi-s-total-value-locked-falls-below-60-billion)
-
----
-
-## 58. Forward Industries Says It Isn’t Selling Deposited SOL
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 2:59:42 AM  
-**Categories:** -  
-
-About 636,000 SOL moved between wallets Arkham labels as Forward custody and a FalconX deposit address. The transfer was equivalent to roughly 7.3% of Forward’s Nov. 9 holdings.
-
-📖 [Read original article](https://thedefiant.io/news/markets/forward-industries-says-it-isn-t-selling-deposited-sol)
-
----
-
-## 59. Chainlink Targets 2027 for Post-Quantum Security Rollout
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 1:45:02 AM  
-**Categories:** -  
-
-The oracle network plans to pair existing cryptography with quantum-resistant algorithms. It has started implementation but has not announced a production launch.
-
-📖 [Read original article](https://thedefiant.io/news/security/chainlink-targets-2027-for-post-quantum-security-rollout)
-
----
-
-## 60. Anthropic Mathematician Claims Claude-Aided Proofs
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 12:26:43 AM  
-**Categories:** -  
-
-Levent Alpöge says he and a colleague used Claude to tackle the abc conjecture and other problems. AlphaXiv says the linked files contain theorem statements, not full proofs.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs)
-
----
-
-## 61. Zcash Labs Expects Public Test of Post-Quantum Addresses
-
-**Author:** The Defiant  
-**Published:** 12/8/2026, 12:02:14 AM  
-**Categories:** -  
-
-The test would let wallet developers try a new way to authorize public ZEC payments. Tyler Winklevoss predicts the new transparent addresses will go live on mainnet next week, but the upgrade draft sets no activation block.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/zcash-labs-expects-public-test-of-post-quantum-addresses)
 
 ---
