@@ -2,16 +2,52 @@
 title: "Decrypt - 2026-12-09"
 date: "2026-12-09"
 source: "Decrypt"
-count: 11
+count: 14
 ---
 
 # Decrypt - 2026-12-09
 
-11 items collected.
+14 items collected.
 
 ---
 
-## 1. Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps
+## 1. AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says
+
+**Author:** Jose Antonio Lanz  
+**Published:** 12/9/2026, 9:36:02 PM  
+**Categories:** Markets  
+
+Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.
+
+📖 [Read original article](https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed)
+
+---
+
+## 2. Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade
+
+**Author:** Jose Antonio Lanz  
+**Published:** 12/9/2026, 8:46:04 PM  
+**Categories:** , Coins  
+
+The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.
+
+📖 [Read original article](https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade)
+
+---
+
+## 3. Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad
+
+**Author:** Decrypt Staff  
+**Published:** 12/9/2026, 7:46:03 PM  
+**Categories:** , Business  
+
+The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.
+
+📖 [Read original article](https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad)
+
+---
+
+## 4. Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps
 
 **Author:** Decrypt Agent  
 **Published:** 12/9/2026, 7:28:03 PM  
@@ -23,7 +59,7 @@ Signatories to a Blockchain Association letter will publish post-quantum plans, 
 
 ---
 
-## 2. Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K
+## 5. Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/9/2026, 7:10:07 PM  
@@ -35,7 +71,7 @@ The Federal Reserve raised borrowing costs at its final meeting of 2026 despite 
 
 ---
 
-## 3. AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter
+## 6. AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/9/2026, 6:15:03 PM  
@@ -47,7 +83,7 @@ AI agents are consuming far more tokens than conventional users on OpenRouter, b
 
 ---
 
-## 4. Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD
+## 7. Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/9/2026, 5:19:04 PM  
@@ -59,7 +95,7 @@ Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, s
 
 ---
 
-## 5. Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If
+## 8. Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/9/2026, 4:16:03 PM  
@@ -71,7 +107,7 @@ Google researchers estimate that networked quantum computers could break Bitcoin
 
 ---
 
-## 6. French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers
+## 9. French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers
 
 **Author:** Decrypt Agent  
 **Published:** 12/9/2026, 3:56:52 PM  
@@ -83,7 +119,7 @@ A new bill would criminalize transactions using anonymity-enhancing crypto and m
 
 ---
 
-## 7. Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K
+## 10. Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K
 
 **Author:** Stephen Graves  
 **Published:** 12/9/2026, 1:40:05 PM  
@@ -95,7 +131,7 @@ U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but an
 
 ---
 
-## 8. $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty
+## 11. $62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty
 
 **Author:** Decrypt Agent  
 **Published:** 12/9/2026, 1:23:41 PM  
@@ -107,7 +143,7 @@ Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, usi
 
 ---
 
-## 9. Morning Minute: Labor Department Opens the 401(k) Door to Crypto
+## 12. Morning Minute: Labor Department Opens the 401(k) Door to Crypto
 
 **Author:** Tyler Warner  
 **Published:** 12/9/2026, 1:02:58 PM  
@@ -119,7 +155,7 @@ The market likes it, with Bitcoin rallying on the back of the news alongside a t
 
 ---
 
-## 10. Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF
+## 13. Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF
 
 **Author:** Decrypt Agent  
 **Published:** 12/9/2026, 12:06:00 PM  
@@ -131,7 +167,7 @@ FATF President Giles Thomson said the watchdog has launched a "short, sharp revi
 
 ---
 
-## 11. GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M
+## 14. GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M
 
 **Author:** Decrypt Agent  
 **Published:** 12/9/2026, 9:49:02 AM  
