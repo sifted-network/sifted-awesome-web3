@@ -2,16 +2,268 @@
 title: "The Defiant - 2026-12-09"
 date: "2026-12-09"
 source: "The Defiant"
-count: 49
+count: 70
 ---
 
 # The Defiant - 2026-12-09
 
-49 items collected.
+70 items collected.
 
 ---
 
-## 1. Tether Says USDT Reserve Cushion Is Above $6 Billion
+## 1. Polymarket Lists Perps on Perplexity, Cognition and Anduril
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 11:03:08 PM  
+**Categories:** -  
+
+The cash-settled contracts offer up to 3x leverage without conveying shares. Polymarket bars traders in the US and Canada from placing orders.
+
+📖 [Read original article](https://thedefiant.io/news/defi/polymarket-lists-perps-on-perplexity-cognition-and-anduril)
+
+---
+
+## 2. Rivian Plans to Bring Claude to Its In-Car Assistant
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 10:48:39 PM  
+**Categories:** -  
+
+A demo showed the AI summarizing Slack messages and building a grocery order by voice. Rivian hasn’t announced a launch date.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/rivian-plans-to-bring-claude-to-its-in-car-assistant)
+
+---
+
+## 3. Asterium Prepares to List Tokens Backed by Uzbek Equities on Its Proprietary Mirasmanda Blockchain
+
+**Author:** BTC Wire  
+**Published:** 12/9/2026, 10:09:41 PM  
+**Categories:** -  
+
+The upcoming listing of four investment tokens will expand the range of assets on Asterium’s proprietary blockchain, which also provides the infrastructure for a stablecoin pilot under Uzbekistan’s special legal regime.
+
+📖 [Read original article](https://thedefiant.io/news/tradfi-and-fintech/asterium-list-tokens-backed-uzbek-equities-mirasmanda-blockchain)
+
+---
+
+## 4. Nvidia Files Delayed 10-Q, Discloses Government Probes
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 10:04:52 PM  
+**Categories:** -  
+
+The chipmaker said the control weaknesses it identified caused no errors in its financial statements, but warned that its review of Taiwan shipments could lead to material penalties.
+
+📖 [Read original article](https://thedefiant.io/frontier/technology/nvidia-files-delayed-10-q-discloses-government-probes)
+
+---
+
+## 5. Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 9:57:47 PM  
+**Categories:** -  
+
+The reinstated CEO won’t participate in any cash incentive plan through fiscal 2028. He’ll receive no new stock awards in the annual pay review expected in March 2027.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/nvidia-cuts-jensen-huang-s-base-salary-to-1-after-benefit-deductions)
+
+---
+
+## 6. Nvidia Files Delayed 10-Q, Warns of Possible Export Fines
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 9:49:33 PM  
+**Categories:** -  
+
+The chipmaker’s headline earnings figures matched its November release, but the filing put investors on notice that penalties tied to Taiwan deliveries could be material.
+
+📖 [Read original article](https://thedefiant.io/frontier/technology/nvidia-files-delayed-10-q-warns-of-possible-export-fines)
+
+---
+
+## 7. Amca Raises $960 Million to Redesign Hard-to-Source Parts
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 9:44:54 PM  
+**Categories:** -  
+
+Andreessen Horowitz led the $660 million equity portion. J.P. Morgan and Erebor Bank jointly arranged $300 million in debt.
+
+📖 [Read original article](https://thedefiant.io/frontier/technology/amca-raises-960-million-to-redesign-hard-to-source-parts)
+
+---
+
+## 8. Ethereum Foundation Publishes Post-Quantum Signing Spec
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 9:37:45 PM  
+**Categories:** -  
+
+The leanSPHINCS proposal gives wallet and client developers a design to test ahead of Hegotá. Its signatures are about 27% smaller than those in the version still referenced by draft EIP-8141.
+
+📖 [Read original article](https://thedefiant.io/news/infrastructure/ethereum-foundation-publishes-post-quantum-signing-spec)
+
+---
+
+## 9. Broadcom Sees $38.7 Billion Quarter as AI Chip Sales Rise
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 9:29:17 PM  
+**Categories:** -  
+
+The chipmaker expects $26 billion from AI semiconductors in fiscal Q1 after sales in that business exceeded its own forecast last quarter.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/broadcom-sees-38-7-billion-quarter-as-ai-chip-sales-rise)
+
+---
+
+## 10. OpenAI Estimates the Footprint of ChatGPT and Codex Queries
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 9:18:40 PM  
+**Categories:** -  
+
+The median request used 0.33 watt-hours in the company’s study, but longer jobs pushed the average to 2.9 watt-hours.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/openai-estimates-the-footprint-of-chatgpt-and-codex-queries)
+
+---
+
+## 11. BoursoBank Plans Direct Crypto Trading in 2027: Report
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 9:18:01 PM  
+**Categories:** -  
+
+Bitpanda would run the service under the French online bank’s brand and receive a share of trading fees, journalist Grégory Raymond reported.
+
+📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/boursobank-plans-direct-crypto-trading-in-2027-report)
+
+---
+
+## 12. Yuga Labs Refills ApeChain Bridge With 138 Million APE
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 9:12:37 PM  
+**Categories:** -  
+
+LayerZero recorded APE transfers in both directions between Ethereum and ApeChain. Yuga also reported normal delivery through Relay.
+
+📖 [Read original article](https://thedefiant.io/news/hacks/yuga-labs-refills-apechain-bridge-with-138-million-ape)
+
+---
+
+## 13. Waters Wins Steering Vote for House Financial Services Chair
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 8:58:33 PM  
+**Categories:** -  
+
+Maxine Waters prevailed 47–17 over Sean Casten, who remains in contention ahead of Thursday’s full Democratic caucus vote.
+
+📖 [Read original article](https://thedefiant.io/news/regulation/waters-wins-steering-vote-for-house-financial-services-chair)
+
+---
+
+## 14. OP Labs Engineer Says He Was Laid Off in Broad Cuts
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 8:57:10 PM  
+**Categories:** -  
+
+Paul Dowman said OP Labs cut about half its staff. Separately, Optimism postponed a proof upgrade meant to shorten withdrawals to Ethereum.
+
+📖 [Read original article](https://thedefiant.io/news/people/op-labs-engineer-says-he-was-laid-off-in-broad-cuts)
+
+---
+
+## 15. Midjourney V9 Adds Live Image Previews and 4K Upscaling
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 8:45:04 PM  
+**Categories:** -  
+
+Midjourney says its new image models handle longer prompts and paragraph-length text. The redesigned site is rolling out gradually.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling)
+
+---
+
+## 16. ChatGPT Can Cut Off Chats That Raise Violence Concerns
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 8:33:12 PM  
+**Categories:** -  
+
+OpenAI is gradually rolling out safeguards developed with Moonshot, including in-chat warnings and 24-hour account pauses.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/chatgpt-can-cut-off-chats-that-raise-violence-concerns)
+
+---
+
+## 17. NIST Drafts First Update to Its AI Risk Framework
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 8:29:51 PM  
+**Categories:** -  
+
+The voluntary guidance gets a new name: Super Intelligence Risk Management Framework. Public comments are due Feb. 8, 2027.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/nist-drafts-first-update-to-its-ai-risk-framework)
+
+---
+
+## 18. Bitcoin Slips Below $50,000 After Fed Raises Rates
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 8:17:57 PM  
+**Categories:** -  
+
+Bitcoin fell as much as 4.2% on Coinbase in the hour after the quarter-point hike. Fed officials also raised their median rate projection for the end of 2027.
+
+📖 [Read original article](https://thedefiant.io/news/markets/bitcoin-slips-below-50-000-after-fed-raises-rates)
+
+---
+
+## 19. Anza Says Solana’s Third Rent Cut Is Live on Mainnet
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 8:00:53 PM  
+**Categories:** -  
+
+At the rate Anza reported, the refundable deposit to open a token account is nearly half what it was. Two more cuts are planned.
+
+📖 [Read original article](https://thedefiant.io/news/blockchains/anza-says-solana-s-third-rent-cut-is-live-on-mainnet)
+
+---
+
+## 20. Compound Committee Proposes Taking Over Execution Of DAO Decisions
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 8:00:25 PM  
+**Categories:** -  
+
+The Treasury Management Committee would hold the admin role on Compound's Timelock with no fixed end date. Proposals passed through the Governor could not be executed during the term.
+
+📖 [Read original article](https://thedefiant.io/news/defi/compound-tmc-proposes-taking-over-execution-of-dao-decisions)
+
+---
+
+## 21. Warsh Says ‘Super Intelligence’ Is Shaping the US Economy
+
+**Author:** The Defiant  
+**Published:** 12/9/2026, 7:48:46 PM  
+**Categories:** -  
+
+The Fed chair discussed advanced AI in his assessment of economic growth. The central bank raised its benchmark rate by a quarter point, citing elevated inflation.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/warsh-says-super-intelligence-is-shaping-the-us-economy)
+
+---
+
+## 22. Tether Says USDT Reserve Cushion Is Above $6 Billion
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 7:27:18 PM  
@@ -23,7 +275,7 @@ The stablecoin issuer says USDT remains fully backed. Its September attestation 
 
 ---
 
-## 2. Binance Says AI Stock Perps Topped BTC Perp on Nov. 11
+## 23. Binance Says AI Stock Perps Topped BTC Perp on Nov. 11
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 7:11:27 PM  
@@ -35,7 +287,7 @@ The 14 equity contracts traded $224 billion in November, 2.4 times their October
 
 ---
 
-## 3. Nscale and Anyscale Swap Buyout for AI Partnership
+## 24. Nscale and Anyscale Swap Buyout for AI Partnership
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 7:10:53 PM  
@@ -47,7 +299,7 @@ Anyscale will stay independent and plans to bundle GPUs with its software. The t
 
 ---
 
-## 4. Aave Labs Proposes USAT for Up to 80% of App Vault
+## 25. Aave Labs Proposes USAT for Up to 80% of App Vault
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 7:01:30 PM  
@@ -59,7 +311,7 @@ The proposal would route consumer savings into Aave V4 lending on Avalanche whil
 
 ---
 
-## 5. Magic Exits Frontier AI Race to Focus on Alignment
+## 26. Magic Exits Frontier AI Race to Focus on Alignment
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:56:24 PM  
@@ -71,7 +323,7 @@ The lab is offering GPU infrastructure services to help fund safety research. Co
 
 ---
 
-## 6. Exa Raises $500 Million to Take AI Search Beyond the Web
+## 27. Exa Raises $500 Million to Take AI Search Beyond the Web
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:48:59 PM  
@@ -83,7 +335,7 @@ Menlo Ventures led the round at a $7 billion valuation. Exa says it has begun in
 
 ---
 
-## 7. Rivian Puts Its Own Driving Chip in Cars and Servers
+## 28. Rivian Puts Its Own Driving Chip in Cars and Servers
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:42:34 PM  
@@ -95,7 +347,7 @@ Matching processors let Rivian test driving software in simulation on the same c
 
 ---
 
-## 8. AWS Adds Checkout to AgentCore Shopping Assistants
+## 29. AWS Adds Checkout to AgentCore Shopping Assistants
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:40:52 PM  
@@ -107,7 +359,7 @@ Developers can connect Stripe, PayPal and Amazon Pay through one API. At launch,
 
 ---
 
-## 9. ZetaChain Targets Midnight ET for Solana Migration
+## 30. ZetaChain Targets Midnight ET for Solana Migration
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:31:02 PM  
@@ -119,7 +371,7 @@ The Layer 1 will stop at block 20,755,000. Eligible holders who keep their ZETA 
 
 ---
 
-## 10. AI Spending per Employee Fell in November, Ramp Says
+## 31. AI Spending per Employee Fell in November, Ramp Says
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:29:42 PM  
@@ -131,7 +383,7 @@ The median firm paying for AI spent $16.10 per worker, even as the share of Ramp
 
 ---
 
-## 11. SEC Staff Issue No-Action Letter on Fiat Chain’s WIT
+## 32. SEC Staff Issue No-Action Letter on Fiat Chain’s WIT
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:19:18 PM  
@@ -143,7 +395,7 @@ The proposed public blockchain would use stablecoins for fees and validator paym
 
 ---
 
-## 12. Cloudflare Perp’s 24-Hour Volume Hits $87.7 Million
+## 33. Cloudflare Perp’s 24-Hour Volume Hits $87.7 Million
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:06:42 PM  
@@ -155,7 +407,7 @@ Cloudflare shares fell 7.07% by 12:57 p.m. ET, far more than the Nasdaq Composit
 
 ---
 
-## 13. Stripe Expands Stablecoin-to-Bank Payouts to 51 Currencies
+## 34. Stripe Expands Stablecoin-to-Bank Payouts to 51 Currencies
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:48:48 PM  
@@ -167,7 +419,7 @@ Invited US businesses can pay from Open USD or USDC balances, while recipients g
 
 ---
 
-## 14. Extended’s XTEN Issuer Sets $6.25M Buyback and Burn Budget
+## 35. Extended’s XTEN Issuer Sets $6.25M Buyback and Burn Budget
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:44:10 PM  
@@ -179,7 +431,7 @@ Token issuer Extended Ecosystem Limited bought 10 million XTEN for Extended’s 
 
 ---
 
-## 15. Bitcoin ETFs Draw $632 Million in Two-Day Rebound
+## 36. Bitcoin ETFs Draw $632 Million in Two-Day Rebound
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:40:06 PM  
@@ -191,7 +443,7 @@ Fidelity led both sessions, but the rebound recovered only about 8% of the $7.78
 
 ---
 
-## 16. Venice AI Plans to Halve Annual VVV Token Issuance
+## 37. Venice AI Plans to Halve Annual VVV Token Issuance
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:18:47 PM  
@@ -203,7 +455,7 @@ The three-step cut will reduce the flow of new tokens available for staking rewa
 
 ---
 
-## 17. Ideogram Opens 4.6 Dev Weights With Commercial Limits
+## 38. Ideogram Opens 4.6 Dev Weights With Commercial Limits
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:14:32 PM  
@@ -215,7 +467,7 @@ The 9.3-billion-parameter image editor can run on developers’ own hardware. It
 
 ---
 
-## 18. Google Previews Gemini Minis, Starting With Team Agents
+## 39. Google Previews Gemini Minis, Starting With Team Agents
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 4:08:09 PM  
@@ -227,7 +479,7 @@ The custom assistants can take on recurring jobs. Team minis get their own Works
 
 ---
 
-## 19. FedNow to Support US Leg of Some Cross-Border Payments
+## 40. FedNow to Support US Leg of Some Cross-Border Payments
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 3:56:50 PM  
@@ -239,7 +491,7 @@ Starting Jan. 4, 2027, banks and credit unions that opt in can use FedNow for th
 
 ---
 
-## 20. Brain Implant Startup Kaon Launches With $265 Million
+## 41. Brain Implant Startup Kaon Launches With $265 Million
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 3:55:47 PM  
@@ -251,7 +503,7 @@ Backed by a16z and UC Investments, the startup wants to turn UCSF’s speech-dec
 
 ---
 
-## 21. Ethereum Developers Weigh Faster Post-Quantum Upgrade
+## 42. Ethereum Developers Weigh Faster Post-Quantum Upgrade
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 3:53:37 PM  
@@ -263,7 +515,7 @@ A Dec. 8 working group backed prototyping a faster way to replace validator sign
 
 ---
 
-## 22. JPMorgan Builds In-House AI to Forecast Market Moves
+## 43. JPMorgan Builds In-House AI to Forecast Market Moves
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 3:42:12 PM  
@@ -275,7 +527,7 @@ The bank was already recruiting for its AI Market Lab in September, seeking rese
 
 ---
 
-## 23. Amazon’s Bee Eclipse Brings AI Notes to Phone Calls
+## 44. Amazon’s Bee Eclipse Brings AI Notes to Phone Calls
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 3:40:43 PM  
@@ -287,7 +539,7 @@ The $99.99 recorder is on sale in the US. It also transcribes nearby conversatio
 
 ---
 
-## 24. Tempo Users Can Now Swap Keys Without Moving Funds
+## 45. Tempo Users Can Now Swap Keys Without Moving Funds
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 2:56:07 PM  
@@ -299,7 +551,7 @@ Configurable accounts are live on mainnet. Tempo plans to add its first quantum-
 
 ---
 
-## 25. Bitcoin Trades Above $50,000 on Coinbase After Friday’s Slide
+## 46. Bitcoin Trades Above $50,000 on Coinbase After Friday’s Slide
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 2:54:01 PM  
@@ -311,7 +563,7 @@ Bitcoin rebounded about 20% from Friday’s Coinbase low, but slipped below $50,
 
 ---
 
-## 26. stUSDS Holder Urges Sky to Liquidate Six Vaults
+## 47. stUSDS Holder Urges Sky to Liquidate Six Vaults
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 2:35:35 PM  
@@ -323,7 +575,7 @@ The six SKY-backed loans owe about 2.37 million USDS and fall below Sky’s coll
 
 ---
 
-## 27. Rivian Sets December Start for Hands-Free Route Driving
+## 48. Rivian Sets December Start for Hands-Free Route Driving
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 2:31:26 PM  
@@ -335,7 +587,7 @@ Selected California and Florida owners of the second-generation R1 or the R2 get
 
 ---
 
-## 28. THORChain Targets Dec. 11 for Swap and Bonding Fixes
+## 49. THORChain Targets Dec. 11 for Swap and Bonding Fixes
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 2:12:59 PM  
@@ -347,7 +599,7 @@ The node-approved upgrade clears a path to reopen Ethereum, Avalanche and Base s
 
 ---
 
-## 29. THORChain Nodes Approve Fix for Swap Halts on Three Chains
+## 50. THORChain Nodes Approve Fix for Swap Halts on Three Chains
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 1:57:24 PM  
@@ -359,7 +611,7 @@ The upgrade is slated for Friday. THORChain says it addresses stuck Bitcoin payo
 
 ---
 
-## 30. THORChain Targets Friday for Upgrade With Rujira Patch
+## 51. THORChain Targets Friday for Upgrade With Rujira Patch
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 1:46:11 PM  
@@ -371,7 +623,7 @@ Node operators still have to lift Rujira’s pause. Rujira plans to ask them for
 
 ---
 
-## 31. US Adds Megaspeed Associate to Nvidia Chip Smuggling Case
+## 52. US Adds Megaspeed Associate to Nvidia Chip Smuggling Case
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 12:42:52 PM  
@@ -383,7 +635,7 @@ Prosecutors allege that servers reached China through a Southeast Asian intermed
 
 ---
 
-## 32. Pendle Adds Exit Caps to Limit Damage From Exploits
+## 53. Pendle Adds Exit Caps to Limit Damage From Exploits
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 12:25:51 PM  
@@ -395,7 +647,7 @@ The safeguard is rolling out in stages. Where it’s active, a redemption that e
 
 ---
 
-## 33. MIT to Host a Google Quantum Computer Under Paid Deal
+## 54. MIT to Host a Google Quantum Computer Under Paid Deal
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 11:49:43 AM  
@@ -407,7 +659,7 @@ Google plans to start installation in 2027. MIT expects the machine to be ready 
 
 ---
 
-## 34. Bitcoin Group Sees No Immediate Threat in Quantum Study
+## 55. Bitcoin Group Sees No Immediate Threat in Quantum Study
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 11:45:17 AM  
@@ -419,7 +671,7 @@ Google Quantum AI researchers modeled how a fleet of hypothetical machines could
 
 ---
 
-## 35. South Korea’s Nominal GDP Surges 29.7% as Chips Boom
+## 56. South Korea’s Nominal GDP Surges 29.7% as Chips Boom
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 10:34:16 AM  
@@ -431,7 +683,7 @@ Real output rose 3.5% from a year earlier in the third quarter. A surge in expor
 
 ---
 
-## 36. BitMEX to Raise Fees on Balances Left After Shutdown
+## 57. BitMEX to Raise Fees on Balances Left After Shutdown
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 9:24:59 AM  
@@ -443,7 +695,7 @@ Customers can still log in and withdraw, but a seven-day security hold starts on
 
 ---
 
-## 37. BN254 Attack Estimate Adds to Tornado Cash Warning
+## 58. BN254 Attack Estimate Adds to Tornado Cash Warning
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 8:26:36 AM  
@@ -455,7 +707,7 @@ Raullen Chai’s team solved a challenge on a smaller curve. Its estimates for t
 
 ---
 
-## 38. Bitcoin Quantum Plan Adds Two Ways to Keep Current Curve
+## 59. Bitcoin Quantum Plan Adds Two Ways to Keep Current Curve
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 7:43:45 AM  
@@ -467,7 +719,7 @@ Both new options use P-521. Wallets would still need to build in a hash-based fa
 
 ---
 
-## 39. Kairos Finds No Exchange Flows in 19,300 BTC Miner Sweep
+## 60. Kairos Finds No Exchange Flows in 19,300 BTC Miner Sweep
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 7:29:40 AM  
@@ -479,7 +731,7 @@ The research firm said the early mining rewards had not moved again after reachi
 
 ---
 
-## 40. ApeScan Shows Zero APE in ApeChain Attacker’s Wallet
+## 61. ApeScan Shows Zero APE in ApeChain Attacker’s Wallet
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 6:16:54 AM  
@@ -491,7 +743,7 @@ Yuga Labs says ApeChain erased about 130 million APE at restart. A transfer sent
 
 ---
 
-## 41. Sui Activates Quantum-Resistant Transaction Signing
+## 62. Sui Activates Quantum-Resistant Transaction Signing
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:50:01 AM  
@@ -503,7 +755,7 @@ Protocol 145 accepts the new signatures on their own or in Sui’s current multi
 
 ---
 
-## 42. Firefly Says Service Is Back, Promises 1.2x Repayments
+## 63. Firefly Says Service Is Back, Promises 1.2x Repayments
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:31:28 AM  
@@ -515,7 +767,7 @@ The plan covers qualifying losses in Firefly’s Token Account only. The app tol
 
 ---
 
-## 43. Florida Man Pleaded Guilty in Nvidia Chip Export Case
+## 64. Florida Man Pleaded Guilty in Nvidia Chip Export Case
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:28:00 AM  
@@ -527,7 +779,7 @@ Hon Ning Ho entered his plea in June and was sentenced in September. Prosecutors
 
 ---
 
-## 44. Amber Group Weighs Bids Below Prior Valuation: Report
+## 65. Amber Group Weighs Bids Below Prior Valuation: Report
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 5:26:56 AM  
@@ -539,7 +791,7 @@ The crypto market maker said three weeks ago that it was shifting resources towa
 
 ---
 
-## 45. Trump Aide Pressed Fed Governors for Rate Cuts: CNBC
+## 66. Trump Aide Pressed Fed Governors for Rate Cuts: CNBC
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 3:45:43 AM  
@@ -551,7 +803,7 @@ The weekend email took Trump’s push for lower rates directly to Fed voters. By
 
 ---
 
-## 46. Nvidia’s Rubin Delivers Up to 5x the Tokens per Dollar in Kimi Test
+## 67. Nvidia’s Rubin Delivers Up to 5x the Tokens per Dollar in Kimi Test
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 1:59:02 AM  
@@ -563,7 +815,7 @@ SemiAnalysis found the edge narrowed to about 2x at a higher per-user token-rate
 
 ---
 
-## 47. Kamino Cofounder Reports $13.3M Commodity Vault Queue
+## 68. Kamino Cofounder Reports $13.3M Commodity Vault Queue
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 1:29:06 AM  
@@ -575,7 +827,7 @@ Kamino’s cofounder said the oldest open request was nearly 18 days old and an 
 
 ---
 
-## 48. Marvell CEO Defends Lumentum Deal as Shares Lag Chip ETF
+## 69. Marvell CEO Defends Lumentum Deal as Shares Lag Chip ETF
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 12:58:34 AM  
@@ -587,7 +839,7 @@ Marvell fell 25.3% from the last close before the November announcement through 
 
 ---
 
-## 49. CIA Shares Top-Secret Intelligence With AI Labs, Post Reports
+## 70. CIA Shares Top-Secret Intelligence With AI Labs, Post Reports
 
 **Author:** The Defiant  
 **Published:** 12/9/2026, 12:23:08 AM  
