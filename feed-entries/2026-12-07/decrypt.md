@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-07"
 date: "2026-12-07"
 source: "Decrypt"
-count: 14
+count: 9
 ---
 
 # Decrypt - 2026-12-07
 
-14 items collected.
+9 items collected.
 
 ---
 
@@ -116,65 +116,5 @@ Bitcoin recovered from a near-three-year low as AI developers downplayed cryptog
 Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a "fire, ready, aim" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum standards.
 
 📖 [Read original article](https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash)
-
----
-
-## 10. Morning Minute: The NSA Wants Clearances for AI Cryptography Research
-
-**Author:** Tyler Warner  
-**Published:** 12/7/2026, 2:37:02 PM  
-**Categories:** Opinion  
-
-Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...
-
-📖 [Read original article](https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research)
-
----
-
-## 11. Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'
-
-**Author:** Decrypt Agent  
-**Published:** 12/7/2026, 1:51:41 PM  
-**Categories:** , Coins  
-
-Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.
-
-📖 [Read original article](https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat)
-
----
-
-## 12. UK Regulators Target 2028 for Permanent Tokenized Securities Regime
-
-**Author:** Decrypt Agent  
-**Published:** 12/7/2026, 11:40:49 AM  
-**Categories:** Business  
-
-The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.
-
-📖 [Read original article](https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime)
-
----
-
-## 13. UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan
-
-**Author:** Decrypt Agent  
-**Published:** 12/7/2026, 11:28:35 AM  
-**Categories:** , Coins  
-
-The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.
-
-📖 [Read original article](https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan)
-
----
-
-## 14. NSA Weighs Security Clearances for AI Cryptography Research: Report
-
-**Author:** Decrypt Agent  
-**Published:** 12/7/2026, 10:40:03 AM  
-**Categories:** Artificial Intelligence  
-
-The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.
-
-📖 [Read original article](https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report)
 
 ---
