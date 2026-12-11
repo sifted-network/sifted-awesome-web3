@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-08"
 date: "2026-12-08"
 source: "Decrypt"
-count: 12
+count: 11
 ---
 
 # Decrypt - 2026-12-08
 
-12 items collected.
+11 items collected.
 
 ---
 
@@ -140,17 +140,5 @@ The European Commission says KuCoin has been "significantly frustrating" sanctio
 The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.
 
 📖 [Read original article](https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach)
-
----
-
-## 12. Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report
-
-**Author:** Decrypt Agent  
-**Published:** 12/8/2026, 10:12:57 AM  
-**Categories:** , , Technology  
-
-The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.
-
-📖 [Read original article](https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report)
 
 ---
