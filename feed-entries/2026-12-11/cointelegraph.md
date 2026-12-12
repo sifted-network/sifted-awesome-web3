@@ -2,28 +2,16 @@
 title: "Cointelegraph - 2026-12-11"
 date: "2026-12-11"
 source: "Cointelegraph"
-count: 17
+count: 16
 ---
 
 # Cointelegraph - 2026-12-11
 
-17 items collected.
+16 items collected.
 
 ---
 
-## 1. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Ana Paula Pereira  
-**Published:** 12/11/2026, 9:57:21 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 2. US lawmaker moves to block CFTC’s prediction market framework
+## 1. US lawmaker moves to block CFTC’s prediction market framework
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/11/2026, 9:52:25 PM  
@@ -35,7 +23,7 @@ Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule,
 
 ---
 
-## 3. Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network
+## 2. Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/11/2026, 9:32:38 PM  
@@ -47,7 +35,7 @@ The US crypto payments provider is seeking regulatory approval in Brazil to faci
 
 ---
 
-## 4. Ledger finds 7 more apps affected by private key vulnerability
+## 3. Ledger finds 7 more apps affected by private key vulnerability
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/11/2026, 7:59:39 PM  
@@ -59,7 +47,7 @@ Ledger has expanded its security updates to seven more applications, including K
 
 ---
 
-## 5. Bitcoin eyes $45K as oil tumbles, tech stocks rebound
+## 4. Bitcoin eyes $45K as oil tumbles, tech stocks rebound
 
 **Author:** Cointelegraph by William Suberg  
 **Published:** 12/11/2026, 5:43:44 PM  
@@ -71,7 +59,7 @@ Bitcoin followed US stocks in recovering from early losses as oil prices fell to
 
 ---
 
-## 6. Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook
+## 5. Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/11/2026, 5:05:44 PM  
@@ -83,7 +71,7 @@ The investment bank withdrew its ETF filing eight days after completing the NEOS
 
 ---
 
-## 7. Robinhood event contracts increase 117% as crypto trading volume nearly halves
+## 6. Robinhood event contracts increase 117% as crypto trading volume nearly halves
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/11/2026, 1:15:00 PM  
@@ -95,7 +83,7 @@ Robinhood’s prediction markets are gaining traction as crypto trading slows, l
 
 ---
 
-## 8. Zcash testnet adds post-quantum addresses, freezes Sapling deposits
+## 7. Zcash testnet adds post-quantum addresses, freezes Sapling deposits
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/11/2026, 12:41:31 PM  
@@ -107,7 +95,7 @@ Zcash is testing quantum-resistant signatures for transparent transactions and b
 
 ---
 
-## 9. Ledger says Bitcoin Taproot flaw was patched in November
+## 8. Ledger says Bitcoin Taproot flaw was patched in November
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/11/2026, 11:52:08 AM  
@@ -119,7 +107,7 @@ Ledger faces questions over its November security update after publicly acknowle
 
 ---
 
-## 10. THORChain proposal offers nodes a way to turn away illicit funds
+## 9. THORChain proposal offers nodes a way to turn away illicit funds
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/11/2026, 11:08:00 AM  
@@ -131,7 +119,7 @@ THORChain node operators could screen wallets linked to illicit activity without
 
 ---
 
-## 11. Blockchain.com among first crypto exchanges registered by Nigerian SEC
+## 10. Blockchain.com among first crypto exchanges registered by Nigerian SEC
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/11/2026, 10:02:35 AM  
@@ -143,7 +131,7 @@ Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure 
 
 ---
 
-## 12. Washington state judge rules Coinbase staking is not a security
+## 11. Washington state judge rules Coinbase staking is not a security
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/11/2026, 9:14:53 AM  
@@ -155,7 +143,7 @@ A Washington judge set aside a proposed $4 million fine against Coinbase, ruling
 
 ---
 
-## 13. Bitcoin extends losses as AI financing fears hit Asian stocks
+## 12. Bitcoin extends losses as AI financing fears hit Asian stocks
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/11/2026, 7:58:36 AM  
@@ -167,7 +155,7 @@ Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock loss
 
 ---
 
-## 14. Anthropic warns it may be unable to stop AI from deploying itself
+## 13. Anthropic warns it may be unable to stop AI from deploying itself
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/11/2026, 3:51:23 AM  
@@ -179,7 +167,7 @@ Anthropic said it has paused the further internal rollout of its latest AI model
 
 ---
 
-## 15. Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade
+## 14. Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/11/2026, 2:43:27 AM  
@@ -191,7 +179,7 @@ Tezos contributors aim to put the first phase of the post-quantum upgrade to val
 
 ---
 
-## 16. Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
+## 15. Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/11/2026, 12:55:47 AM  
@@ -203,7 +191,7 @@ The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying invest
 
 ---
 
-## 17. Ledger users urged to update devices over Bitcoin Taproot flaw
+## 16. Ledger users urged to update devices over Bitcoin Taproot flaw
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/11/2026, 12:11:47 AM  
