@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-10"
 date: "2026-12-10"
 source: "The Block"
-count: 17
+count: 8
 ---
 
 # The Block - 2026-12-10
 
-17 items collected.
+8 items collected.
 
 ---
 
@@ -104,113 +104,5 @@ The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop si
 Strategy's Michael Saylor and Phong Le and Strive's Jeff Walton said markets have overreacted to Bitcoin's quantum risks.
 
 📖 [Read original article](https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239)
-
----
-
-## 9. Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall
-
-**Author:** James Hunt  
-**Published:** 12/10/2026, 3:01:13 PM  
-**Categories:** Crypto Ecosystems, DeFi, Equities, Layer 1s, Markets, Token Projects, Analyst Reports, Bitcoin, Options, News  
-
-Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364)
-
----
-
-## 10. NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche
-
-**Author:** Danny Park  
-**Published:** 12/10/2026, 2:00:00 PM  
-**Categories:** Companies, Crypto Ecosystems, Markets, Web3, Tokenization, News  
-
-Clear Street will use an Avalanche-based settlement ledger to instantly settle trades between sellers and buyers on the ATS.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180)
-
----
-
-## 11. Crypto Regulation Explained
-
-**Author:** The Block Research  
-**Published:** 12/10/2026, 1:26:20 PM  
-**Categories:** 101, campus, Regulation, News  
-
-Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchanges and stablecoins, CBDCs, DeFi and NFTs, taxes and compliance, mining policy, and international coordination.
-
-📖 [Read original article](https://www.theblock.co/learn/campus/crypto-regulation-explained-450172)
-
----
-
-## 12. BitGo launches AI-assisted security service for businesses in and beyond crypto
-
-**Author:** James Hunt  
-**Published:** 12/10/2026, 1:01:19 PM  
-**Categories:** Companies, News  
-
-BitGo launched Managed Security, offering businesses AI-assisted reviews of code and infrastructure backed by its security engineers.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222)
-
----
-
-## 13. Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years
-
-**Author:** James Hunt  
-**Published:** 12/10/2026, 12:31:57 PM  
-**Categories:** Companies, Crypto Ecosystems, Crypto Infrastructure, Infrastructure, Layer 1s, Markets, Token Projects, Bitcoin, Mining, News  
-
-The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214)
-
----
-
-## 14. Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia
-
-**Author:** Timmy Shen  
-**Published:** 12/10/2026, 11:02:06 AM  
-**Categories:** Companies, Crypto Ecosystems, DeFi, Web3, Tokenization, News  
-
-The partnership will explore new distribution channels for tokenized investment products across the Middle East and Asia.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201)
-
----
-
-## 15. Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats
-
-**Author:** Danny Park  
-**Published:** 12/10/2026, 10:51:39 AM  
-**Categories:** Companies, Crypto Ecosystems, Layer 1s, Markets, Token Projects, Bitcoin, News  
-
-Upbit said it holds more than 99% of users' digital assets by value in cold wallets disconnected from the internet.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197)
-
----
-
-## 16. EU institutions reach digital euro deal, paving way for 2027 pilot
-
-**Author:** Timmy Shen  
-**Published:** 12/10/2026, 10:09:13 AM  
-**Categories:** Central Banks, International Policymaking, Policy, Regulation, CBDCs, Eurozone Regulation, News  
-
-The European Parliament and Council have agreed on a legal framework for the creation of the digital euro.
-
-📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187)
-
----
-
-## 17. Hong Kong passes crypto tax break bill for private funds and family offices
-
-**Author:** Timmy Shen  
-**Published:** 12/10/2026, 9:37:13 AM  
-**Categories:** Asia, Companies, Policy, Regulation, Asian Regulation, News  
-
-The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments.
-
-📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183)
 
 ---
