@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-10"
 date: "2026-12-10"
 source: "The Block"
-count: 8
+count: 4
 ---
 
 # The Block - 2026-12-10
 
-8 items collected.
+4 items collected.
 
 ---
 
@@ -56,53 +56,5 @@ Ethereum core devs will drop non-critical upgrades from the H* fork to speed up 
 An asset manager and a family office used Navra to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization.
 
 📖 [Read original article](https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237)
-
----
-
-## 5. Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports
-
-**Author:** Sarah Wynn  
-**Published:** 12/10/2026, 5:28:01 PM  
-**Categories:** People, Policy, Regulation, U.S. Policymaking, House Financial Services Committee, Maxine Waters, News  
-
-Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto.
-
-📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256)
-
----
-
-## 6. Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March
-
-**Author:** James Hunt  
-**Published:** 12/10/2026, 5:15:02 PM  
-**Categories:** Crypto Ecosystems, Layer 1s, Markets, Token Projects, Bitcoin, News  
-
-Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.
-
-📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244)
-
----
-
-## 7. Tokenized Treasuries Now Pay More Yield Than Aave
-
-**Author:** Ian Devendorf  
-**Published:** 12/10/2026, 5:00:00 PM  
-**Categories:** News  
-
-The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024. In the same five days, a UK bank, a coalition of U.S. banks and Wall Street’s central securities depository all moved their tokenization plans forwar...
-
-📖 [Read original article](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595)
-
----
-
-## 8. Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX
-
-**Author:** Yogita Khatri  
-**Published:** 12/10/2026, 4:58:31 PM  
-**Categories:** Companies, Crypto Ecosystems, Layer 1s, Markets, People, Public Equities, Token Projects, Web3, Bitcoin, Crypto, Michael Saylor, Strategy, News  
-
-Strategy's Michael Saylor and Phong Le and Strive's Jeff Walton said markets have overreacted to Bitcoin's quantum risks.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239)
 
 ---
