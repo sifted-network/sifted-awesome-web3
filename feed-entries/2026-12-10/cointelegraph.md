@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-10"
 date: "2026-12-10"
 source: "Cointelegraph"
-count: 13
+count: 10
 ---
 
 # Cointelegraph - 2026-12-10
 
-13 items collected.
+10 items collected.
 
 ---
 
@@ -128,41 +128,5 @@ The chief technology officer role had been vacant for nearly two years since Ave
 The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.
 
 📖 [Read original article](https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 11. Dolomite’s USD1 pool has less than a cent available for withdrawals
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/10/2026, 12:49:50 PM  
-**Categories:** Latest News  
-
-World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery.
-
-📖 [Read original article](https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 12. US bill targets anonymous access to foreign AI hacking tools
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/10/2026, 12:06:40 PM  
-**Categories:** Latest News  
-
-The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries.
-
-📖 [Read original article](https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 13. Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures
-
-**Author:** Cointelegraph by William Suberg  
-**Published:** 12/10/2026, 11:34:16 AM  
-**Categories:** Markets  
-
-Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
