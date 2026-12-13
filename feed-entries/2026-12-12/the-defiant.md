@@ -2,16 +2,28 @@
 title: "The Defiant - 2026-12-12"
 date: "2026-12-12"
 source: "The Defiant"
-count: 23
+count: 24
 ---
 
 # The Defiant - 2026-12-12
 
-23 items collected.
+24 items collected.
 
 ---
 
-## 1. Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low
+## 1. Cobo Co-Founder Says AI Agent Moved $37M in Kaspa
+
+**Author:** The Defiant  
+**Published:** 12/12/2026, 9:42:02 PM  
+**Categories:** -  
+
+Unlost’s broader custody tally covers 98 Bitcoin and Kaspa addresses. The project tells original owners to email to verify ownership and reclaim their funds.
+
+📖 [Read original article](https://thedefiant.io/news/security/cobo-co-founder-says-ai-agent-moved-37m-in-kaspa)
+
+---
+
+## 2. Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 8:49:00 PM  
@@ -23,7 +35,7 @@ The retarget slightly more than erased the Nov. 27 increase. At unchanged bitcoi
 
 ---
 
-## 2. OpenAI Posts 12 Math Preprints, Including a Riemann Claim
+## 3. OpenAI Posts 12 Math Preprints, Including a Riemann Claim
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 6:16:31 PM  
@@ -35,7 +47,7 @@ OpenAI credits the manuscripts to an unnamed internal model. It released code fo
 
 ---
 
-## 3. Rates Exchange Opens Aave Borrow-Rate Swaps on Base
+## 4. Rates Exchange Opens Aave Borrow-Rate Swaps on Base
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 6:11:11 PM  
@@ -47,7 +59,7 @@ Borrowers can offset variable interest payments with a separate contract while k
 
 ---
 
-## 4. Predict.fun Plans About 175,000 USDT Payout After Outage
+## 5. Predict.fun Plans About 175,000 USDT Payout After Outage
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 5:40:23 PM  
@@ -59,7 +71,7 @@ After an outage affected 35 crypto up/down rounds, the prediction platform said 
 
 ---
 
-## 5. Pollak Revisits Citi’s Stablecoin Payments on Base
+## 6. Pollak Revisits Citi’s Stablecoin Payments on Base
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 5:30:23 PM  
@@ -71,7 +83,7 @@ Citi’s September announcement described a checkout feature for institutional c
 
 ---
 
-## 6. Crypto App Bamboo Freezes Withdrawals as Administrators Step In
+## 7. Crypto App Bamboo Freezes Withdrawals as Administrators Step In
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 5:13:14 PM  
@@ -83,7 +95,7 @@ Figures from administrators imply roughly A$28.3 million in customer investments
 
 ---
 
-## 7. WBTC Starts Moving Bitcoin Reserves to Cut Quantum Risk
+## 8. WBTC Starts Moving Bitcoin Reserves to Cut Quantum Risk
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 4:26:01 PM  
@@ -95,7 +107,7 @@ Two onchain transfers totaling about 3,132 BTC went to addresses WBTC lists as r
 
 ---
 
-## 8. 1.586 Billion KAS Moves After Ledger’s Kaspa Patch
+## 9. 1.586 Billion KAS Moves After Ledger’s Kaspa Patch
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 4:24:06 PM  
@@ -107,7 +119,7 @@ Unlost says it moved the funds for safekeeping. Ledger has not publicly tied the
 
 ---
 
-## 9. Phoenix Overtakes Jupiter in Solana Perps Open Interest
+## 10. Phoenix Overtakes Jupiter in Solana Perps Open Interest
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 3:34:56 PM  
@@ -119,7 +131,7 @@ Phoenix’s open interest grew more than sixfold in 26 days, according to DefiLl
 
 ---
 
-## 10. Reuters: Alice Huang Directed Megaspeed Work After Exit
+## 11. Reuters: Alice Huang Directed Megaspeed Work After Exit
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:41:56 PM  
@@ -131,7 +143,7 @@ Reuters says staff at a Shanghai firm Huang ran until May 2026 handled orders fo
 
 ---
 
-## 11. MiniMax Keeps M4 Public, Opens Limited Tests of Stronger AI
+## 12. MiniMax Keeps M4 Public, Opens Limited Tests of Stronger AI
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 11:31:41 AM  
@@ -143,7 +155,7 @@ The Chinese AI lab cut back some M4 capabilities after unexpected cryptography r
 
 ---
 
-## 12. MetaMask to End Validator and Pooled Staking Jan. 31
+## 13. MetaMask to End Validator and Pooled Staking Jan. 31
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 6:44:22 AM  
@@ -155,7 +167,7 @@ MetaMask urges users to start unstaking early. Lido and Rocket Pool positions ca
 
 ---
 
-## 13. Hylo Offers 10% Bounty to Recover Funds From Exploit
+## 14. Hylo Offers 10% Bounty to Recover Funds From Exploit
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 6:32:20 AM  
@@ -167,7 +179,7 @@ The Solana protocol says its Earn Pool lost 9.86 million hyUSD and estimates the
 
 ---
 
-## 14. Cboe and Ondo Explore US Venue for Tokenized Stocks
+## 15. Cboe and Ondo Explore US Venue for Tokenized Stocks
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:50:49 AM  
@@ -179,7 +191,7 @@ The memorandum also covers tokenizing Cboe-listed stocks and ETFs for eligible i
 
 ---
 
-## 15. Ex-Supermicro Sales Director Sues Over China Chip Warning
+## 16. Ex-Supermicro Sales Director Sues Over China Chip Warning
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:50:25 AM  
@@ -191,7 +203,7 @@ Joshua Brown says he was fired about a month after flagging a possible export vi
 
 ---
 
-## 16. Hawley Proposes One-Year Pause on AI Data Center Builds
+## 17. Hawley Proposes One-Year Pause on AI Data Center Builds
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:49:58 AM  
@@ -203,7 +215,7 @@ The bill, now before a Senate committee, would also cover upgrades. Work could p
 
 ---
 
-## 17. FDIC Finalizes Stablecoin Rule With $5 Million Floor
+## 18. FDIC Finalizes Stablecoin Rule With $5 Million Floor
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:49:35 AM  
@@ -215,7 +227,7 @@ The GENIUS Act rule takes effect Jan. 18, 2027, and sets out how eligible state 
 
 ---
 
-## 18. Global Server Revenue Nearly Doubles to $227.6 Billion
+## 19. Global Server Revenue Nearly Doubles to $227.6 Billion
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:49:12 AM  
@@ -227,7 +239,7 @@ GPU-accelerated systems accounted for 57.3% of third-quarter vendor revenue, IDC
 
 ---
 
-## 19. House Bill Would Require Registration for Some AI Uploads and Downloads
+## 20. House Bill Would Require Registration for Some AI Uploads and Downloads
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:48:52 AM  
@@ -239,7 +251,7 @@ The bipartisan TRACE Act draft calls for government ID from individual uploaders
 
 ---
 
-## 20. Fed Plans $10 Billion in T-Bill Buys to Bolster Reserves
+## 21. Fed Plans $10 Billion in T-Bill Buys to Bolster Reserves
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:48:29 AM  
@@ -251,7 +263,7 @@ The New York Fed scheduled six bill-buying operations through Jan. 12, covering 
 
 ---
 
-## 21. OpenAI’s GPT-5.2 Turns One With Two API Versions Left
+## 22. OpenAI’s GPT-5.2 Turns One With Two API Versions Left
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:15:30 AM  
@@ -263,7 +275,7 @@ OpenAI still lists Thinking and Pro in its API, but neither supports the free ti
 
 ---
 
-## 22. ChatGPT Enterprise Makes Access to Dots the Default
+## 23. ChatGPT Enterprise Makes Access to Dots the Default
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 2:10:17 AM  
@@ -275,7 +287,7 @@ Employees still have to set up their own AI agents, but those agents can use exi
 
 ---
 
-## 23. hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause
+## 24. hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause
 
 **Author:** The Defiant  
 **Published:** 12/12/2026, 12:21:21 AM  
