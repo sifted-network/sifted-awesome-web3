@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-10"
 date: "2026-12-10"
 source: "The Defiant"
-count: 11
+count: 7
 ---
 
 # The Defiant - 2026-12-10
 
-11 items collected.
+7 items collected.
 
 ---
 
@@ -92,53 +92,5 @@ The company says an escrow agent holds the coins in its Singapore subsidiary’s
 The SHRINCS draft gives developers two ways to sign with the same key. It does not propose activating the scheme on Bitcoin.
 
 📖 [Read original article](https://thedefiant.io/news/security/bitcoin-developers-submit-post-quantum-signature-draft)
-
----
-
-## 8. S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET
-
-**Author:** The Defiant  
-**Published:** 12/10/2026, 6:29:18 PM  
-**Categories:** -  
-
-The Dow fell 2.73% and bitcoin lost 5.3% from Wednesday’s stock-market close to 1:15 p.m. ET Thursday, even as November data showed a drop in monthly consumer prices.
-
-📖 [Read original article](https://thedefiant.io/converge/markets/s-p-500-nasdaq-100-down-over-2-5-at-1-15-p-m-et)
-
----
-
-## 9. Anthropic Drops the Waitlist for Its Claude Duet App
-
-**Author:** The Defiant  
-**Published:** 12/10/2026, 6:25:22 PM  
-**Categories:** -  
-
-The AI work app is available in 153 countries, but Team access is staged and Enterprise customers still have to request access to a private beta.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/anthropic-drops-the-waitlist-for-its-claude-duet-app)
-
----
-
-## 10. US Air Force Locks Down Platform One, Reuters Reports
-
-**Author:** The Defiant  
-**Published:** 12/10/2026, 6:13:58 PM  
-**Categories:** -  
-
-Two sources told Reuters that the move followed an AI firm’s discovery of Chinese-made code in vetted software. The report did not establish a breach.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/us-air-force-locks-down-platform-one-reuters-reports)
-
----
-
-## 11. Figure Delivers Senior Home Equity Bonds to Wallets
-
-**Author:** The Defiant  
-**Published:** 12/10/2026, 5:57:28 PM  
-**Categories:** -  
-
-Navra says an asset manager and a family office borrowed against the bonds on Figure’s Prime lending marketplace.
-
-📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/figure-delivers-senior-home-equity-bonds-to-wallets)
 
 ---
