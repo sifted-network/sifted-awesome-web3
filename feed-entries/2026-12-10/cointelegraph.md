@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-10"
 date: "2026-12-10"
 source: "Cointelegraph"
-count: 10
+count: 8
 ---
 
 # Cointelegraph - 2026-12-10
 
-10 items collected.
+8 items collected.
 
 ---
 
@@ -104,29 +104,5 @@ US consumer prices fell 0.1% in November, but persistent inflation and the prosp
 Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.
 
 📖 [Read original article](https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 9. Aptos Labs names new CTO to lead post-quantum push
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/10/2026, 4:30:00 PM  
-**Categories:** Latest News  
-
-The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024.
-
-📖 [Read original article](https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 10. Ethereum Foundation sets first Kernel funding review for Q2 2027
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/10/2026, 1:20:33 PM  
-**Categories:** Latest News  
-
-The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.
-
-📖 [Read original article](https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
