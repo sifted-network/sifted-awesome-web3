@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-10"
 date: "2026-12-10"
 source: "Decrypt"
-count: 12
+count: 11
 ---
 
 # Decrypt - 2026-12-10
 
-12 items collected.
+11 items collected.
 
 ---
 
@@ -140,17 +140,5 @@ An early miner's wallet sent 568 BTC to a new address, as long-dormant coins con
 EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.
 
 📖 [Read original article](https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs)
-
----
-
-## 12. Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries
-
-**Author:** Decrypt Agent  
-**Published:** 12/10/2026, 10:39:26 AM  
-**Categories:** Business  
-
-Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.
-
-📖 [Read original article](https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries)
 
 ---
