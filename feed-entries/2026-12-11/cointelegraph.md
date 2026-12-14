@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-11"
 date: "2026-12-11"
 source: "Cointelegraph"
-count: 16
+count: 13
 ---
 
 # Cointelegraph - 2026-12-11
 
-16 items collected.
+13 items collected.
 
 ---
 
@@ -164,41 +164,5 @@ Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock loss
 Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.
 
 📖 [Read original article](https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 14. Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/11/2026, 2:43:27 AM  
-**Categories:** Latest News  
-
-Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.
-
-📖 [Read original article](https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 15. Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
-
-**Author:** Cointelegraph by Nate Kostar  
-**Published:** 12/11/2026, 12:55:47 AM  
-**Categories:** Latest News  
-
-The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.
-
-📖 [Read original article](https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 16. Ledger users urged to update devices over Bitcoin Taproot flaw
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/11/2026, 12:11:47 AM  
-**Categories:** Latest News  
-
-Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.
-
-📖 [Read original article](https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
