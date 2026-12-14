@@ -2,28 +2,16 @@
 title: "Cointelegraph - 2026-12-12"
 date: "2026-12-12"
 source: "Cointelegraph"
-count: 4
+count: 3
 ---
 
 # Cointelegraph - 2026-12-12
 
-4 items collected.
+3 items collected.
 
 ---
 
-## 1. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Michael Millard  
-**Published:** 12/12/2026, 1:19:00 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 2. Coinbase chief Armstrong says crypto will become preferred currency of AI
+## 1. Coinbase chief Armstrong says crypto will become preferred currency of AI
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/12/2026, 12:02:00 PM  
@@ -35,7 +23,7 @@ Crypto comes with mathematical proofs and guarantees that fiat currencies can’
 
 ---
 
-## 3. Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report
+## 2. Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/12/2026, 9:13:00 AM  
@@ -47,7 +35,7 @@ As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.
 
 ---
 
-## 4. ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says
+## 3. ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/12/2026, 6:44:00 AM  
