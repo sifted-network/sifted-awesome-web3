@@ -2,16 +2,52 @@
 title: "The Defiant - 2026-12-13"
 date: "2026-12-13"
 source: "The Defiant"
-count: 3
+count: 6
 ---
 
 # The Defiant - 2026-12-13
 
-3 items collected.
+6 items collected.
 
 ---
 
-## 1. Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says
+## 1. Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot
+
+**Author:** The Defiant  
+**Published:** 12/13/2026, 11:43:58 PM  
+**Categories:** -  
+
+OpenClaw, OpenCode, Pi and four other tools share one monthly allowance that leaves subscribers’ limits in Google’s own apps untouched.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot)
+
+---
+
+## 2. Azure Storage Outage Persists as Microsoft Restores Servers
+
+**Author:** The Defiant  
+**Published:** 12/13/2026, 10:49:34 PM  
+**Categories:** -  
+
+Microsoft’s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services.
+
+📖 [Read original article](https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers)
+
+---
+
+## 3. South Korea Clears KDAC to Broker Off-Exchange Crypto Trades
+
+**Author:** The Defiant  
+**Published:** 12/13/2026, 12:30:34 PM  
+**Categories:** -  
+
+The custodian can arrange trades between existing clients through a trading desk and a bulletin board. Regulators say brokers must register even without an exchange-style matching system.
+
+📖 [Read original article](https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades)
+
+---
+
+## 4. Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says
 
 **Author:** The Defiant  
 **Published:** 12/13/2026, 6:52:24 AM  
@@ -23,7 +59,7 @@ The Financial Times traced six months of inflows to wallets controlled by the Ru
 
 ---
 
-## 2. Conflux Plans Emergency Hard Fork After Block Disruption
+## 5. Conflux Plans Emergency Hard Fork After Block Disruption
 
 **Author:** The Defiant  
 **Published:** 12/13/2026, 4:43:53 AM  
@@ -35,7 +71,7 @@ Upbit and Bithumb paused CFX deposits and withdrawals but kept trading open. For
 
 ---
 
-## 3. Re Announces Higher reUSD Spread and Possible Exit Queue
+## 6. Re Announces Higher reUSD Spread and Possible Exit Queue
 
 **Author:** The Defiant  
 **Published:** 12/13/2026, 12:11:22 AM  
