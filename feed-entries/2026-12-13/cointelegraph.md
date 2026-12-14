@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-13"
 date: "2026-12-13"
 source: "Cointelegraph"
-count: 5
+count: 4
 ---
 
 # Cointelegraph - 2026-12-13
 
-5 items collected.
+4 items collected.
 
 ---
 
@@ -23,19 +23,7 @@ Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI 
 
 ---
 
-## 2. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Michael Millard  
-**Published:** 12/13/2026, 2:25:00 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 3. Sports betting reportedly linked to increases in US bankruptcy, suicide
+## 2. Sports betting reportedly linked to increases in US bankruptcy, suicide
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/13/2026, 12:15:00 PM  
@@ -47,7 +35,7 @@ Need to know what happened in crypto today? Here is the latest news on daily tre
 
 ---
 
-## 4. Australian PM to discuss wave of cyberattacks with AI chiefs at G-20
+## 3. Australian PM to discuss wave of cyberattacks with AI chiefs at G-20
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/13/2026, 10:11:00 AM  
@@ -59,7 +47,7 @@ Blockchain security platform Immunefi said crypto hacks almost tripled during th
 
 ---
 
-## 5. Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
+## 4. Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
 
 **Author:** Cointelegraph by Michael Millard  
 **Published:** 12/13/2026, 7:07:00 AM  
