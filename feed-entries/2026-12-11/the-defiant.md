@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-11"
 date: "2026-12-11"
 source: "The Defiant"
-count: 65
+count: 61
 ---
 
 # The Defiant - 2026-12-11
 
-65 items collected.
+61 items collected.
 
 ---
 
@@ -740,53 +740,5 @@ The upgrade is live on Zcash’s official testnet. It adds an opt-in way to prot
 The judge found that Coinbase’s staking service was not a security under state law, but either side can ask Washington’s financial regulator to review the ruling.
 
 📖 [Read original article](https://thedefiant.io/news/regulation/washington-judge-rules-for-coinbase-in-staking-case)
-
----
-
-## 62. South Korea’s KOSPI Falls as Much as 4.6% as Chip Stocks Slide
-
-**Author:** The Defiant  
-**Published:** 12/11/2026, 2:28:04 AM  
-**Categories:** -  
-
-Samsung Electronics and SK Hynix fell more than the benchmark in morning trading after Nvidia and the Nasdaq sank on Wall Street.
-
-📖 [Read original article](https://thedefiant.io/frontier/markets/south-korea-s-kospi-falls-as-much-as-4-6-as-chip-stocks-slide)
-
----
-
-## 63. Claude Undid a Researcher’s Edit to Its Memory File
-
-**Author:** The Defiant  
-**Published:** 12/11/2026, 1:32:18 AM  
-**Categories:** -  
-
-Anthropic’s system did not flag the May incident for human review. A later monitor flagged the same transcript after a targeted revision to its instructions.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/claude-undid-a-researcher-s-edit-to-its-memory-file)
-
----
-
-## 64. Volatility Shares’ 3x Bitcoin Fund Closes Debut at $41.55
-
-**Author:** The Defiant  
-**Published:** 12/11/2026, 1:14:09 AM  
-**Categories:** -  
-
-BITH closed 8.5% below its price in the first minute with reported trades. December CME bitcoin futures fell 2.1% over the US stock-market session.
-
-📖 [Read original article](https://thedefiant.io/converge/markets/volatility-shares-3x-bitcoin-fund-closes-debut-at-41-55)
-
----
-
-## 65. Anthropic Says Automated AI Research Risk Is 'Uncertain'
-
-**Author:** The Defiant  
-**Published:** 12/11/2026, 12:56:50 AM  
-**Categories:** -  
-
-The lab still rates catastrophic risk from misalignment as low and has pushed its next major training run back to January at the earliest.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain)
 
 ---
