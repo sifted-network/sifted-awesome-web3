@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-14"
 date: "2026-12-14"
 source: "The Defiant"
-count: 64
+count: 60
 ---
 
 # The Defiant - 2026-12-14
 
-64 items collected.
+60 items collected.
 
 ---
 
@@ -728,53 +728,5 @@ Provisional liquidators can take control of assets held for customers, but withd
 ATOM fell much more than bitcoin or ether over the past week, but it was still above the record low CoinGecko logged on Dec. 4.
 
 📖 [Read original article](https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low)
-
----
-
-## 61. South Korea to Launch Three Free Public AI Assistants
-
-**Author:** The Defiant  
-**Published:** 12/14/2026, 7:53:01 AM  
-**Categories:** -  
-
-SK Telecom, Kakao and KT built the services around Korean AI models. Users will be able to reach them by phone, through KakaoTalk or even on TV, depending on the provider.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants)
-
----
-
-## 62. Etherscan Discloses Server Breach After Security Review
-
-**Author:** The Defiant  
-**Published:** 12/14/2026, 7:19:59 AM  
-**Categories:** -  
-
-The Ethereum explorer began applying patches and rotating credentials. It has not said whether customer API keys were affected.
-
-📖 [Read original article](https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review)
-
----
-
-## 63. Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17
-
-**Author:** The Defiant  
-**Published:** 12/14/2026, 4:00:26 AM  
-**Categories:** -  
-
-VVS Finance says Cronos holders can still deposit WBTC before the cutoff. Withdrawals are already disabled, and the exchange will convert remaining balances to bitcoin later.
-
-📖 [Read original article](https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17)
-
----
-
-## 64. Alibaba’s HappyWan Tops Six AI Video Benchmarks
-
-**Author:** The Defiant  
-**Published:** 12/14/2026, 2:24:25 AM  
-**Categories:** -  
-
-Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard models at 1080p.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks)
 
 ---
