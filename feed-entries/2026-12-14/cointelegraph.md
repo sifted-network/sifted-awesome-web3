@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-14"
 date: "2026-12-14"
 source: "Cointelegraph"
-count: 17
+count: 16
 ---
 
 # Cointelegraph - 2026-12-14
 
-17 items collected.
+16 items collected.
 
 ---
 
@@ -23,19 +23,7 @@ Trezor warned users to watch out for phishing by phone, text, email and post, as
 
 ---
 
-## 2. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Ana Paula Pereira  
-**Published:** 12/14/2026, 10:52:54 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 3. Massachusetts top court upholds ban on Kalshi sports contracts
+## 2. Massachusetts top court upholds ban on Kalshi sports contracts
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/14/2026, 10:29:25 PM  
@@ -47,7 +35,7 @@ The ruling comes as prediction markets face growing scrutiny over consumer prote
 
 ---
 
-## 4. US regulator kicks off stablecoin licensing under new federal rules
+## 3. US regulator kicks off stablecoin licensing under new federal rules
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/14/2026, 9:51:41 PM  
@@ -59,7 +47,7 @@ The OCC is offering existing stablecoin issuers temporary waivers to continue op
 
 ---
 
-## 5. US disrupts Akira ransomware network following $3M USDT seizure
+## 4. US disrupts Akira ransomware network following $3M USDT seizure
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/14/2026, 9:27:06 PM  
@@ -71,7 +59,7 @@ The international operation targeted over 300 servers and domains, with US autho
 
 ---
 
-## 6. Etherscan discloses server breach linked to Microsoft vulnerabilities
+## 5. Etherscan discloses server breach linked to Microsoft vulnerabilities
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/14/2026, 8:08:57 PM  
@@ -83,7 +71,7 @@ The Ethereum blockchain explorer is applying security patches and rotating crede
 
 ---
 
-## 7. Drift’s $150M recovery plan falls apart as successor exchange shuts down
+## 6. Drift’s $150M recovery plan falls apart as successor exchange shuts down
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/14/2026, 6:18:19 PM  
@@ -95,7 +83,7 @@ The decentralized exchange, relaunched as Velocity, is shutting down after faili
 
 ---
 
-## 8. Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks
+## 7. Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/14/2026, 5:27:42 PM  
@@ -107,7 +95,7 @@ Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US sto
 
 ---
 
-## 9. Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B
+## 8. Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/14/2026, 1:22:54 PM  
@@ -119,7 +107,7 @@ Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its
 
 ---
 
-## 10. UK launches inquiry into stablecoins, digital pound and tokenization
+## 9. UK launches inquiry into stablecoins, digital pound and tokenization
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/14/2026, 1:00:03 PM  
@@ -131,7 +119,7 @@ UK lawmakers will assess the economic benefits and security risks of digital ass
 
 ---
 
-## 11. Vitalik Buterin floats 2-day window to cancel crypto transfers
+## 10. Vitalik Buterin floats 2-day window to cancel crypto transfers
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/14/2026, 11:49:54 AM  
@@ -143,7 +131,7 @@ Vitalik Buterin outlined a wallet security model that could give users two days 
 
 ---
 
-## 12. Bitwise lines up 10 crypto ETPs for Italy’s retail market
+## 11. Bitwise lines up 10 crypto ETPs for Italy’s retail market
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/14/2026, 10:50:07 AM  
@@ -155,7 +143,7 @@ Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-
 
 ---
 
-## 13. Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments
+## 12. Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/14/2026, 10:25:49 AM  
@@ -167,7 +155,7 @@ SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border
 
 ---
 
-## 14. Worst December in 13 years? Three things to know in Bitcoin this week
+## 13. Worst December in 13 years? Three things to know in Bitcoin this week
 
 **Author:** Cointelegraph by William Suberg  
 **Published:** 12/14/2026, 8:13:59 AM  
@@ -179,7 +167,7 @@ Bitcoin enters the final full trading week before Christmas with December losses
 
 ---
 
-## 15. Bitcoin ETFs draw $571M in first weekly inflows in seven weeks
+## 14. Bitcoin ETFs draw $571M in first weekly inflows in seven weeks
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/14/2026, 7:36:02 AM  
@@ -191,7 +179,7 @@ US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed w
 
 ---
 
-## 16. Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week
+## 15. Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/14/2026, 2:25:13 AM  
@@ -203,7 +191,7 @@ Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant
 
 ---
 
-## 17. Bitcoin snaps 9-week losing streak with nearly 3% gain
+## 16. Bitcoin snaps 9-week losing streak with nearly 3% gain
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/14/2026, 12:02:43 AM  
