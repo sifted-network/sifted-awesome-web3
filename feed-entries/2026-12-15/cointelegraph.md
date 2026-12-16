@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-15"
 date: "2026-12-15"
 source: "Cointelegraph"
-count: 18
+count: 16
 ---
 
 # Cointelegraph - 2026-12-15
 
-18 items collected.
+16 items collected.
 
 ---
 
@@ -200,29 +200,5 @@ Crypto security losses rose 149% in 2026, with the Binance hack accounting for t
 Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.
 
 📖 [Read original article](https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 17. ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/15/2026, 5:38:11 AM  
-**Categories:** Latest News  
-
-Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.
-
-📖 [Read original article](https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 18. US states sue to block CFTC’s new prediction market rule
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/15/2026, 1:43:07 AM  
-**Categories:** Latest News  
-
-A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.
-
-📖 [Read original article](https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
