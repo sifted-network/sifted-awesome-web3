@@ -2,16 +2,76 @@
 title: "Cointelegraph - 2026-12-15"
 date: "2026-12-15"
 source: "Cointelegraph"
-count: 14
+count: 18
 ---
 
 # Cointelegraph - 2026-12-15
 
-14 items collected.
+18 items collected.
 
 ---
 
-## 1. US stablecoin rules could push Circle and SoFi toward Treasurys
+## 1. Bitcoin dormant for 15 years moves at record pace: Galaxy
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/15/2026, 10:02:20 PM  
+**Categories:** Latest News  
+
+The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.
+
+📖 [Read original article](https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 2. WisdomTree secures SEC relief for tokenized ETF shares
+
+**Author:** Cointelegraph by Jona Jaupi  
+**Published:** 12/15/2026, 9:47:40 PM  
+**Categories:** Latest News  
+
+The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.
+
+📖 [Read original article](https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 3. Aave proposal seeks to scale back token borrowing as risks outweigh revenue
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/15/2026, 9:10:26 PM  
+**Categories:** Latest News  
+
+Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.
+
+📖 [Read original article](https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 4. Bank of England lays out final terms for sterling stablecoins
+
+**Author:** Cointelegraph by Isabelle Castro  
+**Published:** 12/15/2026, 8:44:48 PM  
+**Categories:** Latest News  
+
+Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.
+
+📖 [Read original article](https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 5. Ethereum tests faster staking exits as $2B in ETH awaits withdrawal
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/15/2026, 7:10:43 PM  
+**Categories:** Latest News  
+
+The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.
+
+📖 [Read original article](https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 6. US stablecoin rules could push Circle and SoFi toward Treasurys
 
 **Author:** Cointelegraph by Adrian Zmudzinski  
 **Published:** 12/15/2026, 6:19:39 PM  
@@ -23,7 +83,7 @@ A new 40% reserve concentration limit could steer Circle toward higher-yielding 
 
 ---
 
-## 2. US producer prices fall less than expected as Bitcoin slides to $44K
+## 7. US producer prices fall less than expected as Bitcoin slides to $44K
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/15/2026, 6:03:32 PM  
@@ -35,7 +95,7 @@ Bitcoin fell nearly 4% as US producer prices declined less than expected, keepin
 
 ---
 
-## 3. Google Cloud shuts down blockchain node services amid institutional push
+## 8. Google Cloud shuts down blockchain node services amid institutional push
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/15/2026, 5:38:26 PM  
@@ -47,19 +107,7 @@ The tech giant is ending two developer-facing services four years after establis
 
 ---
 
-## 4. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Yohan Yun  
-**Published:** 12/15/2026, 1:46:23 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 5. AI listings could suck oxygen from crypto for 6 months: Bybit CEO
+## 9. AI listings could suck oxygen from crypto for 6 months: Bybit CEO
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/15/2026, 1:30:00 PM  
@@ -71,7 +119,7 @@ Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but
 
 ---
 
-## 6. Hong Kong taps wholesale CBDC for after-hours derivatives trading
+## 10. Hong Kong taps wholesale CBDC for after-hours derivatives trading
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/15/2026, 1:17:47 PM  
@@ -83,7 +131,7 @@ Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives
 
 ---
 
-## 7. Ledger traces private key vulnerability to operating system bug
+## 11. Ledger traces private key vulnerability to operating system bug
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/15/2026, 12:49:58 PM  
@@ -95,7 +143,7 @@ Ledger revealed that a programming error produced predictable values used in dig
 
 ---
 
-## 8. Euroclear, French central bank launch tokenized debt in $322B market
+## 12. Euroclear, French central bank launch tokenized debt in $322B market
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/15/2026, 11:39:06 AM  
@@ -107,7 +155,7 @@ France’s central bank and Euroclear have launched infrastructure for tokenized
 
 ---
 
-## 9. Perpetuals targets perps trading losses with mandatory stop-loss contracts
+## 13. Perpetuals targets perps trading losses with mandatory stop-loss contracts
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/15/2026, 11:30:00 AM  
@@ -119,7 +167,7 @@ The company’s launch of barrier options in Europe comes amid increased regulat
 
 ---
 
-## 10. EU regulator urges crypto users to avoid unauthorized providers
+## 14. EU regulator urges crypto users to avoid unauthorized providers
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/15/2026, 10:57:55 AM  
@@ -131,7 +179,7 @@ The EU’s securities watchdog is advising crypto users to verify their provider
 
 ---
 
-## 11. Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK
+## 15. Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/15/2026, 9:48:27 AM  
@@ -143,7 +191,7 @@ Crypto security losses rose 149% in 2026, with the Binance hack accounting for t
 
 ---
 
-## 12. Bitcoin falls below $45K as tech sell-off spreads to Asia
+## 16. Bitcoin falls below $45K as tech sell-off spreads to Asia
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/15/2026, 7:49:13 AM  
@@ -155,7 +203,7 @@ Bitcoin extended losses as concerns over AI financing rattled global markets, wi
 
 ---
 
-## 13. ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security
+## 17. ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/15/2026, 5:38:11 AM  
@@ -167,7 +215,7 @@ Buterin says Ethereum should strive for at least 160 bits of security, as AI wil
 
 ---
 
-## 14. US states sue to block CFTC’s new prediction market rule
+## 18. US states sue to block CFTC’s new prediction market rule
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/15/2026, 1:43:07 AM  
