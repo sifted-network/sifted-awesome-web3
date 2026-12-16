@@ -11,7 +11,31 @@ count: 15
 
 ---
 
-## 1. SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF
+## 1. DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar
+
+**Author:** Kyle Baird  
+**Published:** 12/15/2026, 9:56:53 PM  
+**Categories:** Policy, Regulation, U.S. Policymaking, Treasury Department, News  
+
+The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.
+
+📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701)
+
+---
+
+## 2. Senators press OCC over World Liberty Financial bank charter after WLFI token fall
+
+**Author:** Sarah Wynn  
+**Published:** 12/15/2026, 8:21:25 PM  
+**Categories:** Companies, Crypto Ecosystems, DeFi, Policy, Regulation, U.S. Policymaking, Senate Banking Committee, World Liberty Financial, News  
+
+The turbulence of President Donald Trump-backed World Liberty Financial’s token last month resurfaced Tuesday.
+
+📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693)
+
+---
+
+## 3. SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF
 
 **Author:** Sarah Wynn  
 **Published:** 12/15/2026, 5:37:29 PM  
@@ -23,7 +47,7 @@ On Tuesday, the SEC's Division of Corporation Finance said it would not recommen
 
 ---
 
-## 2. Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’
+## 4. Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’
 
 **Author:** Kyle Baird  
 **Published:** 12/15/2026, 4:39:55 PM  
@@ -35,7 +59,7 @@ Coinbase is accelerating its post-quantum migration after spending 18 months pre
 
 ---
 
-## 3. Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October
+## 5. Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October
 
 **Author:** James Hunt  
 **Published:** 12/15/2026, 4:05:02 PM  
@@ -47,7 +71,7 @@ K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the
 
 ---
 
-## 4. Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla
+## 6. Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla
 
 **Author:** Yogita Khatri  
 **Published:** 12/15/2026, 4:00:00 PM  
@@ -59,7 +83,7 @@ Coinbase has launched perpetual futures tied to 55 stocks and two exchange-trade
 
 ---
 
-## 5. Bank of England keeps £40 billion cap in final UK stablecoin framework
+## 7. Bank of England keeps £40 billion cap in final UK stablecoin framework
 
 **Author:** Brian Danga  
 **Published:** 12/15/2026, 3:10:47 PM  
@@ -71,7 +95,7 @@ The Bank of England retained its £40 billion stablecoin issuance cap, alongside
 
 ---
 
-## 6. Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem
+## 8. Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem
 
 **Author:** James Hunt  
 **Published:** 12/15/2026, 1:59:32 PM  
@@ -83,7 +107,7 @@ Ledger detailed the randomness flaw affecting certain crypto wallet apps that co
 
 ---
 
-## 7. RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum
+## 9. RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum
 
 **Author:** James Hunt  
 **Published:** 12/15/2026, 1:35:02 PM  
@@ -95,7 +119,7 @@ RedStone is testing post-quantum signatures for tokenized fund data on Ethereum,
 
 ---
 
-## 8. Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
+## 10. Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
 **Author:** Jason Shubnell  
 **Published:** 12/15/2026, 1:31:02 PM  
@@ -107,7 +131,7 @@ Chainlink's DataLink now delivers real-time NYSE quotes and trade data to 70+ bl
 
 ---
 
-## 9. Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm
+## 11. Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm
 
 **Author:** Jason Shubnell  
 **Published:** 12/15/2026, 1:00:00 PM  
@@ -119,7 +143,7 @@ Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain wit
 
 ---
 
-## 10. Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff
+## 12. Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff
 
 **Author:** Brian Danga  
 **Published:** 12/15/2026, 12:03:46 PM  
@@ -131,7 +155,7 @@ Ethereum's staking exit queue stood at 1.45 million ETH on Tuesday, more than fo
 
 ---
 
-## 11. Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch
+## 13. Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch
 
 **Author:** James Hunt  
 **Published:** 12/15/2026, 11:05:02 AM  
@@ -143,7 +167,7 @@ Zama launched its confidentiality protocol on BNB Smart Chain testnet ahead of a
 
 ---
 
-## 12. Circle sets March 2027 target to make USDC, core product keys quantum-safe
+## 14. Circle sets March 2027 target to make USDC, core product keys quantum-safe
 
 **Author:** Danny Park  
 **Published:** 12/15/2026, 10:18:41 AM  
@@ -155,7 +179,7 @@ Circle outlined three principles guiding its post-quantum roadmap: crypto-agilit
 
 ---
 
-## 13. Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting
+## 15. Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting
 
 **Author:** Timmy Shen  
 **Published:** 12/15/2026, 8:38:32 AM  
@@ -164,29 +188,5 @@ Circle outlined three principles guiding its post-quantum roadmap: crypto-agilit
 Bitcoin dropped its lowest level in nine days, while a broader sell-off swept across US and Asian equities amid macro uncertainty.
 
 📖 [Read original article](https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411)
-
----
-
-## 14. Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof
-
-**Author:** Danny Park  
-**Published:** 12/15/2026, 7:20:59 AM  
-**Categories:** Crypto Ecosystems, Web3, News  
-
-Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.
-
-📖 [Read original article](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403)
-
----
-
-## 15. Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more
-
-**Author:** Yogita Khatri  
-**Published:** 12/15/2026, 5:11:00 AM  
-**Categories:** News  
-
-In today's newsletter, Jack Mallers opposes freezing Satoshi's $47 billion bitcoin stash; dormant bitcoin whale moves $186 million after six years; and more.
-
-📖 [Read original article](https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359)
 
 ---
