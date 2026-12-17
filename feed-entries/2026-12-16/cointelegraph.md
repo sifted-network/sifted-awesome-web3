@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-16"
 date: "2026-12-16"
 source: "Cointelegraph"
-count: 16
+count: 14
 ---
 
 # Cointelegraph - 2026-12-16
 
-16 items collected.
+14 items collected.
 
 ---
 
@@ -176,29 +176,5 @@ The foundation urged node operators to install Zebra 8.0.0 before Thursday’s N
 The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.
 
 📖 [Read original article](https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 15. Ava Labs CEO denies promoting prediction markets amid Turkey probe
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/16/2026, 3:29:45 AM  
-**Categories:** Latest News  
-
-Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.
-
-📖 [Read original article](https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 16. Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/16/2026, 1:55:33 AM  
-**Categories:** Latest News  
-
-Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.
-
-📖 [Read original article](https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
