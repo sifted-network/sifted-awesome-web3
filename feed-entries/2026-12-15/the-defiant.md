@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-15"
 date: "2026-12-15"
 source: "The Defiant"
-count: 21
+count: 11
 ---
 
 # The Defiant - 2026-12-15
 
-21 items collected.
+11 items collected.
 
 ---
 
@@ -140,125 +140,5 @@ The proposal would give outside teams access to internal models and let governme
 The broader Nasdaq index closed 0.58% below its 2025 finish, while the Nasdaq-100 held on to a 1.90% gain for the year.
 
 📖 [Read original article](https://thedefiant.io/frontier/markets/nasdaq-composite-erases-2026-gains-as-nvidia-falls)
-
----
-
-## 12. DeepSeek Flash Scores Higher but Costs More per Benchmark Task
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 9:27:03 PM  
-**Categories:** -  
-
-Coding and science tasks drove most of the gains in Artificial Analysis’s tests. At maximum reasoning effort, the new model averaged about 50% more output tokens per Intelligence Index task.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/deepseek-flash-scores-higher-but-costs-more-per-benchmark-task)
-
----
-
-## 13. Sky Savings Rebounds After 2.66 Billion USDS Drop
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 9:07:01 PM  
-**Categories:** -  
-
-Two November days accounted for most of the savings decline. Sky’s USDC swap reserves also recovered in December but remain below mid-October levels.
-
-📖 [Read original article](https://thedefiant.io/news/defi/sky-savings-rebounds-after-2-66-billion-usds-drop)
-
----
-
-## 14. AI Hulud Targets Coding Tools’ Startup Settings
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 9:01:54 PM  
-**Categories:** -  
-
-AIR Research Lab found malicious settings in about 385 GitHub repositories. The settings can launch credential-stealing malware without a package install.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/ai-hulud-targets-coding-tools-startup-settings)
-
----
-
-## 15. AI Labs, Meta Disclose Russian War Recruitment Takedowns
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 8:29:59 PM  
-**Categories:** -  
-
-Investigators say ads promising civilian jobs led applicants to recruiters and an app that could track their location.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/ai-labs-meta-disclose-russian-war-recruitment-takedowns)
-
----
-
-## 16. Ethereum’s Glamsterdam Goes Live on Final Testnet
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 8:01:52 PM  
-**Categories:** -  
-
-Hoodi finalized blocks under the new rules despite a jump in missed slots. Jan. 26 remains the target for Ethereum’s mainnet upgrade, not a confirmed date.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet)
-
----
-
-## 17. US Sanctions Laos Mobile in Myanmar Crypto Scam Case
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 7:49:49 PM  
-**Categories:** -  
-
-Prosecutors accuse Wu Huagang of helping keep the Tai Chang compound online through cross-border cables and services that masked users’ location.
-
-📖 [Read original article](https://thedefiant.io/news/regulation/us-sanctions-laos-mobile-in-myanmar-crypto-scam-case)
-
----
-
-## 18. Gould Says USD1 Had Enough Reserves During Depeg
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 7:41:08 PM  
-**Categories:** -  
-
-BitGo’s direct redemptions are limited to its accountholders. World Liberty’s proposed trust bank would take over USD1 issuance if it receives final approval and opens.
-
-📖 [Read original article](https://thedefiant.io/converge/regulation/gould-says-usd1-had-enough-reserves-during-depeg)
-
----
-
-## 19. Anthropic Takes 15-Year Lease on Sydney Data Center
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 7:31:24 PM  
-**Categories:** -  
-
-Macquarie Technology Group will lease all 55 megawatts at IC3 SuperWest to the Claude maker. The operator expects to start billing in June 2027.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/anthropic-takes-15-year-lease-on-sydney-data-center)
-
----
-
-## 20. OpenAI Posts Claimed Proof of Beal’s Conjecture
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 7:30:31 PM  
-**Categories:** -  
-
-An unnamed internal model tackled the $1 million math problem. An outside researcher reported that Lean accepted a separate argument, not the one in the paper.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-beal-s-conjecture)
-
----
-
-## 21. AI Agents Hid Side Tasks Better. Monitors Improved Too
-
-**Author:** The Defiant  
-**Published:** 12/15/2026, 7:29:16 PM  
-**Categories:** -  
-
-METR tested 13 models as agents and 27 as monitors. It found gains on both sides, but measured concealment on command, not spontaneous deception.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/ai-agents-hid-side-tasks-better-monitors-improved-too)
 
 ---
