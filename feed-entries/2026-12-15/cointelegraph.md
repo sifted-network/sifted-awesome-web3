@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-15"
 date: "2026-12-15"
 source: "Cointelegraph"
-count: 12
+count: 7
 ---
 
 # Cointelegraph - 2026-12-15
 
-12 items collected.
+7 items collected.
 
 ---
 
@@ -92,65 +92,5 @@ A new 40% reserve concentration limit could steer Circle toward higher-yielding 
 Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.
 
 📖 [Read original article](https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 8. Google Cloud shuts down blockchain node services amid institutional push
-
-**Author:** Cointelegraph by Isabelle Castro  
-**Published:** 12/15/2026, 5:38:26 PM  
-**Categories:** Latest News  
-
-The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.
-
-📖 [Read original article](https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 9. AI listings could suck oxygen from crypto for 6 months: Bybit CEO
-
-**Author:** Cointelegraph by Yohan Yun  
-**Published:** 12/15/2026, 1:30:00 PM  
-**Categories:** Magazine  
-
-Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.
-
-📖 [Read original article](https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 10. Hong Kong taps wholesale CBDC for after-hours derivatives trading
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/15/2026, 1:17:47 PM  
-**Categories:** Latest News  
-
-Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.
-
-📖 [Read original article](https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 11. Ledger traces private key vulnerability to operating system bug
-
-**Author:** Cointelegraph by Yohan Yun  
-**Published:** 12/15/2026, 12:49:58 PM  
-**Categories:** Latest News  
-
-Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.
-
-📖 [Read original article](https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 12. Euroclear, French central bank launch tokenized debt in $322B market
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/15/2026, 11:39:06 AM  
-**Categories:** Latest News  
-
-France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.
-
-📖 [Read original article](https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
