@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-14"
 date: "2026-12-14"
 source: "Decrypt"
-count: 14
+count: 12
 ---
 
 # Decrypt - 2026-12-14
 
-14 items collected.
+12 items collected.
 
 ---
 
@@ -152,29 +152,5 @@ Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first
 Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.
 
 📖 [Read original article](https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware)
-
----
-
-## 13. Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak
-
-**Author:** Decrypt Agent  
-**Published:** 12/14/2026, 11:28:37 AM  
-**Categories:** , Markets  
-
-Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.
-
-📖 [Read original article](https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak)
-
----
-
-## 14. Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'
-
-**Author:** Decrypt Agent  
-**Published:** 12/14/2026, 11:08:52 AM  
-**Categories:** , Technology  
-
-Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.
-
-📖 [Read original article](https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility)
 
 ---
