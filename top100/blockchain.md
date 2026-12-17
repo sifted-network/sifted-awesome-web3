@@ -6,103 +6,103 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [union](https://github.com/unionlabs/union) | 73,691 | 3,888 | Rust | 130 | The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance. | 2026-07-25 |
-| 2 | [fuel-core](https://github.com/FuelLabs/fuel-core) | 56,716 | 2,873 | Rust | 170 | Rust full node implementation of the Fuel v2 protocol. | 2026-12-13 |
-| 3 | [go-ethereum](https://github.com/ethereum/go-ethereum) | 51,508 | 22,096 | Go | 243 | Go implementation of the Ethereum protocol | 2026-12-12 |
-| 4 | [anoma](https://github.com/anoma/anoma) | 33,491 | 4,111 | Elixir | 90 | Reference implementation of Anoma | 2026-06-15 |
-| 5 | [linera-protocol](https://github.com/linera-io/linera-protocol) | 31,977 | 2,407 | Rust | 524 | Main repository for the Linera protocol | 2026-09-18 |
-| 6 | [shardeum](https://github.com/shardeum/shardeum) | 31,130 | 700 | TypeScript | 4 | Shardeum is an EVM based autoscaling blockchain | 2025-09-15 |
-| 7 | [hey.xyz](https://github.com/slymnoyann/hey.xyz) | 29,320 | 1,803 | TypeScript | 0 | Hey is a decentralized and permissionless social media app built with Lens Protocol 🌿 | 2026-09-06 |
-| 8 | [solidity](https://github.com/argotorg/solidity) | 25,780 | 6,196 | C++ | 758 | Solidity, the Smart Contract Programming Language | 2026-12-12 |
-| 9 | [bitcoinbook](https://github.com/bitcoinbook/bitcoinbook) | 25,382 | 6,150 | HTML | 98 | Mastering Bitcoin 3rd Edition - Programming the Open Blockchain | 2024-12-26 |
-| 10 | [ethereumbook](https://github.com/ethereumbook/ethereumbook) | 21,556 | 5,143 | - | 1 | Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo Parisi, Alessandro Mazza, Niccolò Pozzolini | 2026-12-06 |
-| 11 | [gun](https://github.com/amark/gun) | 19,175 | 1,251 | JavaScript | 273 | An open source cybersecurity protocol for syncing decentralized graph data. | 2026-12-12 |
-| 12 | [awesome-blockchain-cn](https://github.com/chaozh/awesome-blockchain-cn) | 18,938 | 3,595 | JavaScript | 7 | 收集所有区块链(BlockChain)技术开发相关资料，包括Fabric和Ethereum开发资料 | 2024-02-29 |
-| 13 | [Qbot](https://github.com/UFund-Me/Qbot) | 18,926 | 2,633 | Jupyter Notebook | 68 | [🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot   ✨ :news: qbot-mini: https://github.com/Charmve/iQuant | 2026-03-11 |
-| 14 | [fabric](https://github.com/hyperledger/fabric) | 16,797 | 9,083 | Go | 183 | Hyperledger Fabric is an enterprise-grade permissioned distributed ledger framework for developing solutions and applications. Its modular and versatile design satisfies a broad range of industry use ... | 2026-12-12 |
-| 15 | [diem](https://github.com/diem/diem) | 16,661 | 2,528 | Rust | 357 | Diem’s mission is to build a trusted and innovative financial network that empowers people and businesses around the world. | 2026-12-11 |
-| 16 | [solana](https://github.com/solana-labs/solana) | 14,976 | 5,952 | Rust | 265 | Web-Scale Blockchain for fast, secure, scalable, decentralized apps and marketplaces. | 2025-01-22 |
-| 17 | [WTF-Solidity](https://github.com/AmazingAng/WTF-Solidity) | 14,075 | 2,430 | Solidity | 8 | WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy | 2026-11-25 |
-| 18 | [full-blockchain-solidity-course-js](https://github.com/smartcontractkit/full-blockchain-solidity-course-js) | 14,045 | 3,244 | - | 94 | Learn Blockchain, Solidity, and Full Stack Web3 Development with Javascript | 2024-06-12 |
-| 19 | [truffle](https://github.com/ConsenSys-archive/truffle) | 13,892 | 2,287 | TypeScript | 508 | :warning: The Truffle Suite is being sunset. For information on ongoing support, migration options and FAQs, visit the Consensys blog. Thank you for all the support over the years. | 2024-04-22 |
-| 20 | [metamask-extension](https://github.com/MetaMask/metamask-extension) | 13,300 | 5,618 | TypeScript | 2354 | :globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Ethereum blockchain enabled websites | 2026-12-13 |
-| 21 | [full-blockchain-solidity-course-py](https://github.com/smartcontractkit/full-blockchain-solidity-course-py) | 11,216 | 2,907 | - | 224 | Ultimate Solidity, Blockchain, and Smart Contract - Beginner to Expert Full Course \| Python Edition | 2024-04-16 |
-| 22 | [monero](https://github.com/monero-project/monero) | 11,064 | 3,554 | C++ | 274 | Monero: the secure, private, untraceable cryptocurrency | 2026-12-12 |
-| 23 | [DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map) | 10,912 | 1,348 | Python | 1 | DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and references!  | 2026-11-03 |
-| 24 | [foundry](https://github.com/foundry-rs/foundry) | 10,808 | 2,777 | Rust | 194 | Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust. | 2026-12-13 |
-| 25 | [chia-blockchain](https://github.com/Chia-Network/chia-blockchain) | 10,797 | 2,057 | Python | 19 | Chia blockchain python implementation (full node, farmer, harvester, timelord, and wallet) | 2026-12-12 |
-| 26 | [DARC](https://github.com/Project-DARC/DARC) | 9,125 | 6,553 | TypeScript | 1 | Decentralized Autonomous Regulated Company (DARC), a company virtual machine that runs on any EVM-compatible blockchain, with on-chain law system, multi-level tokens and dividends mechanism. | 2024-09-20 |
-| 27 | [ethers.js](https://github.com/ethers-io/ethers.js) | 8,729 | 2,159 | TypeScript | 463 | Complete Ethereum library and wallet implementation in JavaScript. | 2026-12-11 |
-| 28 | [hardhat](https://github.com/NomicFoundation/hardhat) | 8,533 | 1,771 | TypeScript | 514 | Hardhat is a development environment to compile, deploy, test, and debug your Ethereum software.  | 2026-12-12 |
-| 29 | [substrate](https://github.com/paritytech/substrate) | 8,370 | 2,606 | Rust | 535 | Substrate: The platform for blockchain innovators | 2023-09-25 |
-| 30 | [chainlink](https://github.com/smartcontractkit/chainlink) | 8,250 | 1,992 | Go | 114 | node of the decentralized oracle network, bridging on and off-chain computation | 2026-12-13 |
-| 31 | [lnd](https://github.com/lightningnetwork/lnd) | 8,231 | 2,328 | Go | 619 | Lightning Network Daemon ⚡️ | 2026-12-13 |
-| 32 | [blockchain](https://github.com/dvf/blockchain) | 8,046 | 2,767 | C# | 78 | A simple Blockchain in Python | 2024-07-21 |
+| 1 | [union](https://github.com/unionlabs/union) | 73,685 | 3,890 | Rust | 130 | The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance. | 2026-07-25 |
+| 2 | [fuel-core](https://github.com/FuelLabs/fuel-core) | 56,707 | 2,875 | Rust | 170 | Rust full node implementation of the Fuel v2 protocol. | 2026-12-14 |
+| 3 | [go-ethereum](https://github.com/ethereum/go-ethereum) | 51,501 | 22,084 | Go | 244 | Go implementation of the Ethereum protocol | 2026-12-17 |
+| 4 | [anoma](https://github.com/anoma/anoma) | 33,482 | 4,111 | Elixir | 90 | Reference implementation of Anoma | 2026-06-15 |
+| 5 | [linera-protocol](https://github.com/linera-io/linera-protocol) | 31,970 | 2,410 | Rust | 524 | Main repository for the Linera protocol | 2026-09-18 |
+| 6 | [shardeum](https://github.com/shardeum/shardeum) | 31,126 | 700 | TypeScript | 4 | Shardeum is an EVM based autoscaling blockchain | 2025-09-15 |
+| 7 | [hey.xyz](https://github.com/slymnoyann/hey.xyz) | 29,315 | 1,803 | TypeScript | 0 | Hey is a decentralized and permissionless social media app built with Lens Protocol 🌿 | 2026-09-06 |
+| 8 | [solidity](https://github.com/argotorg/solidity) | 25,780 | 6,200 | C++ | 757 | Solidity, the Smart Contract Programming Language | 2026-12-16 |
+| 9 | [bitcoinbook](https://github.com/bitcoinbook/bitcoinbook) | 25,387 | 6,147 | HTML | 98 | Mastering Bitcoin 3rd Edition - Programming the Open Blockchain | 2024-12-26 |
+| 10 | [ethereumbook](https://github.com/ethereumbook/ethereumbook) | 21,555 | 5,140 | - | 1 | Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo Parisi, Alessandro Mazza, Niccolò Pozzolini | 2026-12-06 |
+| 11 | [gun](https://github.com/amark/gun) | 19,174 | 1,251 | JavaScript | 273 | An open source cybersecurity protocol for syncing decentralized graph data. | 2026-12-12 |
+| 12 | [awesome-blockchain-cn](https://github.com/chaozh/awesome-blockchain-cn) | 18,933 | 3,593 | JavaScript | 7 | 收集所有区块链(BlockChain)技术开发相关资料，包括Fabric和Ethereum开发资料 | 2024-02-29 |
+| 13 | [Qbot](https://github.com/UFund-Me/Qbot) | 18,933 | 2,633 | Jupyter Notebook | 68 | [🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot   ✨ :news: qbot-mini: https://github.com/Charmve/iQuant | 2026-03-11 |
+| 14 | [fabric](https://github.com/hyperledger/fabric) | 16,799 | 9,084 | Go | 183 | Hyperledger Fabric is an enterprise-grade permissioned distributed ledger framework for developing solutions and applications. Its modular and versatile design satisfies a broad range of industry use ... | 2026-12-17 |
+| 15 | [diem](https://github.com/diem/diem) | 16,655 | 2,526 | Rust | 357 | Diem’s mission is to build a trusted and innovative financial network that empowers people and businesses around the world. | 2026-12-11 |
+| 16 | [solana](https://github.com/solana-labs/solana) | 14,974 | 5,960 | Rust | 265 | Web-Scale Blockchain for fast, secure, scalable, decentralized apps and marketplaces. | 2025-01-22 |
+| 17 | [WTF-Solidity](https://github.com/AmazingAng/WTF-Solidity) | 14,073 | 2,428 | Solidity | 8 | WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy | 2026-11-25 |
+| 18 | [full-blockchain-solidity-course-js](https://github.com/smartcontractkit/full-blockchain-solidity-course-js) | 14,045 | 3,241 | - | 94 | Learn Blockchain, Solidity, and Full Stack Web3 Development with Javascript | 2024-06-12 |
+| 19 | [truffle](https://github.com/ConsenSys-archive/truffle) | 13,890 | 2,284 | TypeScript | 508 | :warning: The Truffle Suite is being sunset. For information on ongoing support, migration options and FAQs, visit the Consensys blog. Thank you for all the support over the years. | 2024-04-22 |
+| 20 | [metamask-extension](https://github.com/MetaMask/metamask-extension) | 13,306 | 5,622 | TypeScript | 2354 | :globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Ethereum blockchain enabled websites | 2026-12-17 |
+| 21 | [full-blockchain-solidity-course-py](https://github.com/smartcontractkit/full-blockchain-solidity-course-py) | 11,218 | 2,907 | - | 224 | Ultimate Solidity, Blockchain, and Smart Contract - Beginner to Expert Full Course \| Python Edition | 2024-04-16 |
+| 22 | [monero](https://github.com/monero-project/monero) | 11,072 | 3,558 | C++ | 275 | Monero: the secure, private, untraceable cryptocurrency | 2026-12-16 |
+| 23 | [DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map) | 10,910 | 1,349 | Python | 1 | DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and references!  | 2026-11-03 |
+| 24 | [foundry](https://github.com/foundry-rs/foundry) | 10,813 | 2,782 | Rust | 196 | Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust. | 2026-12-17 |
+| 25 | [chia-blockchain](https://github.com/Chia-Network/chia-blockchain) | 10,796 | 2,053 | Python | 20 | Chia blockchain python implementation (full node, farmer, harvester, timelord, and wallet) | 2026-12-17 |
+| 26 | [DARC](https://github.com/Project-DARC/DARC) | 9,124 | 6,552 | TypeScript | 1 | Decentralized Autonomous Regulated Company (DARC), a company virtual machine that runs on any EVM-compatible blockchain, with on-chain law system, multi-level tokens and dividends mechanism. | 2024-09-20 |
+| 27 | [ethers.js](https://github.com/ethers-io/ethers.js) | 8,730 | 2,161 | TypeScript | 463 | Complete Ethereum library and wallet implementation in JavaScript. | 2026-12-11 |
+| 28 | [hardhat](https://github.com/NomicFoundation/hardhat) | 8,530 | 1,770 | TypeScript | 514 | Hardhat is a development environment to compile, deploy, test, and debug your Ethereum software.  | 2026-12-17 |
+| 29 | [substrate](https://github.com/paritytech/substrate) | 8,368 | 2,605 | Rust | 535 | Substrate: The platform for blockchain innovators | 2023-09-25 |
+| 30 | [chainlink](https://github.com/smartcontractkit/chainlink) | 8,248 | 1,992 | Go | 115 | node of the decentralized oracle network, bridging on and off-chain computation | 2026-12-17 |
+| 31 | [lnd](https://github.com/lightningnetwork/lnd) | 8,234 | 2,331 | Go | 627 | Lightning Network Daemon ⚡️ | 2026-12-16 |
+| 32 | [blockchain](https://github.com/dvf/blockchain) | 8,044 | 2,766 | C# | 78 | A simple Blockchain in Python | 2024-07-21 |
 | 33 | [datahaven](https://github.com/datahaven-xyz/datahaven) | 7,857 | 144 | Rust | 0 | An EVM compatible Substrate chain, powered by StorageHub and secured by EigenLayer | 2026-04-17 |
-| 34 | [go-ibax](https://github.com/IBAX-io/go-ibax) | 7,844 | 6,347 | Go | 92 | An innovative Blockchain Protocol Platform, which everyone can deploy their own applications quickly and easily, such as Dapp, DeFi, DAO, Cross-Blockchain transactions, etc.  | 2026-12-06 |
-| 35 | [sui](https://github.com/MystenLabs/sui) | 7,786 | 11,609 | Rust | 204 |  Sui, a next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language | 2026-12-13 |
-| 36 | [tachyon](https://github.com/kroma-network/tachyon) | 7,642 | 236 | C++ | 18 | Modular ZK(Zero Knowledge) backend accelerated by GPU | 2024-11-29 |
-| 37 | [smart-contract-best-practices](https://github.com/ConsenSysDiligence/smart-contract-best-practices) | 7,564 | 1,460 | HTML | 19 | A guide to smart contract security best practices | 2025-03-28 |
-| 38 | [mist](https://github.com/ethereum/mist) | 7,410 | 1,853 | JavaScript | 779 | [DEPRECATED] Mist. Browse and use Ðapps on the Ethereum network. | 2020-07-20 |
-| 39 | [blockchain](https://github.com/LiuBoyu/blockchain) | 7,407 | 1,586 | - | 12 | 区块链 - 中文资源 | 2022-09-20 |
-| 40 | [lbry-sdk](https://github.com/lbryio/lbry-sdk) | 7,170 | 492 | Python | 381 | The LBRY SDK for building decentralized, censorship resistant, monetized digital content apps. | 2024-08-19 |
-| 41 | [cosmos-sdk](https://github.com/cosmos/cosmos-sdk) | 7,095 | 4,247 | Go | 191 | Framework for building performant, customizable blockchains with native interoperability | 2026-12-10 |
-| 42 | [blockchain_guide](https://github.com/yeasy/blockchain_guide) | 7,094 | 1,939 | Python | 0 | 区块链技术指南，区块链技术全讲解，Bitcoin，Ethereum，Hyperledger \| Blockchain Guide, the best book to learn blockchain, Bitcoin, Ethereum, Hyperledger | 2026-12-12 |
-| 43 | [polkadot](https://github.com/paritytech/polkadot) | 7,062 | 1,522 | Rust | 79 | Polkadot Node Implementation | 2023-11-15 |
-| 44 | [Blockchain-dark-forest-selfguard-handbook](https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook) | 6,895 | 785 | - | 17 | Blockchain dark forest selfguard handbook. Master these, master the security of your cryptocurrency. | 2025-10-12 |
-| 45 | [parity-ethereum](https://github.com/openethereum/parity-ethereum) | 6,813 | 1,689 | Rust | 129 | The fast, light, and robust client for Ethereum-like networks. | 2020-11-01 |
-| 46 | [intentkit](https://github.com/crestalnetwork/intentkit) | 6,510 | 721 | Go | 60 | IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you. | 2026-12-13 |
-| 47 | [aptos-core](https://github.com/aptos-labs/aptos-core) | 6,439 | 3,913 | Rust | 554 | Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience. | 2026-12-13 |
-| 48 | [ethereum-org-website](https://github.com/ethereum/ethereum-org-website) | 6,002 | 5,466 | Markdown | 155 | Ethereum.org is a primary online resource for the Ethereum community. | 2026-12-13 |
-| 49 | [reth](https://github.com/paradigmxyz/reth) | 5,883 | 2,631 | Rust | 64 | Modular, contributor-friendly and blazing-fast implementation of the Ethereum protocol, in Rust | 2026-12-13 |
-| 50 | [tendermint](https://github.com/tendermint/tendermint) | 5,868 | 2,094 | Go | 0 | ⟁ Tendermint Core (BFT Consensus) in Go | 2026-12-12 |
-| 51 | [Dapp-Learning](https://github.com/Dapp-Learning-DAO/Dapp-Learning) | 5,827 | 1,455 | Solidity | 2 | Dapp learning project for developers at all stages. Becoming and cultivating sovereign individuals. Nonprofit organization. | 2026-03-30 |
-| 52 | [blockchain-demo](https://github.com/anders94/blockchain-demo) | 5,659 | 2,760 | Pug | 1 | A web-based demonstration of blockchain concepts. | 2026-11-03 |
-| 53 | [web3.py](https://github.com/ApeWorX/web3.py) | 5,545 | 1,751 | Python | 96 | A python interface for interacting with the Ethereum blockchain and ecosystem. | 2026-12-05 |
-| 54 | [interface](https://github.com/Uniswap/interface) | 5,543 | 5,337 | TypeScript | 756 | 🦄 Open source interfaces for the Uniswap protocol | 2026-11-24 |
-| 55 | [massa](https://github.com/massalabs/massa) | 5,496 | 715 | Rust | 151 | The Decentralized and Scaled Blockchain | 2026-12-11 |
-| 56 | [web3j](https://github.com/LFDT-web3j/web3j) | 5,398 | 1,784 | Java | 131 | Lightweight Java and Android library for integration with Ethereum clients | 2026-12-08 |
-| 57 | [sphere-sdk](https://github.com/unicity-sphere/sphere-sdk) | 5,387 | 106 | TypeScript | 126 | The SDK for autonomous economic agents. Give an agent an identity, a wallet, and the ability to find, negotiate with, and settle with other agents - peer-to-peer, with perfect privacy and ultra-fast f... | 2026-11-13 |
+| 34 | [go-ibax](https://github.com/IBAX-io/go-ibax) | 7,843 | 6,346 | Go | 92 | An innovative Blockchain Protocol Platform, which everyone can deploy their own applications quickly and easily, such as Dapp, DeFi, DAO, Cross-Blockchain transactions, etc.  | 2026-12-06 |
+| 35 | [sui](https://github.com/MystenLabs/sui) | 7,788 | 11,605 | Rust | 203 |  Sui, a next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language | 2026-12-17 |
+| 36 | [tachyon](https://github.com/kroma-network/tachyon) | 7,644 | 236 | C++ | 18 | Modular ZK(Zero Knowledge) backend accelerated by GPU | 2024-11-29 |
+| 37 | [smart-contract-best-practices](https://github.com/ConsenSysDiligence/smart-contract-best-practices) | 7,563 | 1,459 | HTML | 19 | A guide to smart contract security best practices | 2025-03-28 |
+| 38 | [blockchain](https://github.com/LiuBoyu/blockchain) | 7,408 | 1,586 | - | 12 | 区块链 - 中文资源 | 2022-09-20 |
+| 39 | [mist](https://github.com/ethereum/mist) | 7,407 | 1,853 | JavaScript | 779 | [DEPRECATED] Mist. Browse and use Ðapps on the Ethereum network. | 2020-07-20 |
+| 40 | [lbry-sdk](https://github.com/lbryio/lbry-sdk) | 7,169 | 492 | Python | 381 | The LBRY SDK for building decentralized, censorship resistant, monetized digital content apps. | 2024-08-19 |
+| 41 | [blockchain_guide](https://github.com/yeasy/blockchain_guide) | 7,097 | 1,939 | Python | 0 | 区块链技术指南，区块链技术全讲解，Bitcoin，Ethereum，Hyperledger \| Blockchain Guide, the best book to learn blockchain, Bitcoin, Ethereum, Hyperledger | 2026-12-15 |
+| 42 | [cosmos-sdk](https://github.com/cosmos/cosmos-sdk) | 7,095 | 4,250 | Go | 191 | Framework for building performant, customizable blockchains with native interoperability | 2026-12-17 |
+| 43 | [polkadot](https://github.com/paritytech/polkadot) | 7,064 | 1,523 | Rust | 79 | Polkadot Node Implementation | 2023-11-15 |
+| 44 | [Blockchain-dark-forest-selfguard-handbook](https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook) | 6,897 | 785 | - | 17 | Blockchain dark forest selfguard handbook. Master these, master the security of your cryptocurrency. | 2025-10-12 |
+| 45 | [parity-ethereum](https://github.com/openethereum/parity-ethereum) | 6,811 | 1,689 | Rust | 129 | The fast, light, and robust client for Ethereum-like networks. | 2020-11-01 |
+| 46 | [intentkit](https://github.com/crestalnetwork/intentkit) | 6,509 | 721 | Go | 60 | IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you. | 2026-12-14 |
+| 47 | [aptos-core](https://github.com/aptos-labs/aptos-core) | 6,437 | 3,913 | Rust | 557 | Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience. | 2026-12-17 |
+| 48 | [ethereum-org-website](https://github.com/ethereum/ethereum-org-website) | 6,003 | 5,469 | Markdown | 159 | Ethereum.org is a primary online resource for the Ethereum community. | 2026-12-17 |
+| 49 | [reth](https://github.com/paradigmxyz/reth) | 5,886 | 2,633 | Rust | 65 | Modular, contributor-friendly and blazing-fast implementation of the Ethereum protocol, in Rust | 2026-12-17 |
+| 50 | [tendermint](https://github.com/tendermint/tendermint) | 5,867 | 2,093 | Go | 0 | ⟁ Tendermint Core (BFT Consensus) in Go | 2026-12-17 |
+| 51 | [Dapp-Learning](https://github.com/Dapp-Learning-DAO/Dapp-Learning) | 5,825 | 1,453 | Solidity | 2 | Dapp learning project for developers at all stages. Becoming and cultivating sovereign individuals. Nonprofit organization. | 2026-03-30 |
+| 52 | [blockchain-demo](https://github.com/anders94/blockchain-demo) | 5,656 | 2,757 | Pug | 1 | A web-based demonstration of blockchain concepts. | 2026-11-03 |
+| 53 | [interface](https://github.com/Uniswap/interface) | 5,542 | 5,334 | TypeScript | 756 | 🦄 Open source interfaces for the Uniswap protocol | 2026-11-24 |
+| 54 | [web3.py](https://github.com/ApeWorX/web3.py) | 5,541 | 1,752 | Python | 97 | A python interface for interacting with the Ethereum blockchain and ecosystem. | 2026-12-15 |
+| 55 | [massa](https://github.com/massalabs/massa) | 5,497 | 715 | Rust | 151 | The Decentralized and Scaled Blockchain | 2026-12-16 |
+| 56 | [web3j](https://github.com/LFDT-web3j/web3j) | 5,395 | 1,785 | Java | 131 | Lightweight Java and Android library for integration with Ethereum clients | 2026-12-08 |
+| 57 | [sphere-sdk](https://github.com/unicity-sphere/sphere-sdk) | 5,387 | 107 | TypeScript | 126 | The SDK for autonomous economic agents. Give an agent an identity, a wallet, and the ability to find, negotiate with, and settle with other agents - peer-to-peer, with perfect privacy and ultra-fast f... | 2026-11-13 |
 | 58 | [naivechain](https://github.com/lhartikk/naivechain) | 5,286 | 1,115 | JavaScript | 26 | A blockchain implementation in 200 lines of code | 2020-04-13 |
-| 59 | [rippled](https://github.com/XRPLF/rippled) | 5,255 | 1,759 | C++ | 705 | Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++ | 2026-12-13 |
-| 60 | [bitcoinj](https://github.com/bitcoinj/bitcoinj) | 5,244 | 2,561 | Java | 353 | A library for working with Bitcoin | 2026-12-07 |
-| 61 | [anchor](https://github.com/otter-sec/anchor) | 5,177 | 2,029 | Rust | 47 | ⚓ Solana Program Framework | 2026-12-10 |
-| 62 | [bitcore](https://github.com/bitpay/bitcore) | 4,980 | 2,134 | TypeScript | 66 | A full stack for bitcoin and blockchain-based applications | 2026-12-11 |
-| 63 | [blockscout](https://github.com/blockscout/blockscout) | 4,796 | 3,235 | Elixir | 126 | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.  | 2026-12-11 |
-| 64 | [quorum](https://github.com/Consensys-inc-archive/quorum) | 4,757 | 1,288 | Go | 0 | A permissioned implementation of Ethereum supporting data privacy | 2026-06-05 |
+| 59 | [xrpld](https://github.com/XRPLF/xrpld) | 5,261 | 1,758 | C++ | 708 | Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++ | 2026-12-17 |
+| 60 | [bitcoinj](https://github.com/bitcoinj/bitcoinj) | 5,244 | 2,558 | Java | 353 | A library for working with Bitcoin | 2026-12-16 |
+| 61 | [anchor](https://github.com/otter-sec/anchor) | 5,177 | 2,028 | Rust | 52 | ⚓ Solana Program Framework | 2026-12-10 |
+| 62 | [bitcore](https://github.com/bitpay/bitcore) | 4,978 | 2,135 | TypeScript | 67 | A full stack for bitcoin and blockchain-based applications | 2026-12-16 |
+| 63 | [blockscout](https://github.com/blockscout/blockscout) | 4,797 | 3,241 | Elixir | 121 | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.  | 2026-12-16 |
+| 64 | [quorum](https://github.com/Consensys-inc-archive/quorum) | 4,756 | 1,286 | Go | 0 | A permissioned implementation of Ethereum supporting data privacy | 2026-06-05 |
 | 65 | [ganache-ui](https://github.com/ConsenSys-archive/ganache-ui) | 4,686 | 806 | JavaScript | 3537 | Personal blockchain for Ethereum development | 2024-03-21 |
-| 66 | [BlockChain](https://github.com/itheima1/BlockChain) | 4,658 | 1,231 | JavaScript | 51 | 黑马程序员 120天全栈区块链开发 开源教程 | 2023-12-28 |
-| 67 | [Knowledge-Base](https://github.com/slowmist/Knowledge-Base) | 4,633 | 599 | - | 0 | Knowledge Base 慢雾安全团队知识库 | 2026-11-25 |
-| 68 | [snarkOS](https://github.com/aleo-labs-protocol/snarkOS) | 4,527 | 2,697 | Rust | 109 | A Decentralized Operating System for ZK Applications | 2026-12-13 |
-| 69 | [CryptoList](https://github.com/coinpride/CryptoList) | 4,495 | 1,018 | - | 29 | Curated collection of blockchain & cryptocurrency resources. | 2024-06-19 |
-| 70 | [cointop](https://github.com/cointop-sh/cointop) | 4,383 | 346 | Go | 49 | A fast and lightweight interactive terminal based UI application for tracking cryptocurrencies 🚀 by @miguelmota | 2024-04-07 |
-| 71 | [blockchain_go](https://github.com/Jeiwan/blockchain_go) | 4,373 | 1,170 | Go | 31 | A simplified blockchain implementation in Golang | 2024-06-20 |
+| 66 | [BlockChain](https://github.com/itheima1/BlockChain) | 4,657 | 1,231 | JavaScript | 51 | 黑马程序员 120天全栈区块链开发 开源教程 | 2023-12-28 |
+| 67 | [Knowledge-Base](https://github.com/slowmist/Knowledge-Base) | 4,633 | 599 | - | 0 | Knowledge Base 慢雾安全团队知识库 | 2026-12-16 |
+| 68 | [snarkOS](https://github.com/aleo-labs-protocol/snarkOS) | 4,527 | 2,699 | Rust | 109 | A Decentralized Operating System for ZK Applications | 2026-12-17 |
+| 69 | [CryptoList](https://github.com/coinpride/CryptoList) | 4,494 | 1,019 | - | 29 | Curated collection of blockchain & cryptocurrency resources. | 2024-06-19 |
+| 70 | [cointop](https://github.com/cointop-sh/cointop) | 4,381 | 346 | Go | 49 | A fast and lightweight interactive terminal based UI application for tracking cryptocurrencies 🚀 by @miguelmota | 2024-04-07 |
+| 71 | [blockchain_go](https://github.com/Jeiwan/blockchain_go) | 4,372 | 1,170 | Go | 31 | A simplified blockchain implementation in Golang | 2024-06-20 |
 | 72 | [mythril](https://github.com/ConsenSysDiligence/mythril) | 4,285 | 822 | Python | 119 | Mythril is a symbolic-execution-based securty analysis tool for EVM bytecode. It detects security vulnerabilities in smart contracts built for Ethereum and other EVM-compatible blockchains. | 2026-04-27 |
-| 73 | [ton](https://github.com/ton-blockchain/ton) | 4,265 | 1,703 | C++ | 164 | Main TON monorepo | 2026-12-10 |
-| 74 | [project_web3.0](https://github.com/adrianhajdin/project_web3.0) | 4,242 | 1,173 | JavaScript | 0 | This is a code repository for the corresponding video tutorial. In this video, we're going to build a Web 3.0 React Solidity Blockchain Application | 2024-10-29 |
-| 75 | [bitcoin-wallet](https://github.com/bitcoin-wallet/bitcoin-wallet) | 4,182 | 2,285 | Java | 0 | Bitcoin Wallet app for your Android device. Standalone Bitcoin node, no centralized backend required. | 2025-03-05 |
-| 76 | [rotki](https://github.com/rotki/rotki) | 4,111 | 799 | Python | 332 | A portfolio tracking, analytics, accounting and management application that protects your privacy | 2026-12-11 |
-| 77 | [ethereum_book](https://github.com/inoutcode/ethereum_book) | 4,090 | 972 | Vue | 8 | 精通以太坊 （中文版） | 2024-05-07 |
-| 78 | [corda](https://github.com/corda/corda) | 4,078 | 1,069 | Kotlin | 53 | Corda is an open source blockchain project, designed for business from the start. Only Corda allows you to build interoperable blockchain networks that transact in strict privacy. Corda's smart contra... | 2026-12-10 |
-| 79 | [bigchaindb](https://github.com/bigchaindb/bigchaindb) | 4,026 | 752 | Python | 168 | Meet BigchainDB. The blockchain database. | 2024-07-04 |
+| 73 | [ton](https://github.com/ton-blockchain/ton) | 4,264 | 1,704 | C++ | 165 | Main TON monorepo | 2026-12-15 |
+| 74 | [project_web3.0](https://github.com/adrianhajdin/project_web3.0) | 4,240 | 1,173 | JavaScript | 0 | This is a code repository for the corresponding video tutorial. In this video, we're going to build a Web 3.0 React Solidity Blockchain Application | 2024-10-29 |
+| 75 | [bitcoin-wallet](https://github.com/bitcoin-wallet/bitcoin-wallet) | 4,183 | 2,286 | Java | 0 | Bitcoin Wallet app for your Android device. Standalone Bitcoin node, no centralized backend required. | 2025-03-05 |
+| 76 | [rotki](https://github.com/rotki/rotki) | 4,111 | 800 | Python | 329 | A portfolio tracking, analytics, accounting and management application that protects your privacy | 2026-12-17 |
+| 77 | [ethereum_book](https://github.com/inoutcode/ethereum_book) | 4,089 | 971 | Vue | 8 | 精通以太坊 （中文版） | 2024-05-07 |
+| 78 | [corda](https://github.com/corda/corda) | 4,076 | 1,069 | Kotlin | 53 | Corda is an open source blockchain project, designed for business from the start. Only Corda allows you to build interoperable blockchain networks that transact in strict privacy. Corda's smart contra... | 2026-12-14 |
+| 79 | [bigchaindb](https://github.com/bigchaindb/bigchaindb) | 4,025 | 752 | Python | 168 | Meet BigchainDB. The blockchain database. | 2024-07-04 |
 | 80 | [status-legacy](https://github.com/status-im/status-legacy) | 4,020 | 984 | Clojure | 443 | a free (libre) open source, mobile OS for Ethereum | 2026-07-22 |
-| 81 | [eattheblocks](https://github.com/jklepatch/eattheblocks) | 3,961 | 3,046 | JavaScript | 68 | Source code for Eat The Blocks, a screencast for Ethereum Dapp Developers | 2024-08-19 |
-| 82 | [wallet](https://github.com/bitpay/wallet) | 3,949 | 1,736 | TypeScript | 392 | Bitpay Wallet (formerly Copay) is a secure Bitcoin and other crypto currencies wallet platform for both desktop and mobile devices. | 2026-09-01 |
+| 81 | [eattheblocks](https://github.com/jklepatch/eattheblocks) | 3,958 | 3,045 | JavaScript | 68 | Source code for Eat The Blocks, a screencast for Ethereum Dapp Developers | 2024-08-19 |
+| 82 | [wallet](https://github.com/bitpay/wallet) | 3,949 | 1,735 | TypeScript | 391 | Bitpay Wallet (formerly Copay) is a secure Bitcoin and other crypto currencies wallet platform for both desktop and mobile devices. | 2026-09-01 |
 | 83 | [EthList](https://github.com/Scanate/EthList) | 3,868 | 511 | - | 4 | The Comprehensive Ethereum Reading List | 2026-05-04 |
-| 84 | [manticore](https://github.com/trailofbits/manticore) | 3,857 | 495 | Python | 261 | Symbolic execution tool | 2026-06-24 |
-| 85 | [awesome-game-security](https://github.com/gmh5225/awesome-game-security) | 3,818 | 557 | Python | 0 | awesome game security [Welcome to PR] | 2026-12-13 |
-| 86 | [awesome-blockchains](https://github.com/openblockchains/awesome-blockchains) | 3,777 | 460 | Ruby | 0 | A collection about awesome blockchains - open distributed public databases w/ crypto hashes incl. git ;-).  Blockchains are the new tulips :tulip::tulip::tulip:. Distributed is the new centralized.  | 2023-02-10 |
-| 87 | [embark](https://github.com/embarklabs/embark) | 3,761 | 474 | JavaScript | 69 | Framework for serverless Decentralized Applications using Ethereum, IPFS and other platforms | 2024-07-30 |
-| 88 | [hyperledger](https://github.com/hyperledger/hyperledger) | 3,718 | 697 | - | 0 | Hyperledger is a Collaborative Project at The Linux Foundation. | 2022-01-29 |
-| 89 | [free-Web3-resources](https://github.com/FrancescoXX/free-Web3-resources) | 3,660 | 573 | CSS | 13 | A list of FREE resources to make Web3 accessible to everyone. | 2024-10-11 |
-| 90 | [awesome-blockchain](https://github.com/yjjnls/awesome-blockchain) | 3,650 | 579 | Go | 0 | ⚡️Curated list of resources for the development and applications of blockchain. | 2026-11-23 |
-| 91 | [viem](https://github.com/wevm/viem) | 3,638 | 1,649 | TypeScript | 4 | TypeScript Interface for Ethereum | 2026-12-12 |
-| 92 | [erigon](https://github.com/erigontech/erigon) | 3,626 | 1,607 | Go | 619 | Ethereum implementation on the efficiency frontier  | 2026-12-13 |
-| 93 | [wallet-core](https://github.com/trustwallet/wallet-core) | 3,606 | 2,020 | C++ | 145 | Cross-platform, cross-blockchain wallet library. | 2026-12-11 |
-| 94 | [neo](https://github.com/neo-project/neo) | 3,538 | 1,050 | C# | 202 | NEO Smart Economy | 2026-12-13 |
-| 95 | [nano-node](https://github.com/nanocurrency/nano-node) | 3,528 | 803 | C++ | 274 | Nano is digital currency. Its ticker is: XNO and its currency symbol is: Ӿ | 2026-12-13 |
-| 96 | [lbry-desktop](https://github.com/lbryio/lbry-desktop) | 3,512 | 412 | JavaScript | 610 | A browser and wallet for LBRY, the decentralized, user-controlled content marketplace. | 2026-11-13 |
+| 84 | [manticore](https://github.com/trailofbits/manticore) | 3,858 | 495 | Python | 261 | Symbolic execution tool | 2026-06-24 |
+| 85 | [awesome-game-security](https://github.com/gmh5225/awesome-game-security) | 3,829 | 561 | Python | 0 | awesome game security [Welcome to PR] | 2026-12-17 |
+| 86 | [awesome-blockchains](https://github.com/openblockchains/awesome-blockchains) | 3,774 | 461 | Ruby | 0 | A collection about awesome blockchains - open distributed public databases w/ crypto hashes incl. git ;-).  Blockchains are the new tulips :tulip::tulip::tulip:. Distributed is the new centralized.  | 2023-02-10 |
+| 87 | [embark](https://github.com/embarklabs/embark) | 3,760 | 472 | JavaScript | 69 | Framework for serverless Decentralized Applications using Ethereum, IPFS and other platforms | 2024-07-30 |
+| 88 | [hyperledger](https://github.com/hyperledger/hyperledger) | 3,718 | 696 | - | 0 | Hyperledger is a Collaborative Project at The Linux Foundation. | 2022-01-29 |
+| 89 | [free-Web3-resources](https://github.com/FrancescoXX/free-Web3-resources) | 3,659 | 571 | CSS | 13 | A list of FREE resources to make Web3 accessible to everyone. | 2024-10-11 |
+| 90 | [awesome-blockchain](https://github.com/yjjnls/awesome-blockchain) | 3,650 | 584 | Go | 0 | ⚡️Curated list of resources for the development and applications of blockchain. | 2026-11-23 |
+| 91 | [viem](https://github.com/wevm/viem) | 3,641 | 1,654 | TypeScript | 2 | TypeScript Interface for Ethereum | 2026-12-17 |
+| 92 | [erigon](https://github.com/erigontech/erigon) | 3,627 | 1,608 | Go | 640 | Ethereum implementation on the efficiency frontier  | 2026-12-17 |
+| 93 | [wallet-core](https://github.com/trustwallet/wallet-core) | 3,607 | 2,020 | C++ | 145 | Cross-platform, cross-blockchain wallet library. | 2026-12-16 |
+| 94 | [neo](https://github.com/neo-project/neo) | 3,537 | 1,048 | C# | 199 | NEO Smart Economy | 2026-12-16 |
+| 95 | [nano-node](https://github.com/nanocurrency/nano-node) | 3,528 | 803 | C++ | 274 | Nano is digital currency. Its ticker is: XNO and its currency symbol is: Ӿ | 2026-12-17 |
+| 96 | [lbry-desktop](https://github.com/lbryio/lbry-desktop) | 3,512 | 411 | JavaScript | 610 | A browser and wallet for LBRY, the decentralized, user-controlled content marketplace. | 2026-11-13 |
 | 97 | [Learning-Bitcoin-from-the-Command-Line](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line) | 3,450 | 820 | Jupyter Notebook | 0 | A complete course for learning Bitcoin programming and usage from the command | 2026-12-09 |
-| 98 | [china-dictatorship](https://github.com/cirosantilli/china-dictatorship) | 3,403 | 296 | HTML | 840 | 反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。Friends who live in China and have real name on ac... | 2026-02-05 |
-| 99 | [BlueWallet](https://github.com/BlueWallet/BlueWallet) | 3,380 | 1,100 | TypeScript | 396 | Bitcoin wallet for iOS & Android. Built with React Native  | 2026-12-13 |
-| 100 | [bsc](https://github.com/bnb-chain/bsc) | 3,326 | 1,835 | Go | 13 | A BNB Smart Chain client based on the go-ethereum fork | 2026-12-11 |
+| 98 | [china-dictatorship](https://github.com/cirosantilli/china-dictatorship) | 3,407 | 295 | HTML | 839 | 反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。Friends who live in China and have real name on ac... | 2026-02-05 |
+| 99 | [BlueWallet](https://github.com/BlueWallet/BlueWallet) | 3,389 | 1,098 | TypeScript | 399 | Bitcoin wallet for iOS & Android. Built with React Native  | 2026-12-16 |
+| 100 | [bsc](https://github.com/bnb-chain/bsc) | 3,327 | 1,839 | Go | 15 | A BNB Smart Chain client based on the go-ethereum fork | 2026-12-17 |
