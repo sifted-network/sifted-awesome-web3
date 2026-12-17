@@ -2,16 +2,28 @@
 title: "The Block - 2026-12-16"
 date: "2026-12-16"
 source: "The Block"
-count: 14
+count: 15
 ---
 
 # The Block - 2026-12-16
 
-14 items collected.
+15 items collected.
 
 ---
 
-## 1. Robinhood seeks OCC national trust bank charter to provide crypto custody
+## 1. SEC clarifies certain lending pools fall outside securities registration requirements
+
+**Author:** Sarah Wynn  
+**Published:** 12/16/2026, 10:35:09 PM  
+**Categories:** Companies, Crypto Ecosystems, DeFi, Finance firms, People, Policy, Regulation, Crypto Banks and Lenders, Lending, SEC, News  
+
+The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.
+
+📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866)
+
+---
+
+## 2. Robinhood seeks OCC national trust bank charter to provide crypto custody
 
 **Author:** Sarah Wynn  
 **Published:** 12/16/2026, 7:21:42 PM  
@@ -23,7 +35,7 @@ Robinhood Markets is seeking a federal bank charter from the Office of the Compt
 
 ---
 
-## 2. Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant
+## 3. Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant
 
 **Author:** Yogita Khatri  
 **Published:** 12/16/2026, 6:12:13 PM  
@@ -35,7 +47,7 @@ Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to ad
 
 ---
 
-## 3. Stablecoin Supply Lowest Level Since 2025
+## 4. Stablecoin Supply Lowest Level Since 2025
 
 **Author:** Ivan Wu and Bryan Samsoedin  
 **Published:** 12/16/2026, 4:45:04 PM  
@@ -47,7 +59,7 @@ Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting
 
 ---
 
-## 4. Initia hit with $3.5 million exploit in third attack in less than two months
+## 5. Initia hit with $3.5 million exploit in third attack in less than two months
 
 **Author:** Kyle Baird  
 **Published:** 12/16/2026, 4:07:03 PM  
@@ -59,7 +71,7 @@ Three exploits on Initia since late October have resulted in roughly $6.8 millio
 
 ---
 
-## 5. Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand
+## 6. Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand
 
 **Author:** James Hunt  
 **Published:** 12/16/2026, 3:15:50 PM  
@@ -71,7 +83,7 @@ Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last
 
 ---
 
-## 6. Securitize’s tokenized funds can now be used as DeFi collateral on Injective
+## 7. Securitize’s tokenized funds can now be used as DeFi collateral on Injective
 
 **Author:** Jason Shubnell  
 **Published:** 12/16/2026, 2:00:00 PM  
@@ -83,7 +95,7 @@ Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to I
 
 ---
 
-## 7. AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical
+## 8. AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical
 
 **Author:** James Hunt  
 **Published:** 12/16/2026, 1:55:46 PM  
@@ -95,7 +107,7 @@ Research generated largely by OpenAI's Codex claimed a theoretical advance in br
 
 ---
 
-## 8. Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base
+## 9. Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base
 
 **Author:** Jason Shubnell  
 **Published:** 12/16/2026, 1:00:00 PM  
@@ -107,7 +119,7 @@ Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV
 
 ---
 
-## 9. Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero
+## 10. Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero
 
 **Author:** Danny Park  
 **Published:** 12/16/2026, 11:00:00 AM  
@@ -119,7 +131,7 @@ The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to reso
 
 ---
 
-## 10. Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows
+## 11. Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows
 
 **Author:** Timmy Shen  
 **Published:** 12/16/2026, 6:34:54 AM  
@@ -131,7 +143,7 @@ Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 milli
 
 ---
 
-## 11. Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more
+## 12. Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more
 
 **Author:** Yogita Khatri  
 **Published:** 12/16/2026, 5:40:00 AM  
@@ -143,7 +155,7 @@ In today's newsletter, share of bitcoin supply held at a loss hits 11-year high;
 
 ---
 
-## 12. US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal
+## 13. US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal
 
 **Author:** Danny Park  
 **Published:** 12/16/2026, 4:23:00 AM  
@@ -155,7 +167,7 @@ Last year, a jury convicted Storm of conspiracy to operate an unlicensed money-t
 
 ---
 
-## 13. Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues
+## 14. Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues
 
 **Author:** Timmy Shen  
 **Published:** 12/16/2026, 3:49:09 AM  
@@ -167,7 +179,7 @@ Michigan has reached a settlement with Kalshi that resolves a contempt motion al
 
 ---
 
-## 14. The quantum sell-off and what’s next for crypto liquid funds
+## 15. The quantum sell-off and what’s next for crypto liquid funds
 
 **Author:** Yogita Khatri  
 **Published:** 12/16/2026, 1:25:00 AM  
