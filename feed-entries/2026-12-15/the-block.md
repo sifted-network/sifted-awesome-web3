@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-15"
 date: "2026-12-15"
 source: "The Block"
-count: 6
+count: 5
 ---
 
 # The Block - 2026-12-15
 
-6 items collected.
+5 items collected.
 
 ---
 
@@ -68,17 +68,5 @@ Coinbase is accelerating its post-quantum migration after spending 18 months pre
 K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015.
 
 📖 [Read original article](https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632)
-
----
-
-## 6. Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla
-
-**Author:** Yogita Khatri  
-**Published:** 12/15/2026, 4:00:00 PM  
-**Categories:** Companies, Crypto Ecosystems, Markets, Web3, News  
-
-Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631)
 
 ---
