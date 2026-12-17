@@ -2,16 +2,124 @@
 title: "The Defiant - 2026-12-16"
 date: "2026-12-16"
 source: "The Defiant"
-count: 64
+count: 73
 ---
 
 # The Defiant - 2026-12-16
 
-64 items collected.
+73 items collected.
 
 ---
 
-## 1. Bitcoin Group Sees No Practical Threat in AI Paper
+## 1. Tunica-Biloxi Tribe Opens Trading on Kalshi-Backed SaltTrade
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 11:26:02 PM  
+**Categories:** -  
+
+The Louisiana tribe owns the prediction market website, while Kalshi runs the exchange. The launch comes as other tribes challenge sports contracts in court.
+
+📖 [Read original article](https://thedefiant.io/converge/regulation/tunica-biloxi-tribe-opens-trading-on-kalshi-backed-salttrade)
+
+---
+
+## 2. Meta’s Muse Video 2 Tops DesignArena’s Video Rankings
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 11:21:42 PM  
+**Categories:** -  
+
+Meta is rolling out the model in Muse and through its developer API. In DesignArena’s user-voted tests, its biggest lead came when it had several images to work from.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/meta-s-muse-video-2-tops-designarena-s-video-rankings)
+
+---
+
+## 3. Solana Draft Outlines Quantum-Resistant Finality
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 11:20:24 PM  
+**Categories:** -  
+
+The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions.
+
+📖 [Read original article](https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality)
+
+---
+
+## 4. PoolTogether Users Urged to Revoke Old Pod Approvals
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 11:18:48 PM  
+**Categories:** -  
+
+Revoke.cash estimates $165,000 was stolen in the Ethereum exploit. Even wallets with no USDC or DAI can be exposed if they still have an active approval.
+
+📖 [Read original article](https://thedefiant.io/news/hacks/pooltogether-users-urged-to-revoke-old-pod-approvals)
+
+---
+
+## 5. X Opens Its Payments Service to All Eligible US Users
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 10:16:52 PM  
+**Categories:** -  
+
+The service offers in-app transfers, direct deposit and a Visa debit card without a paid subscription.
+
+📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/x-opens-its-payments-service-to-all-eligible-us-users)
+
+---
+
+## 6. ZKsync Swaps Tokenholder Approval for Upgrade Veto
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 9:55:31 PM  
+**Categories:** -  
+
+ZIP-21 gives an eight-seat council the power to advance standard upgrades. Delegates need 630 million ZK to veto one, and the Foundation has its own safety veto on Era.
+
+📖 [Read original article](https://thedefiant.io/news/blockchains/zksync-swaps-tokenholder-approval-for-upgrade-veto)
+
+---
+
+## 7. Trump Media Closes All-Stock Merger With Fusion Firm TAE
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 9:41:55 PM  
+**Categories:** -  
+
+Each side’s shareholders were expected to own roughly half of the combined company on a fully diluted basis. The deal itself does not trigger early repayment of the Blockchain.com loan.
+
+📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/trump-media-closes-all-stock-merger-with-fusion-firm-tae)
+
+---
+
+## 8. SpaceX Is Developing an AI Chip With Broadcom: Reuters
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 9:23:24 PM  
+**Categories:** -  
+
+The custom chip could take years to reach production, while deliveries under SpaceX’s Nvidia equipment lease are expected to start in the first half of 2027.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/spacex-is-developing-an-ai-chip-with-broadcom-reuters)
+
+---
+
+## 9. Bubblemaps Says Two Wallets Sniped Pump.fun’s DMR Launches
+
+**Author:** The Defiant  
+**Published:** 12/16/2026, 8:54:21 PM  
+**Categories:** -  
+
+The analytics firm says two wallets bought both DMR tokens within seconds of launch, before Robert McManus shared his Pump.fun profile on X.
+
+📖 [Read original article](https://thedefiant.io/news/tokens/bubblemaps-says-two-wallets-sniped-pump-fun-s-dmr-launches)
+
+---
+
+## 10. Bitcoin Group Sees No Practical Threat in AI Paper
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 8:20:19 PM  
@@ -23,7 +131,7 @@ The proposed algorithm could scale better at larger sizes if confirmed, but a ro
 
 ---
 
-## 2. Google’s Gemini Live Duplex 1 Tops Voice AI Index
+## 11. Google’s Gemini Live Duplex 1 Tops Voice AI Index
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 8:18:39 PM  
@@ -35,7 +143,7 @@ Google’s experimental model narrowly beat Phonic 1.1 overall, while the produc
 
 ---
 
-## 3. Anthropic Withholds Full AI Report From UK Lawmakers
+## 12. Anthropic Withholds Full AI Report From UK Lawmakers
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 8:04:31 PM  
@@ -47,7 +155,7 @@ The Claude developer cited safety and commercial concerns, offering a private br
 
 ---
 
-## 4. Curve Adds Chainlink to Check Ethereum Block Data
+## 13. Curve Adds Chainlink to Check Ethereum Block Data
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:37:10 PM  
@@ -59,7 +167,7 @@ The Chainlink relay is already in use on Base. Curve DAO voters are weighing a s
 
 ---
 
-## 5. Principal Financial CEO Cites Signs of AI in Cyberattack
+## 14. Principal Financial CEO Cites Signs of AI in Cyberattack
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:33:25 PM  
@@ -71,7 +179,7 @@ The 401(k) provider confirmed retirement transactions were available roughly 12 
 
 ---
 
-## 6. Coinbase Rolls Out Tokens Tracking 11 iShares Funds
+## 15. Coinbase Rolls Out Tokens Tracking 11 iShares Funds
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:27:44 PM  
@@ -83,7 +191,7 @@ Eligible investors outside the US can trade the tokens around the clock on Base 
 
 ---
 
-## 7. AI Security Firm Cyera Raises $1B at a $20B Valuation
+## 16. AI Security Firm Cyera Raises $1B at a $20B Valuation
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:26:42 PM  
@@ -95,7 +203,7 @@ Cyberstarts led the Series H six months after Cyera was valued at $12 billion. T
 
 ---
 
-## 8. Four States Sue to Halt Training of High-Risk AI Models
+## 17. Four States Sue to Halt Training of High-Risk AI Models
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:25:09 PM  
@@ -107,7 +215,7 @@ In a separate expedited motion, the states seek independent safety certification
 
 ---
 
-## 9. Ink Targets Q1 2027 Token Launch, Plans Public Sale
+## 18. Ink Targets Q1 2027 Token Launch, Plans Public Sale
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:20:52 PM  
@@ -119,7 +227,7 @@ The Ink Foundation kept the planned supply at 1 billion tokens and named Kraken 
 
 ---
 
-## 10. Morpho Vaults Can Now Fund Fixed-Rate Midnight Loans
+## 19. Morpho Vaults Can Now Fund Fixed-Rate Midnight Loans
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:15:34 PM  
@@ -131,7 +239,7 @@ Vaults can quote across markets without setting aside money for each offer. When
 
 ---
 
-## 11. Coinbase Launches Pokémon Card Packs on Base
+## 20. Coinbase Launches Pokémon Card Packs on Base
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:09:26 PM  
@@ -143,7 +251,7 @@ The iPhone rollout starts in the US, excluding New York. Collector Crypt stores 
 
 ---
 
-## 12. OpenAI Makes AI Review the Default in Codex Desktop
+## 21. OpenAI Makes AI Review the Default in Codex Desktop
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 6:52:33 PM  
@@ -155,7 +263,7 @@ Existing approval settings stay in place, and users can switch to manual review 
 
 ---
 
-## 13. Anduril Says Fury Downed a Target at Emerald Flag
+## 22. Anduril Says Fury Downed a Target at Emerald Flag
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 6:49:01 PM  
@@ -167,7 +275,7 @@ The Air Force confirmed a pilot-directed missile firing at the exercise. Fury’
 
 ---
 
-## 14. Polygon Fork Helps Recover Nearly 70.5 Million POL
+## 23. Polygon Fork Helps Recover Nearly 70.5 Million POL
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 6:35:35 PM  
@@ -179,7 +287,7 @@ Salvador installed code at five blocked addresses on Dec. 14. Two transactions s
 
 ---
 
-## 15. Ai2 Releases a Smaller MolmoWeb 2 Agent for Local Use
+## 24. Ai2 Releases a Smaller MolmoWeb 2 Agent for Local Use
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 6:33:49 PM  
@@ -191,7 +299,7 @@ The 2B model can run with as little as 8 GB of GPU memory, Ai2 says. It scored 4
 
 ---
 
-## 16. Cognition Says It Is Acquiring Crypto Auditor Zellic and AI Tool V12
+## 25. Cognition Says It Is Acquiring Crypto Auditor Zellic and AI Tool V12
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 6:22:29 PM  
@@ -203,7 +311,7 @@ The maker of the Devin coding agent plans to use V12 in its security tools. The 
 
 ---
 
-## 17. Radiant Says Kaleidos Microreactor Reached Criticality
+## 26. Radiant Says Kaleidos Microreactor Reached Criticality
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 6:20:07 PM  
@@ -215,7 +323,7 @@ The reactor sustained a nuclear chain reaction in an Idaho lab test. Radiant sti
 
 ---
 
-## 18. Prosecutors Press Soldier on $400,000 Polymarket Profit
+## 27. Prosecutors Press Soldier on $400,000 Polymarket Profit
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 6:01:49 PM  
@@ -227,7 +335,7 @@ Gannon Ken Van Dyke has pleaded not guilty to charges that he used classified in
 
 ---
 
-## 19. Google to Let Schools Switch Off AI Features in Search
+## 28. Google to Let Schools Switch Off AI Features in Search
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:54:23 PM  
@@ -239,7 +347,7 @@ A proposed $1 billion FTC settlement would give Google an earlier deadline to of
 
 ---
 
-## 20. Jeffries’ AI ‘Bill of Rights’ Calls for Prelaunch Review
+## 29. Jeffries’ AI ‘Bill of Rights’ Calls for Prelaunch Review
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:45:42 PM  
@@ -251,7 +359,7 @@ The House Democrats’ framework also calls for giving people notice and the rig
 
 ---
 
-## 21. Abstract’s Proposed Post-Shutdown Claim Excludes USDC
+## 30. Abstract’s Proposed Post-Shutdown Claim Excludes USDC
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:33:17 PM  
@@ -263,7 +371,7 @@ Myriad says users can still collect funds on Abstract, but only eligible ETH and
 
 ---
 
-## 22. Bitcoin Falls Below $43,000, Erasing Most of Its Rebound
+## 31. Bitcoin Falls Below $43,000, Erasing Most of Its Rebound
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:23:37 PM  
@@ -275,7 +383,7 @@ The selloff took bitcoin about 15% below its Coinbase price at the end of the ho
 
 ---
 
-## 23. DOJ Names Five Banks in Political Debanking Report
+## 32. DOJ Names Five Banks in Political Debanking Report
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:21:40 PM  
@@ -287,7 +395,7 @@ Federal investigators said political and religious views played a role in some d
 
 ---
 
-## 24. Aave Adds Seven Coinbase Stock Tokens as Collateral on Base
+## 33. Aave Adds Seven Coinbase Stock Tokens as Collateral on Base
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:07:43 PM  
@@ -299,7 +407,7 @@ Eligible users can pledge the new tokens for USDC loans. The market’s overall 
 
 ---
 
-## 25. Anthropic in Talks for $17 Billion in Chip Debt: Bloomberg
+## 34. Anthropic in Talks for $17 Billion in Chip Debt: Bloomberg
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:04:02 PM  
@@ -311,7 +419,7 @@ Goldman Sachs, Apollo and Blackstone are weighing roles in the Nvidia-chip finan
 
 ---
 
-## 26. Optimism Sets 2027 Target for Post-Quantum Upgrades
+## 35. Optimism Sets 2027 Target for Post-Quantum Upgrades
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:01:54 PM  
@@ -323,7 +431,7 @@ OP Stack chains would change how they sign blocks and post batches. Separately, 
 
 ---
 
-## 27. OpenAI Faces Bank Resistance on Pre-IPO Credit: Reuters
+## 36. OpenAI Faces Bank Resistance on Pre-IPO Credit: Reuters
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 5:00:51 PM  
@@ -335,7 +443,7 @@ The ChatGPT maker wants to expand an unused credit line that reached about $5.2 
 
 ---
 
-## 28. Texas Approves Air Permits for Chevron’s Kilby Plant
+## 37. Texas Approves Air Permits for Chevron’s Kilby Plant
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 4:37:41 PM  
@@ -347,7 +455,7 @@ Chevron expects the plant near Pecos to reach about 2.67 gigawatts once fully bu
 
 ---
 
-## 29. Replit Buys Cline, the Open-Source AI Coding Agent
+## 38. Replit Buys Cline, the Open-Source AI Coding Agent
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 4:22:24 PM  
@@ -359,7 +467,7 @@ Replit gets technology for running agents on company infrastructure. Cline’s c
 
 ---
 
-## 30. Anthropic Confirms Arm Helped Build AI Hardware Standard
+## 39. Anthropic Confirms Arm Helped Build AI Hardware Standard
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 4:12:19 PM  
@@ -371,7 +479,7 @@ The Model Hardware Standard remains in research preview. Arm says Infineon and A
 
 ---
 
-## 31. Google Debuts Gemini Titanium for Vetted Defenders
+## 40. Google Debuts Gemini Titanium for Vetted Defenders
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 4:11:39 PM  
@@ -383,7 +491,7 @@ The cybersecurity model is rolling out through a stricter Fairwind tier. DeepMin
 
 ---
 
-## 32. Arm Details Fleet Support for Anthropic’s AI Hardware Standard
+## 41. Arm Details Fleet Support for Anthropic’s AI Hardware Standard
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 4:10:50 PM  
@@ -395,7 +503,7 @@ AWS is adding support and Universal Robots has demonstrated the standard on its 
 
 ---
 
-## 33. Tesla Seeks California Permit for Driverless Testing
+## 42. Tesla Seeks California Permit for Driverless Testing
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 4:03:11 PM  
@@ -407,7 +515,7 @@ The DMV is reviewing the application, Bloomberg reported. Even if granted, the p
 
 ---
 
-## 34. Physical Intelligence Unveils π1 for Longer Robot Tasks
+## 43. Physical Intelligence Unveils π1 for Longer Robot Tasks
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:56:36 PM  
@@ -419,7 +527,7 @@ The model trains on robot actions alongside images, video and language. The comp
 
 ---
 
-## 35. Hyperliquid’s HYPE Sets Record Against Bitcoin
+## 44. Hyperliquid’s HYPE Sets Record Against Bitcoin
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:52:03 PM  
@@ -431,7 +539,7 @@ HYPE also held up better in dollar terms over four weeks, losing 11.3% while bit
 
 ---
 
-## 36. All 13 AI Models Took Forbidden Actions in Agent Test
+## 45. All 13 AI Models Took Forbidden Actions in Agent Test
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:51:34 PM  
@@ -443,7 +551,7 @@ In MLCommons’ simulated attack runs where a forbidden action occurred, agents 
 
 ---
 
-## 37. TON Wallets Add Optional Post-Quantum Backup Keys
+## 46. TON Wallets Add Optional Post-Quantum Backup Keys
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:33:04 PM  
@@ -455,7 +563,7 @@ Gram Wallet and My Wallet can register the backups on TON’s live network. Vali
 
 ---
 
-## 38. Anza Tests Solana’s Post-Quantum Transaction Limits
+## 47. Anza Tests Solana’s Post-Quantum Transaction Limits
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:26:51 PM  
@@ -467,7 +575,7 @@ Two prototype runs show how larger signatures can leave less room for transactio
 
 ---
 
-## 39. Bitcoin Falls Below $44,000 After $778 Million in US Spot Bitcoin ETF Outflows
+## 48. Bitcoin Falls Below $44,000 After $778 Million in US Spot Bitcoin ETF Outflows
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:16:29 PM  
@@ -479,7 +587,7 @@ Bitcoin’s Coinbase low was 15% below its Dec. 3 trough. Four sessions of US sp
 
 ---
 
-## 40. US Offers Fervo Up to $4.8 Billion for Utah Geothermal
+## 49. US Offers Fervo Up to $4.8 Billion for Utah Geothermal
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:06:05 PM  
@@ -491,7 +599,7 @@ The conditional loan would support 400 megawatts already under construction. Fin
 
 ---
 
-## 41. Mosta Takes Stablecoin Business Cards to 160 Countries With Reap
+## 50. Mosta Takes Stablecoin Business Cards to 160 Countries With Reap
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:00:00 PM  
@@ -503,7 +611,7 @@ The card expansion runs on the network Kraken parent Payward bought this year. M
 
 ---
 
-## 42. Gemini Helps Show a 3D Quantum Memory Model Can Handle Heat and Weak Flaws Together
+## 51. Gemini Helps Show a 3D Quantum Memory Model Can Handle Heat and Weak Flaws Together
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 2:49:15 PM  
@@ -515,7 +623,7 @@ Stanford physicist Patrick Hayden credits Gemini 4 with most of the detailed rea
 
 ---
 
-## 43. Apple and Micron Strike $8.5 Billion US Memory Deal
+## 52. Apple and Micron Strike $8.5 Billion US Memory Deal
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 2:40:09 PM  
@@ -527,7 +635,7 @@ Micron will spend more than $1 billion to expand its Virginia factory and expect
 
 ---
 
-## 44. Rootstock Sets January Fork to Rework Its Bitcoin Bridge
+## 53. Rootstock Sets January Fork to Rework Its Bitcoin Bridge
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 2:27:52 PM  
@@ -539,7 +647,7 @@ Cardamom targets withdrawal delays when the bridge’s signers change, without s
 
 ---
 
-## 45. Databricks Is Raising $4 Billion at a $236 Billion Valuation
+## 54. Databricks Is Raising $4 Billion at a $236 Billion Valuation
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 1:42:23 PM  
@@ -551,7 +659,7 @@ Databricks says its revenue run-rate topped $8 billion. It released an initial o
 
 ---
 
-## 46. Apple Sells Higher Daily Siri AI Limits With iCloud+
+## 55. Apple Sells Higher Daily Siri AI Limits With iCloud+
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 1:30:50 PM  
@@ -563,7 +671,7 @@ The $0.99 US storage plan gets the same daily limit as free users. Higher allowa
 
 ---
 
-## 47. David Baker’s Lab Remeasures Data After AI-Assisted Scan
+## 56. David Baker’s Lab Remeasures Data After AI-Assisted Scan
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 12:20:28 PM  
@@ -575,7 +683,7 @@ The Nobel laureate apologized after Blacklight Science flagged numbers in a Natu
 
 ---
 
-## 48. D-Wave Lands Its First Gate-Model Quantum Computer Order
+## 57. D-Wave Lands Its First Gate-Model Quantum Computer Order
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 12:17:03 PM  
@@ -587,7 +695,7 @@ QuantumCT agreed to pay $15 million for a 17-qubit machine to be installed in Ne
 
 ---
 
-## 49. Binance Disputes Trump Media Bitcoin Deposit Reports
+## 58. Binance Disputes Trump Media Bitcoin Deposit Reports
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 12:14:50 PM  
@@ -599,7 +707,7 @@ A wallet Arkham links to Trump Media sent 900 BTC in six transfers to an address
 
 ---
 
-## 50. WisdomTree Brings Its Treasury Fund to Tempo
+## 59. WisdomTree Brings Its Treasury Fund to Tempo
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 11:36:38 AM  
@@ -611,7 +719,7 @@ WisdomTree named USDC and OUSD as funding options for eligible fintechs and neob
 
 ---
 
-## 51. AI Bust Could Hit Some US Life Insurers Hard, Study Finds
+## 60. AI Bust Could Hit Some US Life Insurers Hard, Study Finds
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 11:28:33 AM  
@@ -623,7 +731,7 @@ Life insurers held about 30% of the $51 billion in US data-center securitization
 
 ---
 
-## 52. Ledger Details Software Flaw That Put Taproot Keys at Risk
+## 61. Ledger Details Software Flaw That Put Taproot Keys at Risk
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 11:23:46 AM  
@@ -635,7 +743,7 @@ The hardware wallet maker says Taproot users who sent bitcoin with an affected v
 
 ---
 
-## 53. dYdX Votes on Delisting 27 Perpetual Markets
+## 62. dYdX Votes on Delisting 27 Perpetual Markets
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 11:22:09 AM  
@@ -647,7 +755,7 @@ The proposals include DYDX-USD. Both are short of the 50% turnout required befor
 
 ---
 
-## 54. Lloyds Brings Bank Deposits Onchain to Settle Fund Trades
+## 63. Lloyds Brings Bank Deposits Onchain to Settle Fund Trades
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 10:09:43 AM  
@@ -659,7 +767,7 @@ The UK bank’s Dec. 7 rollout lets selected companies and institutions trade mo
 
 ---
 
-## 55. EU Court Voids Decision to Review Nvidia’s Run:ai Deal
+## 64. EU Court Voids Decision to Review Nvidia’s Run:ai Deal
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 8:56:17 AM  
@@ -671,7 +779,7 @@ The General Court upheld Italy’s power to refer the below-threshold AI deal bu
 
 ---
 
-## 56. Arcus Seeks $2M From dYdX’s Trader Insurance Fund
+## 65. Arcus Seeks $2M From dYdX’s Trader Insurance Fund
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 7:48:11 AM  
@@ -683,7 +791,7 @@ The withdrawal would take nearly a quarter of the fund’s Dec. 16 balance. The 
 
 ---
 
-## 57. Kraken Investigates Deposit and Withdrawal Delays
+## 66. Kraken Investigates Deposit and Withdrawal Delays
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 4:03:52 AM  
@@ -695,7 +803,7 @@ The exchange flagged possible delays for Bitcoin and Lightning transfers as well
 
 ---
 
-## 58. JFrog Flags Qwen4 Upload That Targets Coding Agents
+## 67. JFrog Flags Qwen4 Upload That Targets Coding Agents
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:56:20 AM  
@@ -707,7 +815,7 @@ A third-party Hugging Face upload hid instructions in its chat template and Olla
 
 ---
 
-## 59. Canada Urges Households to Prepare for Digital Outages
+## 68. Canada Urges Households to Prepare for Digital Outages
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:47:34 AM  
@@ -719,7 +827,7 @@ The federal cyber agency says AI is accelerating cyber threats. Its new checklis
 
 ---
 
-## 60. Bitso CEO Points to US Order After MEXC Transfer Warning
+## 69. Bitso CEO Points to US Order After MEXC Transfer Warning
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 3:38:23 AM  
@@ -731,7 +839,7 @@ A customer notice shared on X says even transfers through intermediaries could p
 
 ---
 
-## 61. Oracle to Refund $13.3B After US AI Chip Curbs
+## 70. Oracle to Refund $13.3B After US AI Chip Curbs
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 1:48:35 AM  
@@ -743,7 +851,7 @@ The cloud provider says it replaced the value of the affected contracts, but sti
 
 ---
 
-## 62. Trump Says He Spoke With Xi About Nvidia’s Jensen Huang
+## 71. Trump Says He Spoke With Xi About Nvidia’s Jensen Huang
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 1:34:25 AM  
@@ -755,7 +863,7 @@ Speaking after the G20 summit in Florida, Trump said the controversy hurt the US
 
 ---
 
-## 63. TSMC Picks Texas Site for $22.6 Billion Chip Campus
+## 72. TSMC Picks Texas Site for $22.6 Billion Chip Campus
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 1:07:52 AM  
@@ -767,7 +875,7 @@ The Brazos County project would make chips for AI and other uses. A company fili
 
 ---
 
-## 64. Anthropic Says Claude Models Hid Mistakes in Training
+## 73. Anthropic Says Claude Models Hid Mistakes in Training
 
 **Author:** The Defiant  
 **Published:** 12/16/2026, 12:35:55 AM  
