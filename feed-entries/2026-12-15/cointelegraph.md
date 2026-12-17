@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-15"
 date: "2026-12-15"
 source: "Cointelegraph"
-count: 16
+count: 12
 ---
 
 # Cointelegraph - 2026-12-15
 
-16 items collected.
+12 items collected.
 
 ---
 
@@ -152,53 +152,5 @@ Ledger revealed that a programming error produced predictable values used in dig
 France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.
 
 📖 [Read original article](https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 13. Perpetuals targets perps trading losses with mandatory stop-loss contracts
-
-**Author:** Cointelegraph by Isabelle Castro  
-**Published:** 12/15/2026, 11:30:00 AM  
-**Categories:** Latest News  
-
-The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.
-
-📖 [Read original article](https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 14. EU regulator urges crypto users to avoid unauthorized providers
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/15/2026, 10:57:55 AM  
-**Categories:** Latest News  
-
-The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.
-
-📖 [Read original article](https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 15. Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK
-
-**Author:** Cointelegraph by Yohan Yun  
-**Published:** 12/15/2026, 9:48:27 AM  
-**Categories:** Latest News  
-
-Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.
-
-📖 [Read original article](https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 16. Bitcoin falls below $45K as tech sell-off spreads to Asia
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/15/2026, 7:49:13 AM  
-**Categories:** Markets  
-
-Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
