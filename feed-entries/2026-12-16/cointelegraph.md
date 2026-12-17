@@ -2,16 +2,64 @@
 title: "Cointelegraph - 2026-12-16"
 date: "2026-12-16"
 source: "Cointelegraph"
-count: 14
+count: 17
 ---
 
 # Cointelegraph - 2026-12-16
 
-14 items collected.
+17 items collected.
 
 ---
 
-## 1. Drift Foundation says recovery efforts will continue despite Velocity closure
+## 1. Robinhood joins crypto firms seeking US national bank charters
+
+**Author:** Cointelegraph by Felix Ng  
+**Published:** 12/16/2026, 11:54:23 PM  
+**Categories:** Latest News  
+
+Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.
+
+📖 [Read original article](https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 2. Here’s what happened in crypto today
+
+**Author:** Cointelegraph by Ana Paula Pereira  
+**Published:** 12/16/2026, 10:18:37 PM  
+**Categories:** Latest News  
+
+Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+
+📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 3. Bitcoin mining could make a comeback as AI economics shift: Schwab strategist
+
+**Author:** Cointelegraph by Jona Jaupi  
+**Published:** 12/16/2026, 9:44:46 PM  
+**Categories:** Interview  
+
+Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.
+
+📖 [Read original article](https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 4. Commodity markets split on 24/7 trading as crypto platforms gain ground
+
+**Author:** Cointelegraph by Isabelle Castro  
+**Published:** 12/16/2026, 9:19:53 PM  
+**Categories:** Latest News  
+
+Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.
+
+📖 [Read original article](https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 5. Drift Foundation says recovery efforts will continue despite Velocity closure
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/16/2026, 8:20:56 PM  
@@ -23,7 +71,7 @@ Millions of dollars in stolen crypto remain frozen or blocked, while redemptions
 
 ---
 
-## 2. Gemini seeks $50M debt raise, flags potential Bitcoin sales
+## 6. Gemini seeks $50M debt raise, flags potential Bitcoin sales
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/16/2026, 6:54:11 PM  
@@ -35,7 +83,7 @@ The proposed unsecured notes would fund margin lending and general corporate pur
 
 ---
 
-## 3. Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax
+## 7. Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/16/2026, 6:17:25 PM  
@@ -47,7 +95,7 @@ Investors holding cryptocurrencies directly will face taxes on unrealized gains 
 
 ---
 
-## 4. Bitcoin sinks below $43K as investors pull $780M from ETFs
+## 8. Bitcoin sinks below $43K as investors pull $780M from ETFs
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/16/2026, 4:24:15 PM  
@@ -59,19 +107,7 @@ Investors are bracing for potential interest rate hikes in the UK and Japan this
 
 ---
 
-## 5. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Yohan Yun  
-**Published:** 12/16/2026, 1:44:09 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 6. Ethereum staking holds up despite 1.5M ETH exit queue: Figment
+## 9. Ethereum staking holds up despite 1.5M ETH exit queue: Figment
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/16/2026, 1:15:00 PM  
@@ -83,7 +119,7 @@ Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Gla
 
 ---
 
-## 7. AI paper claims cryptographic advance, poses no immediate Bitcoin threat
+## 10. AI paper claims cryptographic advance, poses no immediate Bitcoin threat
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/16/2026, 1:05:34 PM  
@@ -95,7 +131,7 @@ A proposed classical algorithm offers no practical shortcut to recovering Bitcoi
 
 ---
 
-## 8. ZKsync votes to end mandatory tokenholder approval for protocol upgrades
+## 11. ZKsync votes to end mandatory tokenholder approval for protocol upgrades
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/16/2026, 10:26:07 AM  
@@ -107,7 +143,7 @@ The proposal is part of a November governance overhaul that removed the ZKsync G
 
 ---
 
-## 9. Strategy admits STRC overissuance, eyes cash for Bitcoin downturns
+## 12. Strategy admits STRC overissuance, eyes cash for Bitcoin downturns
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/16/2026, 10:05:34 AM  
@@ -119,7 +155,7 @@ Strategy is weighing a more cautious approach to preferred stock sales after iss
 
 ---
 
-## 10. Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says
+## 13. Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/16/2026, 8:43:09 AM  
@@ -131,7 +167,7 @@ Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its reco
 
 ---
 
-## 11. Zcash updates Zebra, clears key hurdle for quantum-resistant payments
+## 14. Zcash updates Zebra, clears key hurdle for quantum-resistant payments
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/16/2026, 8:07:29 AM  
@@ -143,7 +179,7 @@ The foundation urged node operators to install Zebra 8.0.0 before Thursday’s N
 
 ---
 
-## 12. Crypto insurers could scrutinize post-quantum plans at next renewals
+## 15. Crypto insurers could scrutinize post-quantum plans at next renewals
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/16/2026, 4:32:00 AM  
@@ -155,7 +191,7 @@ The crypto industry’s push toward quantum resistance could also be shaped by w
 
 ---
 
-## 13. Ava Labs CEO denies promoting prediction markets amid Turkey probe
+## 16. Ava Labs CEO denies promoting prediction markets amid Turkey probe
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/16/2026, 3:29:45 AM  
@@ -167,7 +203,7 @@ Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among account
 
 ---
 
-## 14. Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says
+## 17. Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/16/2026, 1:55:33 AM  
