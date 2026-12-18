@@ -2,16 +2,52 @@
 title: "The Block - 2026-12-18"
 date: "2026-12-18"
 source: "The Block"
-count: 7
+count: 10
 ---
 
 # The Block - 2026-12-18
 
-7 items collected.
+10 items collected.
 
 ---
 
-## 1. Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation
+## 1. Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security
+
+**Author:** Kyle Baird  
+**Published:** 12/18/2026, 4:53:55 PM  
+**Categories:** Companies, Crypto Ecosystems, Deals, DeFi, Layer 1s, Markets, Metaverse & NFT, People, People, People, People, People, People, Policy, Token Projects, Ethereum, News  
+
+Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.
+
+📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159)
+
+---
+
+## 2. Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff
+
+**Author:** James Hunt  
+**Published:** 12/18/2026, 2:00:00 PM  
+**Categories:** Crypto Ecosystems, Equities, Layer 2s and Scaling, Markets, Analyst Reports, Arbitrum, exclusive, News  
+
+Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.
+
+📖 [Read original article](https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108)
+
+---
+
+## 3. Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes
+
+**Author:** Brian Danga  
+**Published:** 12/18/2026, 2:00:00 PM  
+**Categories:** Crypto Ecosystems, DeFi, News  
+
+Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.
+
+📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121)
+
+---
+
+## 4. Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation
 
 **Author:** Danny Park  
 **Published:** 12/18/2026, 11:17:06 AM  
@@ -23,7 +59,7 @@ Existing tax reporting requirements have hindered efforts to make trust-based ye
 
 ---
 
-## 2. Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade
+## 5. Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade
 
 **Author:** James Hunt  
 **Published:** 12/18/2026, 10:42:08 AM  
@@ -35,7 +71,7 @@ Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally 
 
 ---
 
-## 3. FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion
+## 6. FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion
 
 **Author:** Brian Danga  
 **Published:** 12/18/2026, 9:19:56 AM  
@@ -47,7 +83,7 @@ North Korean hackers used fake recruitment drives and malicious coding tests to 
 
 ---
 
-## 4. Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges
+## 7. Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges
 
 **Author:** Timmy Shen  
 **Published:** 12/18/2026, 6:12:39 AM  
@@ -59,7 +95,7 @@ The DOJ will defer prosecution for three years and seek to dismiss the charges i
 
 ---
 
-## 5. JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more
+## 8. JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more
 
 **Author:** Yogita Khatri  
 **Published:** 12/18/2026, 5:40:00 AM  
@@ -71,7 +107,7 @@ In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearis
 
 ---
 
-## 6. Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback
+## 9. Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback
 
 **Author:** Timmy Shen  
 **Published:** 12/18/2026, 4:44:13 AM  
@@ -83,7 +119,7 @@ Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwi
 
 ---
 
-## 7. ‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus
+## 10. ‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus
 
 **Author:** Danny Park  
 **Published:** 12/18/2026, 2:36:49 AM  
