@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-16"
 date: "2026-12-16"
 source: "The Defiant"
-count: 18
+count: 11
 ---
 
 # The Defiant - 2026-12-16
 
-18 items collected.
+11 items collected.
 
 ---
 
@@ -140,89 +140,5 @@ The proposed algorithm could scale better at larger sizes if confirmed, but a ro
 Google’s experimental model narrowly beat Phonic 1.1 overall, while the production-ready Gemini Live 1 recorded a higher task success rate and cost less in testing.
 
 📖 [Read original article](https://thedefiant.io/frontier/ai/google-s-gemini-live-duplex-1-tops-voice-ai-index)
-
----
-
-## 12. Anthropic Withholds Full AI Report From UK Lawmakers
-
-**Author:** The Defiant  
-**Published:** 12/16/2026, 8:04:31 PM  
-**Categories:** -  
-
-The Claude developer cited safety and commercial concerns, offering a private briefing on the public version of the independent assessment instead.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/anthropic-withholds-full-ai-report-from-uk-lawmakers)
-
----
-
-## 13. Curve Adds Chainlink to Check Ethereum Block Data
-
-**Author:** The Defiant  
-**Published:** 12/16/2026, 7:37:10 PM  
-**Categories:** -  
-
-The Chainlink relay is already in use on Base. Curve DAO voters are weighing a separate change to how governance decisions are carried out on 15 networks.
-
-📖 [Read original article](https://thedefiant.io/news/defi/curve-adds-chainlink-to-check-ethereum-block-data)
-
----
-
-## 14. Principal Financial CEO Cites Signs of AI in Cyberattack
-
-**Author:** The Defiant  
-**Published:** 12/16/2026, 7:33:25 PM  
-**Categories:** -  
-
-The 401(k) provider confirmed retirement transactions were available roughly 12 days after taking customer systems offline. Full restoration was still underway.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/principal-financial-ceo-cites-signs-of-ai-in-cyberattack)
-
----
-
-## 15. Coinbase Rolls Out Tokens Tracking 11 iShares Funds
-
-**Author:** The Defiant  
-**Published:** 12/16/2026, 7:27:44 PM  
-**Categories:** -  
-
-Eligible investors outside the US can trade the tokens around the clock on Base where liquidity is available. The tokens are not shares in the underlying iShares funds.
-
-📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds)
-
----
-
-## 16. AI Security Firm Cyera Raises $1B at a $20B Valuation
-
-**Author:** The Defiant  
-**Published:** 12/16/2026, 7:26:42 PM  
-**Categories:** -  
-
-Cyberstarts led the Series H six months after Cyera was valued at $12 billion. The company plans to fund research, international expansion and acquisitions.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/ai-security-firm-cyera-raises-1b-at-a-20b-valuation)
-
----
-
-## 17. Four States Sue to Halt Training of High-Risk AI Models
-
-**Author:** The Defiant  
-**Published:** 12/16/2026, 7:25:09 PM  
-**Categories:** -  
-
-In a separate expedited motion, the states seek independent safety certification and an order barring unsafe model development at OpenAI, Anthropic and three other developers.
-
-📖 [Read original article](https://thedefiant.io/frontier/regulation/four-states-sue-to-halt-training-of-high-risk-ai-models)
-
----
-
-## 18. Ink Targets Q1 2027 Token Launch, Plans Public Sale
-
-**Author:** The Defiant  
-**Published:** 12/16/2026, 7:20:52 PM  
-**Categories:** -  
-
-The Ink Foundation kept the planned supply at 1 billion tokens and named Kraken parent Payward as its first partner.
-
-📖 [Read original article](https://thedefiant.io/news/tokens/ink-targets-q1-2027-token-launch-plans-public-sale)
 
 ---
