@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-17"
 date: "2026-12-17"
 source: "The Block"
-count: 13
+count: 10
 ---
 
 # The Block - 2026-12-17
 
-13 items collected.
+10 items collected.
 
 ---
 
@@ -128,41 +128,5 @@ KuCoin Global plans to challenge an EU transaction ban and has advised affected 
 Kraken's parent unveils xPO, a platform for 1:1 share-backed tokens of private companies, with the first three offerings due in January 2027.
 
 📖 [Read original article](https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937)
-
----
-
-## 11. Avalanche unveils Quill to bring post-quantum security to multisig wallets
-
-**Author:** Kyle Baird  
-**Published:** 12/17/2026, 2:00:00 PM  
-**Categories:** Companies, Crypto Ecosystems, Crypto Infrastructure, Infrastructure, Layer 1s, Markets, People, Token Projects, Avalanche, Wallets, News  
-
-Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.
-
-📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835)
-
----
-
-## 12. Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says
-
-**Author:** Brian Danga  
-**Published:** 12/17/2026, 1:31:40 PM  
-**Categories:** Companies, Crypto Ecosystems, Deals, Layer 1s, Markets, Metaverse & NFT, People, People, People, People, People, People, Policy, Token Projects, Ethereum, News  
-
-Justin Drake said seven Ethereum Foundation researchers had identified a "much more devastating attack" on elliptic curve cryptography.
-
-📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926)
-
----
-
-## 13. Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions
-
-**Author:** Brian Danga  
-**Published:** 12/17/2026, 11:08:57 AM  
-**Categories:** Crypto Ecosystems, DeFi, Privacy, Web3, AI, Zcash, News  
-
-Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.
-
-📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903)
 
 ---
