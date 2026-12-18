@@ -2,16 +2,64 @@
 title: "Cointelegraph - 2026-12-18"
 date: "2026-12-18"
 source: "Cointelegraph"
-count: 10
+count: 14
 ---
 
 # Cointelegraph - 2026-12-18
 
-10 items collected.
+14 items collected.
 
 ---
 
-## 1. Here’s what happened in crypto today
+## 1. Texas adopts new power grid fees for Bitcoin miners, AI data centers
+
+**Author:** Cointelegraph by Jona Jaupi  
+**Published:** 12/18/2026, 9:09:22 PM  
+**Categories:** Latest News  
+
+The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.
+
+📖 [Read original article](https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 2. French Parliament passes 2027 budget without stablecoin swap tax
+
+**Author:** Cointelegraph by Zoltan Vardai  
+**Published:** 12/18/2026, 8:49:01 PM  
+**Categories:** Latest News  
+
+A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.
+
+📖 [Read original article](https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 3. SEC staff grants relief for Bullish, Equiniti stock tokenization
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/18/2026, 8:42:03 PM  
+**Categories:** Latest News  
+
+The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.
+
+📖 [Read original article](https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 4. Bitcoin reclaims $45K as Japan raises interest rates to 31-year high
+
+**Author:** Cointelegraph by Jona Jaupi  
+**Published:** 12/18/2026, 5:40:44 PM  
+**Categories:** Markets  
+
+Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.
+
+📖 [Read original article](https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 5. Here’s what happened in crypto today
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/18/2026, 2:43:56 PM  
@@ -23,7 +71,7 @@ Need to know what happened in crypto today? Here is the latest news on daily tre
 
 ---
 
-## 2. Bitget secures Dubai license for spot and margin crypto trading
+## 6. Bitget secures Dubai license for spot and margin crypto trading
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/18/2026, 2:35:31 PM  
@@ -35,7 +83,7 @@ Bitget plans to offer eligible UAE residents margin trading with up to 5x levera
 
 ---
 
-## 3. World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs
+## 7. World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/18/2026, 1:51:47 PM  
@@ -47,7 +95,7 @@ The Tron founder sought nearly $264,000 in sanctions after World Liberty Financi
 
 ---
 
-## 4. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
+## 8. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/18/2026, 12:00:07 PM  
@@ -59,7 +107,7 @@ Liquidation revenue from December’s sell-off helped Aave close the funding gap
 
 ---
 
-## 5. OKX credits regulated derivatives for its European volume surge
+## 9. OKX credits regulated derivatives for its European volume surge
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/18/2026, 11:03:17 AM  
@@ -71,7 +119,7 @@ Coinbase and Kraken have also expanded regulated crypto derivatives offerings in
 
 ---
 
-## 6. Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft
+## 10. Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/18/2026, 9:54:19 AM  
@@ -83,7 +131,7 @@ The revised proposal would give Bitcoin users more control over how they protect
 
 ---
 
-## 7. Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+## 11. Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/18/2026, 7:24:15 AM  
@@ -95,7 +143,7 @@ Ether regained its position as the second-largest cryptocurrency as social media
 
 ---
 
-## 8. Crypto firms make case for flexibility in Ethereum’s quantum upgrade
+## 12. Crypto firms make case for flexibility in Ethereum’s quantum upgrade
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/18/2026, 4:43:46 AM  
@@ -107,7 +155,7 @@ Crypto firms have warned that Ethereum developers’ choices for supported quant
 
 ---
 
-## 9. Coinbase joins OKX in offering retail perpetual futures in Australia
+## 13. Coinbase joins OKX in offering retail perpetual futures in Australia
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/18/2026, 1:45:14 AM  
@@ -119,7 +167,7 @@ The launch adds to competition among crypto exchanges racing to become “everyt
 
 ---
 
-## 10. Block agrees to $964M penalty over Cash App anti-money laundering failures
+## 14. Block agrees to $964M penalty over Cash App anti-money laundering failures
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/18/2026, 12:18:02 AM  
