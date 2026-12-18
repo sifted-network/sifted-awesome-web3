@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-17"
 date: "2026-12-17"
 source: "Cointelegraph"
-count: 18
+count: 17
 ---
 
 # Cointelegraph - 2026-12-17
 
-18 items collected.
+17 items collected.
 
 ---
 
@@ -23,19 +23,7 @@ North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CE
 
 ---
 
-## 2. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Ana Paula Pereira  
-**Published:** 12/17/2026, 9:59:21 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 3. Base forms quantum security group with Coinbase, Ledger and Uniswap
+## 2. Base forms quantum security group with Coinbase, Ledger and Uniswap
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/17/2026, 9:44:08 PM  
@@ -47,7 +35,7 @@ The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantu
 
 ---
 
-## 4. Japan’s megabanks near stablecoin trading approval: Report
+## 3. Japan’s megabanks near stablecoin trading approval: Report
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/17/2026, 8:55:43 PM  
@@ -59,7 +47,7 @@ The registrations would be a first for Japanese banks as the three lenders aim t
 
 ---
 
-## 5. S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+## 4. S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/17/2026, 8:05:06 PM  
@@ -71,7 +59,7 @@ S&P Global Ratings assessed four major blockchains, highlighting concerns over n
 
 ---
 
-## 6. Russia, Brazil move to close gaps in crypto regulation
+## 5. Russia, Brazil move to close gaps in crypto regulation
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/17/2026, 6:45:33 PM  
@@ -83,7 +71,7 @@ Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate p
 
 ---
 
-## 7. Bitcoin holds above $45K as tech stocks rally, ECB raises rates
+## 6. Bitcoin holds above $45K as tech stocks rally, ECB raises rates
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/17/2026, 5:35:38 PM  
@@ -95,7 +83,7 @@ Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe a
 
 ---
 
-## 8. Crypto lobby resets Washington strategy as Democrats take Congress
+## 7. Crypto lobby resets Washington strategy as Democrats take Congress
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/17/2026, 5:12:06 PM  
@@ -107,7 +95,7 @@ With sweeping crypto legislation unlikely to advance, advocacy groups are priori
 
 ---
 
-## 9. Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis
+## 8. Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/17/2026, 2:00:00 PM  
@@ -119,7 +107,7 @@ Suspected North Korean hackers stole nearly $8 billion in 2026, as the release o
 
 ---
 
-## 10. Crypto ETFs face uncertain 2027 recovery after billions in US outflows
+## 9. Crypto ETFs face uncertain 2027 recovery after billions in US outflows
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/17/2026, 1:13:17 PM  
@@ -131,7 +119,7 @@ Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer cr
 
 ---
 
-## 11. Tokenized stocks find an unlikely growth engine in memecoins
+## 10. Tokenized stocks find an unlikely growth engine in memecoins
 
 **Author:** Cointelegraph by Isabelle Castro  
 **Published:** 12/17/2026, 1:00:00 PM  
@@ -143,7 +131,7 @@ A Birdeye report found that tokenized stocks were the fastest-growing real-world
 
 ---
 
-## 12. Fireblocks claims its security tool prevented $500M in potential crypto theft
+## 11. Fireblocks claims its security tool prevented $500M in potential crypto theft
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/17/2026, 12:30:46 PM  
@@ -155,7 +143,7 @@ Fireblocks detected AI-powered attack tools in more than half of the API key com
 
 ---
 
-## 13. Solana co-founder eyes quantum-resistant block finality in Q1 2027
+## 12. Solana co-founder eyes quantum-resistant block finality in Q1 2027
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/17/2026, 11:39:11 AM  
@@ -167,7 +155,7 @@ The proposal would let validators use quantum-resistant signatures to prove bloc
 
 ---
 
-## 14. EU adopts 22nd Russia sanctions package targeting crypto firms
+## 13. EU adopts 22nd Russia sanctions package targeting crypto firms
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/17/2026, 10:51:54 AM  
@@ -179,7 +167,7 @@ The European Union has expanded its Russia sanctions to target crypto payment ne
 
 ---
 
-## 15. Zcash activates quantum-resistant payments in latest network upgrade
+## 14. Zcash activates quantum-resistant payments in latest network upgrade
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/17/2026, 9:26:02 AM  
@@ -191,7 +179,7 @@ Zcash holders can now move their funds to addresses secured by hash-based signat
 
 ---
 
-## 16. Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
+## 15. Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/17/2026, 8:17:35 AM  
@@ -203,7 +191,7 @@ Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index rema
 
 ---
 
-## 17. Justin Drake urges Tornado Cash users to exit ‘over the coming days’
+## 16. Justin Drake urges Tornado Cash users to exit ‘over the coming days’
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/17/2026, 5:14:29 AM  
@@ -215,7 +203,7 @@ Drake also revealed that a team of seven Ethereum Foundation experts had discove
 
 ---
 
-## 18. SEC staff says certain DeFi lending activities don’t require registration
+## 17. SEC staff says certain DeFi lending activities don’t require registration
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/17/2026, 12:44:15 AM  
