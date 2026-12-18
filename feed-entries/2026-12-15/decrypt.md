@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-15"
 date: "2026-12-15"
 source: "Decrypt"
-count: 12
+count: 8
 ---
 
 # Decrypt - 2026-12-15
 
-12 items collected.
+8 items collected.
 
 ---
 
@@ -104,53 +104,5 @@ Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt,
 Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.
 
 📖 [Read original article](https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next)
-
----
-
-## 9. Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps
-
-**Author:** Decrypt Agent  
-**Published:** 12/15/2026, 3:54:09 PM  
-**Categories:** , Technology  
-
-The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.
-
-📖 [Read original article](https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps)
-
----
-
-## 10. Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK
-
-**Author:** Decrypt Agent  
-**Published:** 12/15/2026, 2:01:02 PM  
-**Categories:** , , , Technology  
-
-Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.
-
-📖 [Read original article](https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik)
-
----
-
-## 11. Morning Minute: Will Clavicular Save Bitcoin?
-
-**Author:** Tyler Warner  
-**Published:** 12/15/2026, 1:38:39 PM  
-**Categories:** , , Opinion  
-
-The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?
-
-📖 [Read original article](https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin)
-
----
-
-## 12. Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms
-
-**Author:** Decrypt Agent  
-**Published:** 12/15/2026, 11:50:46 AM  
-**Categories:** , Technology  
-
-Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.
-
-📖 [Read original article](https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms)
 
 ---
