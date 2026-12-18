@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-16"
 date: "2026-12-16"
 source: "Cointelegraph"
-count: 14
+count: 10
 ---
 
 # Cointelegraph - 2026-12-16
 
-14 items collected.
+10 items collected.
 
 ---
 
@@ -128,53 +128,5 @@ A proposed classical algorithm offers no practical shortcut to recovering Bitcoi
 The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.
 
 📖 [Read original article](https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 11. Strategy admits STRC overissuance, eyes cash for Bitcoin downturns
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/16/2026, 10:05:34 AM  
-**Categories:** Latest News  
-
-Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.
-
-📖 [Read original article](https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 12. Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/16/2026, 8:43:09 AM  
-**Categories:** Markets  
-
-Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 13. Zcash updates Zebra, clears key hurdle for quantum-resistant payments
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/16/2026, 8:07:29 AM  
-**Categories:** Latest News  
-
-The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.
-
-📖 [Read original article](https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 14. Crypto insurers could scrutinize post-quantum plans at next renewals
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/16/2026, 4:32:00 AM  
-**Categories:** Latest News  
-
-The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.
-
-📖 [Read original article](https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
