@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-17"
 date: "2026-12-17"
 source: "Cointelegraph"
-count: 17
+count: 16
 ---
 
 # Cointelegraph - 2026-12-17
 
-17 items collected.
+16 items collected.
 
 ---
 
@@ -200,17 +200,5 @@ Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index rema
 Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.
 
 📖 [Read original article](https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 17. SEC staff says certain DeFi lending activities don’t require registration
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/17/2026, 12:44:15 AM  
-**Categories:** Latest News  
-
-Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.
-
-📖 [Read original article](https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
