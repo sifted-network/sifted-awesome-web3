@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-16"
 date: "2026-12-16"
 source: "Cointelegraph"
-count: 10
+count: 6
 ---
 
 # Cointelegraph - 2026-12-16
 
-10 items collected.
+6 items collected.
 
 ---
 
@@ -80,53 +80,5 @@ The proposed unsecured notes would fund margin lending and general corporate pur
 Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.
 
 📖 [Read original article](https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 7. Bitcoin sinks below $43K as investors pull $780M from ETFs
-
-**Author:** Cointelegraph by Jona Jaupi  
-**Published:** 12/16/2026, 4:24:15 PM  
-**Categories:** Markets  
-
-Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 8. Ethereum staking holds up despite 1.5M ETH exit queue: Figment
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/16/2026, 1:15:00 PM  
-**Categories:** Latest News  
-
-Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.
-
-📖 [Read original article](https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 9. AI paper claims cryptographic advance, poses no immediate Bitcoin threat
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/16/2026, 1:05:34 PM  
-**Categories:** Latest News  
-
-A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.
-
-📖 [Read original article](https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 10. ZKsync votes to end mandatory tokenholder approval for protocol upgrades
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/16/2026, 10:26:07 AM  
-**Categories:** Latest News  
-
-The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.
-
-📖 [Read original article](https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
