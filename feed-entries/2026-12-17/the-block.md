@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-17"
 date: "2026-12-17"
 source: "The Block"
-count: 10
+count: 7
 ---
 
 # The Block - 2026-12-17
 
-10 items collected.
+7 items collected.
 
 ---
 
@@ -92,41 +92,5 @@ S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, 
 Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.
 
 📖 [Read original article](https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966)
-
----
-
-## 8. CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT
-
-**Author:** Jason Shubnell  
-**Published:** 12/17/2026, 4:01:35 PM  
-**Categories:** Companies, Crypto Ecosystems, Crypto Infrastructure, Deals, Infrastructure, Mining, News  
-
-CleanSpark has sold about 7,442 BTC for $372M and received final ERCOT classifications for 585 MW across its Sealy and Brazoria campuses.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953)
-
----
-
-## 9. KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds
-
-**Author:** James Hunt  
-**Published:** 12/17/2026, 3:17:39 PM  
-**Categories:** International Policymaking, Policy, Regulation, Eurozone Regulation, News  
-
-KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.
-
-📖 [Read original article](https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938)
-
----
-
-## 10. Kraken parent Payward launches xPO to tokenize shares in private companies
-
-**Author:** Jason Shubnell  
-**Published:** 12/17/2026, 3:09:30 PM  
-**Categories:** Capital Markets, Companies, Crypto Ecosystems, Deals, Exchanges, Markets, People, Web3, IPOs, Kraken, Tokenization, News  
-
-Kraken's parent unveils xPO, a platform for 1:1 share-backed tokens of private companies, with the first three offerings due in January 2027.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937)
 
 ---
