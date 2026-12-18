@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-15"
 date: "2026-12-15"
 source: "Decrypt"
-count: 14
+count: 12
 ---
 
 # Decrypt - 2026-12-15
 
-14 items collected.
+12 items collected.
 
 ---
 
@@ -152,29 +152,5 @@ The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for h
 Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.
 
 📖 [Read original article](https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms)
-
----
-
-## 13. Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims
-
-**Author:** Decrypt Agent  
-**Published:** 12/15/2026, 11:11:07 AM  
-**Categories:** , , Law and Order  
-
-French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.
-
-📖 [Read original article](https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims)
-
----
-
-## 14. Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
-
-**Author:** Decrypt Agent  
-**Published:** 12/15/2026, 10:40:27 AM  
-**Categories:** , Markets  
-
-Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.
-
-📖 [Read original article](https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto)
 
 ---
