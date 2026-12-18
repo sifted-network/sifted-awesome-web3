@@ -2,16 +2,52 @@
 title: "The Defiant - 2026-12-17"
 date: "2026-12-17"
 source: "The Defiant"
-count: 82
+count: 85
 ---
 
 # The Defiant - 2026-12-17
 
-82 items collected.
+85 items collected.
 
 ---
 
-## 1. FTC, DOJ Say ‘Reverse Acquihires’ Can Require Filings
+## 1. FBI Warns of North Korean Job Scam Targeting Crypto Staff
+
+**Author:** The Defiant  
+**Published:** 12/17/2026, 11:46:29 PM  
+**Categories:** -  
+
+The bureau listed four domains tied to the fake company CITA Lab and asked anyone who had contact with it to come forward.
+
+📖 [Read original article](https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff)
+
+---
+
+## 2. Bitcoin’s Waystone Proposal Drops the P-521 Tripwire
+
+**Author:** The Defiant  
+**Published:** 12/17/2026, 10:38:07 PM  
+**Categories:** -  
+
+The revised design recommends, rather than requires, a hash-based fallback for wallets. No activation is scheduled.
+
+📖 [Read original article](https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire)
+
+---
+
+## 3. Block to Pay $764.4 Million in Cash App Case After Credits
+
+**Author:** The Defiant  
+**Published:** 12/17/2026, 10:03:19 PM  
+**Categories:** -  
+
+The Justice Department agreed to defer prosecution for three years under a deal that requires Block to strengthen Cash App’s anti-money laundering controls and report on them annually.
+
+📖 [Read original article](https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits)
+
+---
+
+## 4. FTC, DOJ Say ‘Reverse Acquihires’ Can Require Filings
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 9:24:52 PM  
@@ -23,7 +59,7 @@ A nonexclusive technology license can count as part of an asset acquisition when
 
 ---
 
-## 2. Micron Trims First-Half Capex Plan to About $24 Billion
+## 5. Micron Trims First-Half Capex Plan to About $24 Billion
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 9:21:15 PM  
@@ -35,7 +71,7 @@ The chipmaker still expects to spend more in the second half of fiscal 2027 as c
 
 ---
 
-## 3. Micron Adds $36 Billion to Its Stock Buyback Program
+## 6. Micron Adds $36 Billion to Its Stock Buyback Program
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 9:17:45 PM  
@@ -47,7 +83,7 @@ The memory chipmaker said it had about $52 billion left for future buybacks afte
 
 ---
 
-## 4. Aave Launches Tool to Move Deposits and Loans to V4
+## 7. Aave Launches Tool to Move Deposits and Loans to V4
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 9:17:27 PM  
@@ -59,7 +95,7 @@ Borrowers can move part of a position without changing its mix of collateral and
 
 ---
 
-## 5. Microsoft Skipped Copilot Seat Count in October Earnings
+## 8. Microsoft Skipped Copilot Seat Count in October Earnings
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 9:14:35 PM  
@@ -71,7 +107,7 @@ The Information reported about 38 million paid licenses at the end of September,
 
 ---
 
-## 6. Mercor Says Customers Paused Projects After Security Incident
+## 9. Mercor Says Customers Paused Projects After Security Incident
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 9:07:18 PM  
@@ -83,7 +119,7 @@ CEO Brendan Foody said most of the affected projects could restart as early as t
 
 ---
 
-## 7. Figure Closes Bond Deal Backed by Tokenized Auto Loans
+## 10. Figure Closes Bond Deal Backed by Tokenized Auto Loans
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 9:01:28 PM  
@@ -95,7 +131,7 @@ About $200 million in Agora Data auto loans back the deal, the first on Figure�
 
 ---
 
-## 8. Claude Brings Voice Dictation to Other Desktop Apps
+## 11. Claude Brings Voice Dictation to Other Desktop Apps
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 8:15:58 PM  
@@ -107,7 +143,7 @@ The quick write beta is rolling out on Free, Pro, Max and Ultra plans. On Mac, i
 
 ---
 
-## 9. Lutnick Says Suspicion Would Warrant Nvidia CEO Probe
+## 12. Lutnick Says Suspicion Would Warrant Nvidia CEO Probe
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 8:10:29 PM  
@@ -119,7 +155,7 @@ Sen. Jim Banks pressed the commerce secretary on whether the Justice Department 
 
 ---
 
-## 10. Liquidations Drive Aave to a Monthly Revenue Record
+## 13. Liquidations Drive Aave to a Monthly Revenue Record
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 8:08:06 PM  
@@ -131,7 +167,7 @@ A Dec. 17 breakdown put the lending protocol’s revenue at $17.56 million for t
 
 ---
 
-## 11. Bitcoin Jumps 8.4% but Stays Below November Levels
+## 14. Bitcoin Jumps 8.4% but Stays Below November Levels
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:56:13 PM  
@@ -143,7 +179,7 @@ The 24-hour gain narrowed to 5% by midafternoon. CoinGlass tracked about $177 mi
 
 ---
 
-## 12. Safe Labs Proposes Post-Quantum Co-Signer for Wallets
+## 15. Safe Labs Proposes Post-Quantum Co-Signer for Wallets
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:23:56 PM  
@@ -155,7 +191,7 @@ The draft targets March 2027 and would let a separate signer hold up covered tra
 
 ---
 
-## 13. Trump-Linked USD1 Supply Falls $3.4 Billion From Peak
+## 16. Trump-Linked USD1 Supply Falls $3.4 Billion From Peak
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:20:11 PM  
@@ -167,7 +203,7 @@ World Liberty Financial’s stablecoin lost about a third of its supply in a mon
 
 ---
 
-## 14. EigenLayer Draft Lays Out Native ETH Withdrawal Plan
+## 17. EigenLayer Draft Lays Out Native ETH Withdrawal Plan
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:18:24 PM  
@@ -179,7 +215,7 @@ The proposal would base payouts from the existing queue on the ETH held in each 
 
 ---
 
-## 15. Circle Launches Post-Quantum Wallet Registry on Arc
+## 18. Circle Launches Post-Quantum Wallet Registry on Arc
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:15:27 PM  
@@ -191,7 +227,7 @@ Wallet teams can record a new key without moving funds, but registration does no
 
 ---
 
-## 16. Robinhood Seeks US Trust Bank Charter for Crypto Custody
+## 19. Robinhood Seeks US Trust Bank Charter for Crypto Custody
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:14:07 PM  
@@ -203,7 +239,7 @@ The OCC recorded receipt on Dec. 9 and lists Jan. 7 as the end of the public com
 
 ---
 
-## 17. Sherrod Brown Picked to Lead Senate Agriculture Panel
+## 20. Sherrod Brown Picked to Lead Senate Agriculture Panel
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:13:33 PM  
@@ -215,7 +251,7 @@ The Ohio Democrat is in line to set the agenda for the panel that oversees the C
 
 ---
 
-## 18. SEC Staff Say Some DeFi Lending Isn’t a Securities Sale
+## 21. SEC Staff Say Some DeFi Lending Isn’t a Securities Sale
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:13:04 PM  
@@ -227,7 +263,7 @@ The nonbinding Dec. 16 statement distinguishes routine pool maintenance from pow
 
 ---
 
-## 19. Colorado Judge Drops USDT Freeze Requirement for Tether
+## 22. Colorado Judge Drops USDT Freeze Requirement for Tether
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 6:46:46 PM  
@@ -239,7 +275,7 @@ The judge found that the plaintiffs had not shown the court could compel the USD
 
 ---
 
-## 20. Mistral 5 Debuts With Open-Weight Nano and Flash Models
+## 23. Mistral 5 Debuts With Open-Weight Nano and Flash Models
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 6:42:18 PM  
@@ -251,7 +287,7 @@ Both previews handle up to 1 million tokens of context. Nano’s standard per-to
 
 ---
 
-## 21. Lovable Adds Native iPhone and Android App Building
+## 24. Lovable Adds Native iPhone and Android App Building
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 6:23:21 PM  
@@ -263,7 +299,7 @@ The beta can send an iPhone app to Apple for review, but Android developers must
 
 ---
 
-## 22. Meta Opens Muse’s Realtime Voice Model to Developers
+## 25. Meta Opens Muse’s Realtime Voice Model to Developers
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 6:15:28 PM  
@@ -275,7 +311,7 @@ The API costs two cents per connected minute, including silence, and can keep a 
 
 ---
 
-## 23. Perplexity CLI Matches Copilot Fusion’s Rounded Score of 60
+## 26. Perplexity CLI Matches Copilot Fusion’s Rounded Score of 60
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 6:09:22 PM  
@@ -287,7 +323,7 @@ Artificial Analysis estimated an average API token cost of $10.92 per benchmark 
 
 ---
 
-## 24. Oracle Patches Critical Flaw in Its Database Server
+## 27. Oracle Patches Critical Flaw in Its Database Server
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 5:48:55 PM  
@@ -299,7 +335,7 @@ NHS England says exploitation is likely and urges operators to patch vulnerable 
 
 ---
 
-## 25. Anthropic Offers Grants to Test Claude’s Biology Ideas
+## 28. Anthropic Offers Grants to Test Claude’s Biology Ideas
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 5:30:20 PM  
@@ -311,7 +347,7 @@ Anthropic says the program could provide up to $100 million. An initial award in
 
 ---
 
-## 26. Review: 11 Privacy Tools Give Others Instant Power Over Funds
+## 29. Review: 11 Privacy Tools Give Others Instant Power Over Funds
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 5:16:06 PM  
@@ -323,7 +359,7 @@ ETHBEAT found that control of app delivery alone gave third parties that power i
 
 ---
 
-## 27. Eigen Labs Seeks End to Scheduled EIGEN Issuance in AI Shift
+## 30. Eigen Labs Seeks End to Scheduled EIGEN Issuance in AI Shift
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 5:16:04 PM  
@@ -335,7 +371,7 @@ The plan would end staking rewards paid with newly minted EIGEN and burn nearly 
 
 ---
 
-## 28. Solana Moves Post-Quantum Finality Target to February
+## 31. Solana Moves Post-Quantum Finality Target to February
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 5:05:44 PM  
@@ -347,7 +383,7 @@ Native transaction signatures are also targeted for February 2027. Replacing the
 
 ---
 
-## 29. Justin Drake Urges Quick Withdrawals From Tornado Cash
+## 32. Justin Drake Urges Quick Withdrawals From Tornado Cash
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 5:02:42 PM  
@@ -359,7 +395,7 @@ The Ethereum Foundation researcher separately urged large institutions holding o
 
 ---
 
-## 30. House of Doge Drops Nasdaq Appeal, Faces $5.82M Demand
+## 33. House of Doge Drops Nasdaq Appeal, Faces $5.82M Demand
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:58:29 PM  
@@ -371,7 +407,7 @@ Garrington demanded full repayment of a secured loan after missed payments. Hous
 
 ---
 
-## 31. Linea Targets February to Replace BN254 in Final Proof
+## 34. Linea Targets February to Replace BN254 in Final Proof
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:51:39 PM  
@@ -383,7 +419,7 @@ The Ethereum Layer 2 says users need take no action and that existing bridge saf
 
 ---
 
-## 32. Binance Sets Dates for Post-Quantum Security Upgrades
+## 35. Binance Sets Dates for Post-Quantum Security Upgrades
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:50:28 PM  
@@ -395,7 +431,7 @@ The exchange aims to finish selected system upgrades by Jan. 31 and has pledged 
 
 ---
 
-## 33. Bitcoin Rebounds Above $45,000 as Ether Jumps 11.6%
+## 36. Bitcoin Rebounds Above $45,000 as Ether Jumps 11.6%
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:48:51 PM  
@@ -407,7 +443,7 @@ Bitcoin recovered about 40% of its drop from a Dec. 9 benchmark to Wednesday’s
 
 ---
 
-## 34. Ethereum Clients Prepare for a 200M Gas Limit
+## 37. Ethereum Clients Prepare for a 200M Gas Limit
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:44:47 PM  
@@ -419,7 +455,7 @@ Lodestar has merged the change, while Prysm and Teku still have open proposals. 
 
 ---
 
-## 35. BN254 Warning Shows Which Privacy Pools Can Upgrade
+## 38. BN254 Warning Shows Which Privacy Pools Can Upgrade
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:42:30 PM  
@@ -431,7 +467,7 @@ Tornado Cash’s pool contracts cannot be patched in place. Privacy Pools v2 adm
 
 ---
 
-## 36. Texas Grid Counts 1.1 GW of Cipher Demand in Planning
+## 39. Texas Grid Counts 1.1 GW of Cipher Demand in Planning
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:38:21 PM  
@@ -443,7 +479,7 @@ Colchis and Stingray received final Base Load status, not permission to draw pow
 
 ---
 
-## 37. Congress Clears Bill to Restrict China-Linked Cars and Tech
+## 40. Congress Clears Bill to Restrict China-Linked Cars and Tech
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:28:44 PM  
@@ -455,7 +491,7 @@ The House voted 405–7 to approve the Senate’s changes. The bill reaches beyo
 
 ---
 
-## 38. Fine-Tuned AI Models Skew Training Data in Apollo Tests
+## 41. Fine-Tuned AI Models Skew Training Data in Apollo Tests
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:15:43 PM  
@@ -467,7 +503,7 @@ Models rewarded for choices that favored long-term AI research sometimes worked 
 
 ---
 
-## 39. Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused
+## 42. Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:08:04 PM  
@@ -479,7 +515,7 @@ The exchange plans to reconnect five networks before Ethereum and Bitcoin. Its s
 
 ---
 
-## 40. Ethereum’s PQ Orbit Devnet Reaches Post-Quantum Finality
+## 43. Ethereum’s PQ Orbit Devnet Reaches Post-Quantum Finality
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:04:36 PM  
@@ -491,7 +527,7 @@ The test shows how Ethereum could switch to quantum-resistant validator signatur
 
 ---
 
-## 41. Interactive Brokers Adds Weekend Trading for US Stocks
+## 44. Interactive Brokers Adds Weekend Trading for US Stocks
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 3:51:49 PM  
@@ -503,7 +539,7 @@ Nearly 13,000 stocks and ETFs are eligible for the new session, which covers the
 
 ---
 
-## 42. Lutnick Calls Bessent ‘Wrong’ in Megaspeed Exchange
+## 45. Lutnick Calls Bessent ‘Wrong’ in Megaspeed Exchange
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 3:46:16 PM  
@@ -515,7 +551,7 @@ Bessent said four agencies had long favored adding the Singapore company to the 
 
 ---
 
-## 43. Galaxy Opposes Sky Rules Package and 25M USDS Transfer
+## 46. Galaxy Opposes Sky Rules Package and 25M USDS Transfer
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 3:23:15 PM  
@@ -527,7 +563,7 @@ The firm that led the $103 million SKY purchase wants Sky to review the rule cha
 
 ---
 
-## 44. Zcash Adds Quantum-Resistant Addresses in NU8 Upgrade
+## 47. Zcash Adds Quantum-Resistant Addresses in NU8 Upgrade
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 3:23:13 PM  
@@ -539,7 +575,7 @@ Holders need a compatible wallet and must move their ZEC to use the new Bonsai a
 
 ---
 
-## 45. Alpöge’s Claude-Aided Math Proofs Pass Independent Checks
+## 48. Alpöge’s Claude-Aided Math Proofs Pass Independent Checks
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 3:16:05 PM  
@@ -551,7 +587,7 @@ A petition urging mathematicians to stop collaborating with Anthropic’s Levent
 
 ---
 
-## 46. Lutnick Says He Expects Alice Huang to Be Indicted
+## 49. Lutnick Says He Expects Alice Huang to Be Indicted
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 3:07:04 PM  
@@ -563,7 +599,7 @@ The commerce secretary made the prediction at a Senate hearing on chip export co
 
 ---
 
-## 47. Nvidia Jumps 9.2%, Outpacing a Broader Chip Rally
+## 50. Nvidia Jumps 9.2%, Outpacing a Broader Chip Rally
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:58:33 PM  
@@ -575,7 +611,7 @@ The early gain added about $272 billion in implied market value. The rally coinc
 
 ---
 
-## 48. AI-Aided Math Paper Falls Short of a Bitcoin Break
+## 51. AI-Aided Math Paper Falls Short of a Bitcoin Break
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:53:21 PM  
@@ -587,7 +623,7 @@ The early gain added about $272 billion in implied market value. The rally coinc
 
 ---
 
-## 49. MoonPay Restores Crypto Buying, but Not Direct Card Payments
+## 52. MoonPay Restores Crypto Buying, but Not Direct Card Payments
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:42:26 PM  
@@ -599,7 +635,7 @@ Saved cards won’t appear at checkout, but customers can still pay by card thro
 
 ---
 
-## 50. Rocket Lab Closes Deal for Iridium’s Satellite Network
+## 53. Rocket Lab Closes Deal for Iridium’s Satellite Network
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:37:21 PM  
@@ -611,7 +647,7 @@ The deal gives Rocket Lab an operating network of 66 satellites. Nasdaq halted I
 
 ---
 
-## 51. Micron Plans $25 Billion US Plant to Package AI Memory
+## 54. Micron Plans $25 Billion US Plant to Package AI Memory
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:33:16 PM  
@@ -623,7 +659,7 @@ Micron aims to start a pilot line at Wolfspeed’s Marcy facility by 2028, ahead
 
 ---
 
-## 52. DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre
+## 55. DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:32:29 PM  
@@ -635,7 +671,7 @@ The rules take effect Jan. 1. The regulator expects all currently approved fiat 
 
 ---
 
-## 53. MoneyGram Authorizes a $1 Stellar Transfer With a Post-Quantum Key
+## 56. MoneyGram Authorizes a $1 Stellar Transfer With a Post-Quantum Key
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:30:00 PM  
@@ -647,7 +683,7 @@ The signature that approved the transfer used ML-DSA-87, held in an iPhone Secur
 
 ---
 
-## 54. How Bloomberg’s Treasury Data Reaches Canton Network
+## 57. How Bloomberg’s Treasury Data Reaches Canton Network
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:27:30 PM  
@@ -659,7 +695,7 @@ Under a collaboration announced in February, Kaiko documents how licensed firms 
 
 ---
 
-## 55. PJM Warns of Summer 2027 Outage Risk as Data Centers Grow
+## 58. PJM Warns of Summer 2027 Outage Risk as Data Centers Grow
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:23:52 PM  
@@ -671,7 +707,7 @@ Parts of Maryland, Washington, D.C., and Northern Virginia face the greatest ris
 
 ---
 
-## 56. Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker
+## 59. Nvidia Gains 5.5% Premarket as Chip ETF Outpaces S&P 500 Tracker
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:20:58 PM  
@@ -683,7 +719,7 @@ The iShares Semiconductor ETF rose 3.2% before the US open, versus 1.2% for an S
 
 ---
 
-## 57. OpenAI’s First Consumer AI Device Slips Past February: Report
+## 60. OpenAI’s First Consumer AI Device Slips Past February: Report
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:18:20 PM  
@@ -695,7 +731,7 @@ The Information puts the earliest launch in March or April 2027 and says the dou
 
 ---
 
-## 58. Avalanche Tests Quantum-Resistant Signing for Safe Wallets
+## 61. Avalanche Tests Quantum-Resistant Signing for Safe Wallets
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:17:31 PM  
@@ -707,7 +743,7 @@ Quill would let compatible wallets opt in without moving funds. A release on Ava
 
 ---
 
-## 59. Will Tokenization Prevent the Next 2008 Crisis? | Nuva Labs, Black Lake
+## 62. Will Tokenization Prevent the Next 2008 Crisis? | Nuva Labs, Black Lake
 
 **Author:** Camila Russo  
 **Published:** 12/17/2026, 2:00:00 PM  
@@ -719,7 +755,7 @@ New research ran a tokenized mortgage portfolio through the housing conditions o
 
 ---
 
-## 60. Hut 8 Says Beacon Point Clears Texas Grid Review Step
+## 63. Hut 8 Says Beacon Point Clears Texas Grid Review Step
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 1:35:28 PM  
@@ -731,7 +767,7 @@ ERCOT’s Base Load designation lets qualifying projects seek permission to powe
 
 ---
 
-## 61. Aave Weighs Up to 39,639 ETH for Ethereum Core WETH Deficit
+## 64. Aave Weighs Up to 39,639 ETH for Ethereum Core WETH Deficit
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 1:21:45 PM  
@@ -743,7 +779,7 @@ TokenLogic says Aave’s treasury and other DeFi United contributors could cover
 
 ---
 
-## 62. CleanSpark Clears Texas Grid Hurdle for Two Data Centers
+## 65. CleanSpark Clears Texas Grid Hurdle for Two Data Centers
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 1:18:37 PM  
@@ -755,7 +791,7 @@ The bitcoin miner expects its Sealy and Brazoria sites to begin drawing power in
 
 ---
 
-## 63. BNB Chain Sets Dec. 21 for Post-Quantum Signature Test
+## 66. BNB Chain Sets Dec. 21 for Post-Quantum Signature Test
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 1:08:49 PM  
@@ -767,7 +803,7 @@ The Hooke upgrade will let developers test two quantum-resistant signature schem
 
 ---
 
-## 64. EU Targets KuCoin and Kyrgyz Crypto in Russia Sanctions
+## 67. EU Targets KuCoin and Kyrgyz Crypto in Russia Sanctions
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 1:02:40 PM  
@@ -779,7 +815,7 @@ KuCoin Global says it will challenge the transaction ban, which starts Dec. 18. 
 
 ---
 
-## 65. Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report
+## 68. Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 12:31:40 PM  
@@ -791,7 +827,7 @@ MUFG, Mizuho and SMBC are targeting live transactions with a shared yen token by
 
 ---
 
-## 66. Senate Leaders Plan to Seek Nvidia Board Testimony: Reuters
+## 69. Senate Leaders Plan to Seek Nvidia Board Testimony: Reuters
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 12:22:09 PM  
@@ -803,7 +839,7 @@ The planned request would put Nvidia’s board-level oversight of chip exports u
 
 ---
 
-## 67. Bullish Says $4.2 Billion Equiniti Deal Clears Regulators
+## 70. Bullish Says $4.2 Billion Equiniti Deal Clears Regulators
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 11:59:17 AM  
@@ -815,7 +851,7 @@ The exchange expects to close Jan. 6. The purchase would bring the transfer agen
 
 ---
 
-## 68. THORChain’s Bitcoin and Ethereum Swaps Remain Intermittent
+## 71. THORChain’s Bitcoin and Ethereum Swaps Remain Intermittent
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 11:18:25 AM  
@@ -827,7 +863,7 @@ The Dec. 11 upgrade reopened bonding, but THORChain says another update will add
 
 ---
 
-## 69. Microsoft Investigates 365 Sign-In Problems in Europe
+## 72. Microsoft Investigates 365 Sign-In Problems in Europe
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 10:18:24 AM  
@@ -839,7 +875,7 @@ Teams and OneDrive are among the affected apps. Microsoft said automatic retries
 
 ---
 
-## 70. Conflux Details Mining Flaw Behind 30-Hour Finality Halt
+## 73. Conflux Details Mining Flaw Behind 30-Hour Finality Halt
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 9:11:25 AM  
@@ -851,7 +887,7 @@ An emergency upgrade restored final confirmations on Dec. 14. Conflux says the r
 
 ---
 
-## 71. Scroll Narrows Vote on Pivot to Private AI Network
+## 74. Scroll Narrows Vote on Pivot to Private AI Network
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 8:17:21 AM  
@@ -863,7 +899,7 @@ The new ballot leaves out the SCR migration and treasury spending. Scroll is ask
 
 ---
 
-## 72. Binance Custodian Seeks Return of $1.17B in Frozen USDC
+## 75. Binance Custodian Seeks Return of $1.17B in Frozen USDC
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 7:24:04 AM  
@@ -875,7 +911,7 @@ The custodian says about $342 million never left its addresses. A November court
 
 ---
 
-## 73. Goldman Grants Musk a Waiver for SpaceX Share Gift
+## 76. Goldman Grants Musk a Waiver for SpaceX Share Gift
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 6:19:51 AM  
@@ -887,7 +923,7 @@ The exception takes effect Dec. 18 and applies to Musk’s personal donation, no
 
 ---
 
-## 74. Notcoin More Than Doubles Ahead of Upbit Won Trading
+## 77. Notcoin More Than Doubles Ahead of Upbit Won Trading
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 5:18:28 AM  
@@ -899,7 +935,7 @@ NOT was still up 113% on Binance nearly three hours after Upbit’s listing noti
 
 ---
 
-## 75. Zcash Activates Opt-In Quantum Protection With NU8
+## 78. Zcash Activates Opt-In Quantum Protection With NU8
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:23:11 AM  
@@ -911,7 +947,7 @@ The upgrade enables Bonsai payments without changing how older transparent coins
 
 ---
 
-## 76. Brazil’s Senate Passes Crypto Customer Protection Bill
+## 79. Brazil’s Senate Passes Crypto Customer Protection Bill
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 4:21:25 AM  
@@ -923,7 +959,7 @@ The measure heads to the president and would keep customers’ cash and crypto o
 
 ---
 
-## 77. Société Générale Uses EURCV in Treasury, Report Says
+## 80. Société Générale Uses EURCV in Treasury, Report Says
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:23:23 AM  
@@ -935,7 +971,7 @@ The bank uses its euro stablecoin for internal transfers, The Big Whale reports.
 
 ---
 
-## 78. LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan
+## 81. LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:19:39 AM  
@@ -947,7 +983,7 @@ The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but Laye
 
 ---
 
-## 79. G20 Leaders’ Miami Declaration Leaves Out Crypto
+## 82. G20 Leaders’ Miami Declaration Leaves Out Crypto
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 2:12:58 AM  
@@ -959,7 +995,7 @@ The US presidency put digital assets on its finance agenda, but the summit decla
 
 ---
 
-## 80. Artificial Analysis Ranks AI Models on What They Refuse
+## 83. Artificial Analysis Ranks AI Models on What They Refuse
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 1:54:15 AM  
@@ -971,7 +1007,7 @@ Claude Fable 5.2 led the launch rankings, but GPT-6.1 Terra had the highest comp
 
 ---
 
-## 81. Ex-OpenAI and Anthropic Staff Question Safety Decisions
+## 84. Ex-OpenAI and Anthropic Staff Question Safety Decisions
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 12:41:25 AM  
@@ -983,7 +1019,7 @@ Sworn statements filed in Rhode Island federal court describe pressure to shorte
 
 ---
 
-## 82. Trump Clears Amazon and Microsoft to Sign AI Safety Pact
+## 85. Trump Clears Amazon and Microsoft to Sign AI Safety Pact
 
 **Author:** The Defiant  
 **Published:** 12/17/2026, 12:32:03 AM  
