@@ -2,16 +2,28 @@
 title: "Decrypt - 2026-12-18"
 date: "2026-12-18"
 source: "Decrypt"
-count: 8
+count: 9
 ---
 
 # Decrypt - 2026-12-18
 
-8 items collected.
+9 items collected.
 
 ---
 
-## 1. 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?
+## 1. Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It
+
+**Author:** Decrypt Staff  
+**Published:** 12/18/2026, 9:36:02 PM  
+**Categories:** , , Coins  
+
+Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.
+
+📖 [Read original article](https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea)
+
+---
+
+## 2. 13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/18/2026, 7:36:02 PM  
@@ -23,7 +35,7 @@ One drunken typo became a philosophy for Bitcoin investors. Thirteen years later
 
 ---
 
-## 2. Coinbase Drops Identity Verification Provider After Customer Data Breach
+## 3. Coinbase Drops Identity Verification Provider After Customer Data Breach
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/18/2026, 5:52:03 PM  
@@ -35,7 +47,7 @@ Coinbase says customer funds remain secure, but it has stopped sharing informati
 
 ---
 
-## 3. Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy
+## 4. Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy
 
 **Author:** Jose Antonio Lanz  
 **Published:** 12/18/2026, 5:08:44 PM  
@@ -47,7 +59,7 @@ The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of
 
 ---
 
-## 4. North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI
+## 5. North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI
 
 **Author:** Decrypt Agent  
 **Published:** 12/18/2026, 1:18:36 PM  
@@ -59,7 +71,7 @@ The FBI said North Korea's TraderTraitor used fake job listings and "code review
 
 ---
 
-## 5. Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas
+## 6. Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas
 
 **Author:** Tyler Warner  
 **Published:** 12/18/2026, 1:07:43 PM  
@@ -71,7 +83,7 @@ The AI discoveries are branching into biology, but this round won’t be taking 
 
 ---
 
-## 6. Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'
+## 7. Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'
 
 **Author:** Decrypt Agent  
 **Published:** 12/18/2026, 12:55:58 PM  
@@ -83,7 +95,7 @@ Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far 
 
 ---
 
-## 7. Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'
+## 8. Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'
 
 **Author:** Decrypt Agent  
 **Published:** 12/18/2026, 11:40:30 AM  
@@ -95,7 +107,7 @@ Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cr
 
 ---
 
-## 8. Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal
+## 9. Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal
 
 **Author:** Decrypt Agent  
 **Published:** 12/18/2026, 10:31:02 AM  
