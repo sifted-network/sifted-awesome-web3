@@ -2,16 +2,28 @@
 title: "The Defiant - 2026-12-19"
 date: "2026-12-19"
 source: "The Defiant"
-count: 9
+count: 10
 ---
 
 # The Defiant - 2026-12-19
 
-9 items collected.
+10 items collected.
 
 ---
 
-## 1. TeraWulf Offers $100M in Kentucky Power Bill Credits
+## 1. Canton Network Activates Post-Quantum Signing on Mainnet
+
+**Author:** The Defiant  
+**Published:** 12/19/2026, 8:43:42 PM  
+**Categories:** -  
+
+Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027.
+
+📖 [Read original article](https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet)
+
+---
+
+## 2. TeraWulf Offers $100M in Kentucky Power Bill Credits
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 4:13:36 PM  
@@ -23,7 +35,7 @@ The proposed deal would double the power reserved for TeraWulf’s Muskie AI cam
 
 ---
 
-## 2. Panoptic Halts V2 Options Markets After Funds Drained
+## 3. Panoptic Halts V2 Options Markets After Funds Drained
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 8:55:43 AM  
@@ -35,7 +47,7 @@ Security firm SlowMist estimated losses at about $404,500. Ethereum records show
 
 ---
 
-## 3. 3Jane Turns to Auctions as Re Works to Reopen Redemptions
+## 4. 3Jane Turns to Auctions as Re Works to Reopen Redemptions
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 5:19:14 AM  
@@ -47,7 +59,7 @@ USD3 holders will bid for cash by offering to redeem at a discount. Re says it w
 
 ---
 
-## 4. Prime Intellect Releases INTELLECT-4 With Open Weights
+## 5. Prime Intellect Releases INTELLECT-4 With Open Weights
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 5:16:54 AM  
@@ -59,7 +71,7 @@ The model was trained to delegate subtasks and write summaries that let agent so
 
 ---
 
-## 5. DeepMind Extends Security Proofs for an Arm Build of libsignal
+## 6. DeepMind Extends Security Proofs for an Arm Build of libsignal
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 4:20:36 AM  
@@ -71,7 +83,7 @@ Gemini agents wrote machine-checked proofs for selected security properties of S
 
 ---
 
-## 6. Next Claude Opus to Block LLM Pretraining Research Requests
+## 7. Next Claude Opus to Block LLM Pretraining Research Requests
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 2:15:26 AM  
@@ -83,7 +95,7 @@ Anthropic is also changing how it trains public Claude models to slow their gain
 
 ---
 
-## 7. Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion
+## 8. Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 1:21:19 AM  
@@ -95,7 +107,7 @@ The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million
 
 ---
 
-## 8. NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks
+## 9. NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 12:48:48 AM  
@@ -107,7 +119,7 @@ The CryptoPunks IP owner says its branding cannot be used to market the original
 
 ---
 
-## 9. Alpöge Says Claude Interrupted Riemann Proof Cleanup
+## 10. Alpöge Says Claude Interrupted Riemann Proof Cleanup
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 12:40:13 AM  
