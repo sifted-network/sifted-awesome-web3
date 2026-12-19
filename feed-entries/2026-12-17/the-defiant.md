@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-17"
 date: "2026-12-17"
 source: "The Defiant"
-count: 23
+count: 22
 ---
 
 # The Defiant - 2026-12-17
 
-23 items collected.
+22 items collected.
 
 ---
 
@@ -272,17 +272,5 @@ The nonbinding Dec. 16 statement distinguishes routine pool maintenance from pow
 The judge found that the plaintiffs had not shown the court could compel the USDT issuer to act. The original order targeted an estimated $526 million across USDT and USDC.
 
 📖 [Read original article](https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether)
-
----
-
-## 23. Mistral 5 Debuts With Open-Weight Nano and Flash Models
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 6:42:18 PM  
-**Categories:** -  
-
-Both previews handle up to 1 million tokens of context. Nano’s standard per-token rates on Mistral’s API are half of Flash’s, and some businesses need a separate license to self-host.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models)
 
 ---
