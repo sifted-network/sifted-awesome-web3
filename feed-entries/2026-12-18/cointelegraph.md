@@ -2,16 +2,52 @@
 title: "Cointelegraph - 2026-12-18"
 date: "2026-12-18"
 source: "Cointelegraph"
-count: 14
+count: 16
 ---
 
 # Cointelegraph - 2026-12-18
 
-14 items collected.
+16 items collected.
 
 ---
 
-## 1. Texas adopts new power grid fees for Bitcoin miners, AI data centers
+## 1. Binance restricts KuCoin transactions following EU sanctions
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/18/2026, 10:05:48 PM  
+**Categories:** Latest News  
+
+The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.
+
+📖 [Read original article](https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 2. Here’s what happened in crypto today
+
+**Author:** Cointelegraph by Ana Paula Pereira  
+**Published:** 12/18/2026, 9:58:56 PM  
+**Categories:** Latest News  
+
+Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+
+📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 3. Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’
+
+**Author:** Cointelegraph by Nate Kostar  
+**Published:** 12/18/2026, 9:31:21 PM  
+**Categories:** Latest News  
+
+The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.
+
+📖 [Read original article](https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+
+---
+
+## 4. Texas adopts new power grid fees for Bitcoin miners, AI data centers
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/18/2026, 9:09:22 PM  
@@ -23,7 +59,7 @@ The rules could drive up electricity costs for large power users, despite opposi
 
 ---
 
-## 2. French Parliament passes 2027 budget without stablecoin swap tax
+## 5. French Parliament passes 2027 budget without stablecoin swap tax
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/18/2026, 8:49:01 PM  
@@ -35,7 +71,7 @@ A separate bill would tax gains on swaps into certain stablecoins and require wa
 
 ---
 
-## 3. SEC staff grants relief for Bullish, Equiniti stock tokenization
+## 6. SEC staff grants relief for Bullish, Equiniti stock tokenization
 
 **Author:** Cointelegraph by Nate Kostar  
 **Published:** 12/18/2026, 8:42:03 PM  
@@ -47,7 +83,7 @@ The decision marks the second instance of regulatory relief involving tokenized 
 
 ---
 
-## 4. Bitcoin reclaims $45K as Japan raises interest rates to 31-year high
+## 7. Bitcoin reclaims $45K as Japan raises interest rates to 31-year high
 
 **Author:** Cointelegraph by Jona Jaupi  
 **Published:** 12/18/2026, 5:40:44 PM  
@@ -59,19 +95,7 @@ Bitcoin recovered above $45,000 as Japan raised interest rates to their highest 
 
 ---
 
-## 5. Here’s what happened in crypto today
-
-**Author:** Cointelegraph by Yohan Yun  
-**Published:** 12/18/2026, 2:43:56 PM  
-**Categories:** Latest News  
-
-Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-
-📖 [Read original article](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 6. Bitget secures Dubai license for spot and margin crypto trading
+## 8. Bitget secures Dubai license for spot and margin crypto trading
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/18/2026, 2:35:31 PM  
@@ -83,7 +107,7 @@ Bitget plans to offer eligible UAE residents margin trading with up to 5x levera
 
 ---
 
-## 7. World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs
+## 9. World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/18/2026, 1:51:47 PM  
@@ -95,7 +119,7 @@ The Tron founder sought nearly $264,000 in sanctions after World Liberty Financi
 
 ---
 
-## 8. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
+## 10. Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
 
 **Author:** Cointelegraph by Yohan Yun  
 **Published:** 12/18/2026, 12:00:07 PM  
@@ -107,7 +131,7 @@ Liquidation revenue from December’s sell-off helped Aave close the funding gap
 
 ---
 
-## 9. OKX credits regulated derivatives for its European volume surge
+## 11. OKX credits regulated derivatives for its European volume surge
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/18/2026, 11:03:17 AM  
@@ -119,7 +143,7 @@ Coinbase and Kraken have also expanded regulated crypto derivatives offerings in
 
 ---
 
-## 10. Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft
+## 12. Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft
 
 **Author:** Cointelegraph by Zoltan Vardai  
 **Published:** 12/18/2026, 9:54:19 AM  
@@ -131,7 +155,7 @@ The revised proposal would give Bitcoin users more control over how they protect
 
 ---
 
-## 11. Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+## 13. Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 
 **Author:** Cointelegraph by Helen Partz  
 **Published:** 12/18/2026, 7:24:15 AM  
@@ -143,7 +167,7 @@ Ether regained its position as the second-largest cryptocurrency as social media
 
 ---
 
-## 12. Crypto firms make case for flexibility in Ethereum’s quantum upgrade
+## 14. Crypto firms make case for flexibility in Ethereum’s quantum upgrade
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/18/2026, 4:43:46 AM  
@@ -155,7 +179,7 @@ Crypto firms have warned that Ethereum developers’ choices for supported quant
 
 ---
 
-## 13. Coinbase joins OKX in offering retail perpetual futures in Australia
+## 15. Coinbase joins OKX in offering retail perpetual futures in Australia
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/18/2026, 1:45:14 AM  
@@ -167,7 +191,7 @@ The launch adds to competition among crypto exchanges racing to become “everyt
 
 ---
 
-## 14. Block agrees to $964M penalty over Cash App anti-money laundering failures
+## 16. Block agrees to $964M penalty over Cash App anti-money laundering failures
 
 **Author:** Cointelegraph by Felix Ng  
 **Published:** 12/18/2026, 12:18:02 AM  
