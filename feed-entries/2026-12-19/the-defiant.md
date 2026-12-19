@@ -2,16 +2,64 @@
 title: "The Defiant - 2026-12-19"
 date: "2026-12-19"
 source: "The Defiant"
-count: 4
+count: 8
 ---
 
 # The Defiant - 2026-12-19
 
-4 items collected.
+8 items collected.
 
 ---
 
-## 1. Next Claude Opus to Block LLM Pretraining Research Requests
+## 1. Panoptic Halts V2 Options Markets After Funds Drained
+
+**Author:** The Defiant  
+**Published:** 12/19/2026, 8:55:43 AM  
+**Categories:** -  
+
+Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.
+
+📖 [Read original article](https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained)
+
+---
+
+## 2. 3Jane Turns to Auctions as Re Works to Reopen Redemptions
+
+**Author:** The Defiant  
+**Published:** 12/19/2026, 5:19:14 AM  
+**Categories:** -  
+
+USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.
+
+📖 [Read original article](https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions)
+
+---
+
+## 3. Prime Intellect Releases INTELLECT-4 With Open Weights
+
+**Author:** The Defiant  
+**Published:** 12/19/2026, 5:16:54 AM  
+**Categories:** -  
+
+The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights)
+
+---
+
+## 4. DeepMind Extends Security Proofs for an Arm Build of libsignal
+
+**Author:** The Defiant  
+**Published:** 12/19/2026, 4:20:36 AM  
+**Categories:** -  
+
+Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal)
+
+---
+
+## 5. Next Claude Opus to Block LLM Pretraining Research Requests
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 2:15:26 AM  
@@ -23,7 +71,7 @@ Anthropic is also changing how it trains public Claude models to slow their gain
 
 ---
 
-## 2. Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion
+## 6. Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 1:21:19 AM  
@@ -35,7 +83,7 @@ The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million
 
 ---
 
-## 3. NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks
+## 7. NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 12:48:48 AM  
@@ -47,7 +95,7 @@ The CryptoPunks IP owner says its branding cannot be used to market the original
 
 ---
 
-## 4. Alpöge Says Claude Interrupted Riemann Proof Cleanup
+## 8. Alpöge Says Claude Interrupted Riemann Proof Cleanup
 
 **Author:** The Defiant  
 **Published:** 12/19/2026, 12:40:13 AM  
