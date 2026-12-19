@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-17"
 date: "2026-12-17"
 source: "The Block"
-count: 5
+count: 4
 ---
 
 # The Block - 2026-12-17
 
-5 items collected.
+4 items collected.
 
 ---
 
@@ -56,17 +56,5 @@ Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S.
 The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated ...
 
 📖 [Read original article](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688)
-
----
-
-## 5. Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI
-
-**Author:** Yogita Khatri  
-**Published:** 12/17/2026, 4:55:02 PM  
-**Categories:** Asia, Companies, Crypto Ecosystems, Deals, DeFi, Governance, Layer 1s, Markets, Metaverse & NFT, People, People, People, People, People, People, Policy, Token Projects, Web3, Ethereum, exclusive, Restaking, Tokens, News  
-
-Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)
 
 ---
