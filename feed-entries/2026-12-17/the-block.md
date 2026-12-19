@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-17"
 date: "2026-12-17"
 source: "The Block"
-count: 7
+count: 6
 ---
 
 # The Block - 2026-12-17
 
-7 items collected.
+6 items collected.
 
 ---
 
@@ -80,17 +80,5 @@ Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn ne
 S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.
 
 📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943)
-
----
-
-## 7. Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million
-
-**Author:** James Hunt  
-**Published:** 12/17/2026, 4:20:22 PM  
-**Categories:** Crypto Ecosystems, Equities, Layer 1s, Markets, Token Projects, Analyst Reports, Bitcoin, News  
-
-Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.
-
-📖 [Read original article](https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966)
 
 ---
