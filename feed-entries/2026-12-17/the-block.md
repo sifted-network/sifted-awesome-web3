@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-17"
 date: "2026-12-17"
 source: "The Block"
-count: 6
+count: 5
 ---
 
 # The Block - 2026-12-17
 
-6 items collected.
+5 items collected.
 
 ---
 
@@ -68,17 +68,5 @@ The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets off
 Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.
 
 📖 [Read original article](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)
-
----
-
-## 6. Ethereum earns top score in S&P Global blockchain risk report, Base ranks last
-
-**Author:** Kyle Baird  
-**Published:** 12/17/2026, 4:28:17 PM  
-**Categories:** Companies, Crypto Ecosystems, Deals, DeFi, Layer 1s, Layer 2s and Scaling, Markets, Metaverse & NFT, People, People, People, People, People, People, Policy, Token Projects, Arbitrum, Base, Ethereum, Solana, News  
-
-S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.
-
-📖 [Read original article](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943)
 
 ---
