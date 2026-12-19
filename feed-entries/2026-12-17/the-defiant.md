@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-17"
 date: "2026-12-17"
 source: "The Defiant"
-count: 24
+count: 23
 ---
 
 # The Defiant - 2026-12-17
 
-24 items collected.
+23 items collected.
 
 ---
 
@@ -284,17 +284,5 @@ The judge found that the plaintiffs had not shown the court could compel the USD
 Both previews handle up to 1 million tokens of context. Nano’s standard per-token rates on Mistral’s API are half of Flash’s, and some businesses need a separate license to self-host.
 
 📖 [Read original article](https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models)
-
----
-
-## 24. Lovable Adds Native iPhone and Android App Building
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 6:23:21 PM  
-**Categories:** -  
-
-The beta can send an iPhone app to Apple for review, but Android developers must upload their builds to Google Play themselves.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/lovable-adds-native-iphone-and-android-app-building)
 
 ---
