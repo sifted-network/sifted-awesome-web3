@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-17"
 date: "2026-12-17"
 source: "Cointelegraph"
-count: 16
+count: 14
 ---
 
 # Cointelegraph - 2026-12-17
 
-16 items collected.
+14 items collected.
 
 ---
 
@@ -176,29 +176,5 @@ The European Union has expanded its Russia sanctions to target crypto payment ne
 Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.
 
 📖 [Read original article](https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 15. Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/17/2026, 8:17:35 AM  
-**Categories:** Markets  
-
-Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.
-
-📖 [Read original article](https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 16. Justin Drake urges Tornado Cash users to exit ‘over the coming days’
-
-**Author:** Cointelegraph by Felix Ng  
-**Published:** 12/17/2026, 5:14:29 AM  
-**Categories:** Latest News  
-
-Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.
-
-📖 [Read original article](https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
