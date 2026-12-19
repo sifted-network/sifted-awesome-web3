@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-16"
 date: "2026-12-16"
 source: "Decrypt"
-count: 8
+count: 6
 ---
 
 # Decrypt - 2026-12-16
 
-8 items collected.
+6 items collected.
 
 ---
 
@@ -80,29 +80,5 @@ The Justice Department's emergency communications system reportedly fell victim 
 The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.
 
 📖 [Read original article](https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount)
-
----
-
-## 7. Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market
-
-**Author:** Jose Antonio Lanz  
-**Published:** 12/16/2026, 4:18:09 PM  
-**Categories:** , Markets  
-
-Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.
-
-📖 [Read original article](https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market)
-
----
-
-## 8. From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup
-
-**Author:** Decrypt Staff  
-**Published:** 12/16/2026, 1:01:02 PM  
-**Categories:** , Business  
-
-The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.
-
-📖 [Read original article](https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup)
 
 ---
