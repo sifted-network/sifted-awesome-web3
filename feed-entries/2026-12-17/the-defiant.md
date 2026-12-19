@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-17"
 date: "2026-12-17"
 source: "The Defiant"
-count: 28
+count: 24
 ---
 
 # The Defiant - 2026-12-17
 
-28 items collected.
+24 items collected.
 
 ---
 
@@ -296,53 +296,5 @@ Both previews handle up to 1 million tokens of context. Nano’s standard per-to
 The beta can send an iPhone app to Apple for review, but Android developers must upload their builds to Google Play themselves.
 
 📖 [Read original article](https://thedefiant.io/frontier/ai/lovable-adds-native-iphone-and-android-app-building)
-
----
-
-## 25. Meta Opens Muse’s Realtime Voice Model to Developers
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 6:15:28 PM  
-**Categories:** -  
-
-The API costs two cents per connected minute, including silence, and can keep a conversation going while another model or an app’s own agent handles a request.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/meta-opens-muse-s-realtime-voice-model-to-developers)
-
----
-
-## 26. Perplexity CLI Matches Copilot Fusion’s Rounded Score of 60
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 6:09:22 PM  
-**Categories:** -  
-
-Artificial Analysis estimated an average API token cost of $10.92 per benchmark task for Perplexity CLI, about 2.6 times GitHub Copilot Fusion Max’s $4.13.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/perplexity-cli-matches-copilot-fusion-s-rounded-score-of-60)
-
----
-
-## 27. Oracle Patches Critical Flaw in Its Database Server
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 5:48:55 PM  
-**Categories:** -  
-
-NHS England says exploitation is likely and urges operators to patch vulnerable systems within 72 hours.
-
-📖 [Read original article](https://thedefiant.io/frontier/technology/oracle-patches-critical-flaw-in-its-database-server)
-
----
-
-## 28. Anthropic Offers Grants to Test Claude’s Biology Ideas
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 5:30:20 PM  
-**Categories:** -  
-
-Anthropic says the program could provide up to $100 million. An initial award includes $120,000 in cash and, where available, $100,000 in Claude credits.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas)
 
 ---
