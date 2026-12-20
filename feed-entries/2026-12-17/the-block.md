@@ -2,12 +2,12 @@
 title: "The Block - 2026-12-17"
 date: "2026-12-17"
 source: "The Block"
-count: 4
+count: 2
 ---
 
 # The Block - 2026-12-17
 
-4 items collected.
+2 items collected.
 
 ---
 
@@ -32,29 +32,5 @@ Several of JPMorgan's bitcoin positioning and flow indicators have moved into "e
 Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.
 
 📖 [Read original article](https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008)
-
----
-
-## 3. Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla
-
-**Author:** Jason Shubnell  
-**Published:** 12/17/2026, 6:05:02 PM  
-**Categories:** Companies, Crypto Ecosystems, Crypto Infrastructure, DeFi, Web3, Data Providers, Decentralized Infrastructure, exclusive, Perpetuals, News  
-
-Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.
-
-📖 [Read original article](https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969)
-
----
-
-## 4. Bitcoin Fell 32%. Tokenized Assets Grew 65%
-
-**Author:** Ian Devendorf  
-**Published:** 12/17/2026, 5:00:00 PM  
-**Categories:** News  
-
-The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated ...
-
-📖 [Read original article](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688)
 
 ---
