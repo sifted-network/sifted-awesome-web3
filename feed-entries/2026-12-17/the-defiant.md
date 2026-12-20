@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-17"
 date: "2026-12-17"
 source: "The Defiant"
-count: 8
+count: 6
 ---
 
 # The Defiant - 2026-12-17
 
-8 items collected.
+6 items collected.
 
 ---
 
@@ -80,29 +80,5 @@ The chipmaker still expects to spend more in the second half of fiscal 2027 as c
 The memory chipmaker said it had about $52 billion left for future buybacks after repurchasing roughly $19 billion of stock since Dec. 9.
 
 📖 [Read original article](https://thedefiant.io/frontier/markets/micron-adds-36-billion-to-its-stock-buyback-program)
-
----
-
-## 7. Aave Launches Tool to Move Deposits and Loans to V4
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 9:17:27 PM  
-**Categories:** -  
-
-Borrowers can move part of a position without changing its mix of collateral and debt, and preview their new rate and liquidation risk before signing.
-
-📖 [Read original article](https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4)
-
----
-
-## 8. Microsoft Skipped Copilot Seat Count in October Earnings
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 9:14:35 PM  
-**Categories:** -  
-
-The Information reported about 38 million paid licenses at the end of September, up about 15% from June — the slowest quarterly growth since Microsoft began sharing the tally.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/microsoft-skipped-copilot-seat-count-in-october-earnings)
 
 ---
