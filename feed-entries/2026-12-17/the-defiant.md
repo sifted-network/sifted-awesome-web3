@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-17"
 date: "2026-12-17"
 source: "The Defiant"
-count: 22
+count: 11
 ---
 
 # The Defiant - 2026-12-17
 
-22 items collected.
+11 items collected.
 
 ---
 
@@ -140,137 +140,5 @@ About $200 million in Agora Data auto loans back the deal, the first on Figure�
 The quick write beta is rolling out on Free, Pro, Max and Ultra plans. On Mac, it requires microphone and Accessibility permissions.
 
 📖 [Read original article](https://thedefiant.io/frontier/ai/claude-brings-voice-dictation-to-other-desktop-apps)
-
----
-
-## 12. Lutnick Says Suspicion Would Warrant Nvidia CEO Probe
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 8:10:29 PM  
-**Categories:** -  
-
-Sen. Jim Banks pressed the commerce secretary on whether the Justice Department had investigated Jensen Huang over alleged chip diversion to China. Lutnick did not confirm a probe.
-
-📖 [Read original article](https://thedefiant.io/frontier/regulation/lutnick-says-suspicion-would-warrant-nvidia-ceo-probe)
-
----
-
-## 13. Liquidations Drive Aave to a Monthly Revenue Record
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 8:08:06 PM  
-**Categories:** -  
-
-A Dec. 17 breakdown put the lending protocol’s revenue at $17.56 million for the month so far, with about four-fifths tied to liquidations.
-
-📖 [Read original article](https://thedefiant.io/news/defi/liquidations-drive-aave-to-a-monthly-revenue-record)
-
----
-
-## 14. Bitcoin Jumps 8.4% but Stays Below November Levels
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 7:56:13 PM  
-**Categories:** -  
-
-The 24-hour gain narrowed to 5% by midafternoon. CoinGlass tracked about $177 million in short liquidations in a separate 24-hour snapshot.
-
-📖 [Read original article](https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels)
-
----
-
-## 15. Safe Labs Proposes Post-Quantum Co-Signer for Wallets
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 7:23:56 PM  
-**Categories:** -  
-
-The draft targets March 2027 and would let a separate signer hold up covered transactions without changing who owns the wallet.
-
-📖 [Read original article](https://thedefiant.io/news/security/safe-labs-proposes-post-quantum-co-signer-for-wallets)
-
----
-
-## 16. Trump-Linked USD1 Supply Falls $3.4 Billion From Peak
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 7:20:11 PM  
-**Categories:** -  
-
-World Liberty Financial’s stablecoin lost about a third of its supply in a month and ranked ninth by market capitalization on DefiLlama’s Dec. 17 stablecoin dashboard.
-
-📖 [Read original article](https://thedefiant.io/news/defi/trump-linked-usd1-supply-falls-3-4-billion-from-peak)
-
----
-
-## 17. EigenLayer Draft Lays Out Native ETH Withdrawal Plan
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 7:18:24 PM  
-**Categories:** -  
-
-The proposal would base payouts from the existing queue on the ETH held in each EigenPod. Owners would have to retire their pods to withdraw ETH not covered by restaking shares.
-
-📖 [Read original article](https://thedefiant.io/news/defi/eigenlayer-draft-lays-out-native-eth-withdrawal-plan)
-
----
-
-## 18. Circle Launches Post-Quantum Wallet Registry on Arc
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 7:15:27 PM  
-**Categories:** -  
-
-Wallet teams can record a new key without moving funds, but registration does not make USDC quantum-safe or guarantee recovery.
-
-📖 [Read original article](https://thedefiant.io/news/blockchains/circle-launches-post-quantum-wallet-registry-on-arc)
-
----
-
-## 19. Robinhood Seeks US Trust Bank Charter for Crypto Custody
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 7:14:07 PM  
-**Categories:** -  
-
-The OCC recorded receipt on Dec. 9 and lists Jan. 7 as the end of the public comment period. The proposed bank would hold crypto for Robinhood customers.
-
-📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/robinhood-seeks-us-trust-bank-charter-for-crypto-custody)
-
----
-
-## 20. Sherrod Brown Picked to Lead Senate Agriculture Panel
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 7:13:33 PM  
-**Categories:** -  
-
-The Ohio Democrat is in line to set the agenda for the panel that oversees the CFTC. The CLARITY Act remains stalled in the outgoing Senate.
-
-📖 [Read original article](https://thedefiant.io/news/regulation/sherrod-brown-picked-to-lead-senate-agriculture-panel)
-
----
-
-## 21. SEC Staff Say Some DeFi Lending Isn’t a Securities Sale
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 7:13:04 PM  
-**Categories:** -  
-
-The nonbinding Dec. 16 statement distinguishes routine pool maintenance from powers that can materially change what lenders earn.
-
-📖 [Read original article](https://thedefiant.io/news/regulation/sec-staff-say-some-defi-lending-isn-t-a-securities-sale)
-
----
-
-## 22. Colorado Judge Drops USDT Freeze Requirement for Tether
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 6:46:46 PM  
-**Categories:** -  
-
-The judge found that the plaintiffs had not shown the court could compel the USDT issuer to act. The original order targeted an estimated $526 million across USDT and USDC.
-
-📖 [Read original article](https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether)
 
 ---
