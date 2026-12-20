@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-17"
 date: "2026-12-17"
 source: "Cointelegraph"
-count: 14
+count: 12
 ---
 
 # Cointelegraph - 2026-12-17
 
-14 items collected.
+12 items collected.
 
 ---
 
@@ -152,29 +152,5 @@ Fireblocks detected AI-powered attack tools in more than half of the API key com
 The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.
 
 📖 [Read original article](https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 13. EU adopts 22nd Russia sanctions package targeting crypto firms
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/17/2026, 10:51:54 AM  
-**Categories:** Latest News  
-
-The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.
-
-📖 [Read original article](https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 14. Zcash activates quantum-resistant payments in latest network upgrade
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/17/2026, 9:26:02 AM  
-**Categories:** Latest News  
-
-Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.
-
-📖 [Read original article](https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
