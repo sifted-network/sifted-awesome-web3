@@ -2,12 +2,12 @@
 title: "Cointelegraph - 2026-12-17"
 date: "2026-12-17"
 source: "Cointelegraph"
-count: 12
+count: 7
 ---
 
 # Cointelegraph - 2026-12-17
 
-12 items collected.
+7 items collected.
 
 ---
 
@@ -92,65 +92,5 @@ Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe a
 With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.
 
 📖 [Read original article](https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 8. Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis
-
-**Author:** Cointelegraph by Nate Kostar  
-**Published:** 12/17/2026, 2:00:00 PM  
-**Categories:** Latest News  
-
-Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.
-
-📖 [Read original article](https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 9. Crypto ETFs face uncertain 2027 recovery after billions in US outflows
-
-**Author:** Cointelegraph by Helen Partz  
-**Published:** 12/17/2026, 1:13:17 PM  
-**Categories:** Latest News  
-
-Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.
-
-📖 [Read original article](https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 10. Tokenized stocks find an unlikely growth engine in memecoins
-
-**Author:** Cointelegraph by Isabelle Castro  
-**Published:** 12/17/2026, 1:00:00 PM  
-**Categories:** Latest News  
-
-A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.
-
-📖 [Read original article](https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 11. Fireblocks claims its security tool prevented $500M in potential crypto theft
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/17/2026, 12:30:46 PM  
-**Categories:** Latest News  
-
-Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.
-
-📖 [Read original article](https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-
----
-
-## 12. Solana co-founder eyes quantum-resistant block finality in Q1 2027
-
-**Author:** Cointelegraph by Zoltan Vardai  
-**Published:** 12/17/2026, 11:39:11 AM  
-**Categories:** Latest News  
-
-The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.
-
-📖 [Read original article](https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
 
 ---
