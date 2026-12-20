@@ -2,16 +2,40 @@
 title: "The Defiant - 2026-12-20"
 date: "2026-12-20"
 source: "The Defiant"
-count: 13
+count: 15
 ---
 
 # The Defiant - 2026-12-20
 
-13 items collected.
+15 items collected.
 
 ---
 
-## 1. Tornado Cash Net Outflows Hit $118 Million After Warning
+## 1. Senate Passes Bill to Tighten AI Chip Exports to China
+
+**Author:** The Defiant  
+**Published:** 12/20/2026, 2:50:36 PM  
+**Categories:** -  
+
+The package pairs tighter chip licensing with measures to detect diverted shipments. It still needs House approval.
+
+📖 [Read original article](https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china)
+
+---
+
+## 2. Metaplanet Delays Capital Vote After Missing Quorum
+
+**Author:** The Defiant  
+**Published:** 12/20/2026, 1:23:20 PM  
+**Categories:** -  
+
+Advance votes carry over to Dec. 30, when shareholders reconvene to consider a plan to expand capacity for class-share dividends and buybacks.
+
+📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum)
+
+---
+
+## 3. Tornado Cash Net Outflows Hit $118 Million After Warning
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 9:29:35 AM  
@@ -23,7 +47,7 @@ About $369 million remained in Ethereum pools that cannot be patched, even after
 
 ---
 
-## 2. EU Escalates MiCA Cases Against Poland and Romania
+## 4. EU Escalates MiCA Cases Against Poland and Romania
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 8:42:59 AM  
@@ -35,7 +59,7 @@ The European Commission gave both countries two months to address gaps in bankin
 
 ---
 
-## 3. OpenAI’s Astra Fails More Often in Stop-Warning Tests
+## 5. OpenAI’s Astra Fails More Often in Stop-Warning Tests
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 7:05:22 AM  
@@ -47,7 +71,7 @@ GPT-6.3 Astra failed 29.3% of trials where it was supposed to stop, up from 17.4
 
 ---
 
-## 4. OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture
+## 6. OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 1:54:11 AM  
@@ -59,7 +83,7 @@ The preprint addresses the $1 million Millennium Prize problem, but OpenAI’s r
 
 ---
 
-## 5. OpenAI Posts Claimed Proof of a Millennium Prize Problem
+## 7. OpenAI Posts Claimed Proof of a Millennium Prize Problem
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 1:48:21 AM  
@@ -71,7 +95,7 @@ The AI lab released a manuscript and Lean code for the Birch and Swinnerton-Dyer
 
 ---
 
-## 6. Zcash Draft Sets Out Emergency Freeze for Shielded Pools
+## 8. Zcash Draft Sets Out Emergency Freeze for Shielded Pools
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 1:38:57 AM  
@@ -83,7 +107,7 @@ The draft would block deposits, withdrawals and transfers in a frozen pool. No a
 
 ---
 
-## 7. Anthropic to Block Pretraining Research on Next Opus
+## 9. Anthropic to Block Pretraining Research on Next Opus
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 1:13:49 AM  
@@ -95,7 +119,7 @@ The blocks will apply by default even to work on small language models. Claude�
 
 ---
 
-## 8. Hashstone Challenges Waystone on Bitcoin Wallet Choice
+## 10. Hashstone Challenges Waystone on Bitcoin Wallet Choice
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:48:29 AM  
@@ -107,7 +131,7 @@ The early soft-fork proposal adds P-521 to Hashcover while letting wallets use S
 
 ---
 
-## 9. EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit
+## 11. EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:42:43 AM  
@@ -119,7 +143,7 @@ The TON lending protocol says all pool operations remain paused and warns that d
 
 ---
 
-## 10. Velo Halts Bridge With Partner After Unauthorized Transfers
+## 12. Velo Halts Bridge With Partner After Unauthorized Transfers
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:41:18 AM  
@@ -131,7 +155,7 @@ Velo Labs says 829.2 million VELO moved from a partner’s Stellar account. It�
 
 ---
 
-## 11. Solana Opens Public Testnet for Post-Quantum Signing
+## 13. Solana Opens Public Testnet for Post-Quantum Signing
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:39:45 AM  
@@ -143,7 +167,7 @@ Developers can try mixed signatures and 8 KB transactions on Edgenet. Native pos
 
 ---
 
-## 12. Raiffeisen Tests USDC for Corporate Cross-Border Payments
+## 14. Raiffeisen Tests USDC for Corporate Cross-Border Payments
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:32:10 AM  
@@ -155,7 +179,7 @@ In a live pilot with Infobip, the bank sent US dollar-denominated payments from 
 
 ---
 
-## 13. FAA Chief Pushes for AI to Direct High-Altitude Flights: NYT
+## 15. FAA Chief Pushes for AI to Direct High-Altitude Flights: NYT
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:26:54 AM  
