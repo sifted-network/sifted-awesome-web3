@@ -2,16 +2,52 @@
 title: "The Defiant - 2026-12-20"
 date: "2026-12-20"
 source: "The Defiant"
-count: 10
+count: 13
 ---
 
 # The Defiant - 2026-12-20
 
-10 items collected.
+13 items collected.
 
 ---
 
-## 1. OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture
+## 1. Tornado Cash Net Outflows Hit $118 Million After Warning
+
+**Author:** The Defiant  
+**Published:** 12/20/2026, 9:29:35 AM  
+**Categories:** -  
+
+About $369 million remained in Ethereum pools that cannot be patched, even after an Ethereum Foundation researcher urged users to withdraw sooner.
+
+📖 [Read original article](https://thedefiant.io/news/security/tornado-cash-net-outflows-hit-118-million-after-warning)
+
+---
+
+## 2. EU Escalates MiCA Cases Against Poland and Romania
+
+**Author:** The Defiant  
+**Published:** 12/20/2026, 8:42:59 AM  
+**Categories:** -  
+
+The European Commission gave both countries two months to address gaps in banking rules and crypto penalties before it can take the cases to court.
+
+📖 [Read original article](https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania)
+
+---
+
+## 3. OpenAI’s Astra Fails More Often in Stop-Warning Tests
+
+**Author:** The Defiant  
+**Published:** 12/20/2026, 7:05:22 AM  
+**Categories:** -  
+
+GPT-6.3 Astra failed 29.3% of trials where it was supposed to stop, up from 17.4% for its predecessor. It improved when workarounds were allowed.
+
+📖 [Read original article](https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests)
+
+---
+
+## 4. OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 1:54:11 AM  
@@ -23,7 +59,7 @@ The preprint addresses the $1 million Millennium Prize problem, but OpenAI’s r
 
 ---
 
-## 2. OpenAI Posts Claimed Proof of a Millennium Prize Problem
+## 5. OpenAI Posts Claimed Proof of a Millennium Prize Problem
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 1:48:21 AM  
@@ -35,7 +71,7 @@ The AI lab released a manuscript and Lean code for the Birch and Swinnerton-Dyer
 
 ---
 
-## 3. Zcash Draft Sets Out Emergency Freeze for Shielded Pools
+## 6. Zcash Draft Sets Out Emergency Freeze for Shielded Pools
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 1:38:57 AM  
@@ -47,7 +83,7 @@ The draft would block deposits, withdrawals and transfers in a frozen pool. No a
 
 ---
 
-## 4. Anthropic to Block Pretraining Research on Next Opus
+## 7. Anthropic to Block Pretraining Research on Next Opus
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 1:13:49 AM  
@@ -59,7 +95,7 @@ The blocks will apply by default even to work on small language models. Claude�
 
 ---
 
-## 5. Hashstone Challenges Waystone on Bitcoin Wallet Choice
+## 8. Hashstone Challenges Waystone on Bitcoin Wallet Choice
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:48:29 AM  
@@ -71,7 +107,7 @@ The early soft-fork proposal adds P-521 to Hashcover while letting wallets use S
 
 ---
 
-## 6. EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit
+## 9. EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:42:43 AM  
@@ -83,7 +119,7 @@ The TON lending protocol says all pool operations remain paused and warns that d
 
 ---
 
-## 7. Velo Halts Bridge With Partner After Unauthorized Transfers
+## 10. Velo Halts Bridge With Partner After Unauthorized Transfers
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:41:18 AM  
@@ -95,7 +131,7 @@ Velo Labs says 829.2 million VELO moved from a partner’s Stellar account. It�
 
 ---
 
-## 8. Solana Opens Public Testnet for Post-Quantum Signing
+## 11. Solana Opens Public Testnet for Post-Quantum Signing
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:39:45 AM  
@@ -107,7 +143,7 @@ Developers can try mixed signatures and 8 KB transactions on Edgenet. Native pos
 
 ---
 
-## 9. Raiffeisen Tests USDC for Corporate Cross-Border Payments
+## 12. Raiffeisen Tests USDC for Corporate Cross-Border Payments
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:32:10 AM  
@@ -119,7 +155,7 @@ In a live pilot with Infobip, the bank sent US dollar-denominated payments from 
 
 ---
 
-## 10. FAA Chief Pushes for AI to Direct High-Altitude Flights: NYT
+## 13. FAA Chief Pushes for AI to Direct High-Altitude Flights: NYT
 
 **Author:** The Defiant  
 **Published:** 12/20/2026, 12:26:54 AM  
