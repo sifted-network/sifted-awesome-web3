@@ -6,16 +6,16 @@
 
 | Ranking | Project Name | Stars | Forks | Language | Open Issues | Description | Last Commit |
 | ------- | ------------ | ----- | ----- | -------- | ----------- | ----------- | ----------- |
-| 1 | [taiko-mono](https://github.com/taikoxyz/taiko-mono) | 4,548 | 2,297 | Rust | 36 | A based rollup protocol for Ethereum🥁  | 2026-12-19 |
-| 2 | [stacks-core](https://github.com/stacks-network/stacks-core) | 3,060 | 773 | Rust | 458 | The Stacks blockchain implementation | 2026-12-18 |
+| 1 | [taiko-mono](https://github.com/taikoxyz/taiko-mono) | 4,548 | 2,297 | Rust | 36 | A based rollup protocol for Ethereum🥁  | 2026-12-20 |
+| 2 | [stacks-core](https://github.com/stacks-network/stacks-core) | 3,060 | 773 | Rust | 459 | The Stacks blockchain implementation | 2026-12-18 |
 | 3 | [awesome-starknet](https://github.com/keep-starknet-strange/awesome-starknet) | 1,546 | 334 | - | 6 | A curated list of awesome StarkNet resources, libraries, tools and more | 2025-01-06 |
 | 4 | [contribute-to-scroll](https://github.com/scroll-tech/contribute-to-scroll) | 1,016 | 614 | - | 1895 | This repository guides developers wanting to contribute to the Scroll ecosystem. | 2024-03-12 |
 | 5 | [howcryptoworksbook](https://github.com/lawmaster10/howcryptoworksbook) | 903 | 111 | - | 3 | A free, open-source book that explains how crypto actually works. 15 chapters covering Bitcoin, Ethereum, Solana, DeFi, MEV, market structure, custody, stablecoins, governance, quantum resistance, and... | 2026-10-12 |
 | 6 | [starknetbook](https://github.com/starknet-edu/starknetbook) | 827 | 490 | CSS | 0 | Mastering Starknet. By the Starknet community | 2024-06-20 |
-| 7 | [Get-Started-with-Web3](https://github.com/beihaili/Get-Started-with-Web3) | 614 | 63 | JavaScript | 17 | Open-source bilingual AI-native Web3 curriculum: wallets, Bitcoin, Ethereum, DeFi, L2, DAO, smart accounts, llms.txt and MCP | 2026-12-10 |
+| 7 | [Get-Started-with-Web3](https://github.com/beihaili/Get-Started-with-Web3) | 614 | 63 | JavaScript | 17 | Open-source bilingual AI-native Web3 curriculum: wallets, Bitcoin, Ethereum, DeFi, L2, DAO, smart accounts, llms.txt and MCP | 2026-12-20 |
 | 8 | [MAC-Telnet](https://github.com/haakonnessjoen/MAC-Telnet) | 489 | 145 | C | 8 | Open source MAC Telnet client and server for connecting to Mikrotik RouterOS routers and Posix devices using MAC addresses | 2025-09-21 |
 | 9 | [awesome-zkevm](https://github.com/LuozhuZhang/awesome-zkevm) | 469 | 53 | - | 0 | A curated list of awesome zkEVM resources, libraries, tools and more | 2026-09-23 |
-| 10 | [juno](https://github.com/NethermindEth/juno) | 453 | 255 | Go | 19 | Starknet full node designed for peak concurrency and efficiency | 2026-12-18 |
+| 10 | [juno](https://github.com/NethermindEth/juno) | 453 | 256 | Go | 20 | Starknet full node designed for peak concurrency and efficiency | 2026-12-19 |
 | 11 | [db3](https://github.com/dbpunk-labs/db3) | 387 | 43 | Rust | 18 |  a Lightweight, Permanent JSON document database | 2024-07-29 |
 | 12 | [ChainX](https://github.com/chainx-org/ChainX) | 324 | 119 | Rust | 1 | Bitcoin's layer2 smart contract network has already supported WASM and EVM, and is supporting MoveVM  | 2025-12-18 |
 | 13 | [blockchain-roadmap](https://github.com/itublockchain/blockchain-roadmap) | 278 | 39 | - | 0 | Blockchain öğrenme yolculuğunuz için yol haritası | 2024-10-13 |
@@ -44,7 +44,7 @@
 | 36 | [kleros-v2](https://github.com/kleros/kleros-v2) | 83 | 59 | TypeScript | 115 | Kleros arbitration protocol version 2 | 2026-12-15 |
 | 37 | [Layer2-Pivoting-Client](https://github.com/rsmudge/Layer2-Pivoting-Client) | 77 | 35 | C | 0 | A simple client to demonstrate Layer-2 pivoting. Compatible with the simpletun.c server written by Davide Brini. | 2014-10-15 |
 | 38 | [layer2](https://github.com/the-web3/layer2) | 75 | 25 | - | 0 | 最全面的 Layer2 资料汇总 | 2024-09-04 |
-| 39 | [IbisWallet](https://github.com/aeonBTC/IbisWallet) | 75 | 7 | Kotlin | 2 | A self-custody Bitcoin wallet for Android with a focus on customizability, security, and privacy. | 2026-12-12 |
+| 39 | [IbisWallet](https://github.com/aeonBTC/IbisWallet) | 75 | 7 | Kotlin | 1 | A self-custody Bitcoin wallet for Android with a focus on customizability, security, and privacy. | 2026-12-12 |
 | 40 | [Tiramisu](https://github.com/dharma-eng/Tiramisu) | 74 | 2 | TypeScript | 0 | Tiramisu is a "Layer Two" system for scalable token transfers that prioritizes simplicity. | 2023-02-03 |
 | 41 | [entry](https://github.com/laincloud/entry) | 73 | 33 | Go | 0 | Attach to LAIN app container via `lain enter` | 2019-04-25 |
 | 42 | [orbiter-sdk](https://github.com/Orbiter-Finance/orbiter-sdk) | 68 | 44 | TypeScript | 9 | Orbiter-Sdk is a secure and fast Layer2 cross-platform transfer library | 2023-07-10 |
