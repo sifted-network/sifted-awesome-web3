@@ -2,12 +2,12 @@
 title: "The Defiant - 2026-12-17"
 date: "2026-12-17"
 source: "The Defiant"
-count: 11
+count: 8
 ---
 
 # The Defiant - 2026-12-17
 
-11 items collected.
+8 items collected.
 
 ---
 
@@ -104,41 +104,5 @@ Borrowers can move part of a position without changing its mix of collateral and
 The Information reported about 38 million paid licenses at the end of September, up about 15% from June — the slowest quarterly growth since Microsoft began sharing the tally.
 
 📖 [Read original article](https://thedefiant.io/frontier/ai/microsoft-skipped-copilot-seat-count-in-october-earnings)
-
----
-
-## 9. Mercor Says Customers Paused Projects After Security Incident
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 9:07:18 PM  
-**Categories:** -  
-
-CEO Brendan Foody said most of the affected projects could restart as early as this week. He did not identify the customers.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/mercor-says-customers-paused-projects-after-security-incident)
-
----
-
-## 10. Figure Closes Bond Deal Backed by Tokenized Auto Loans
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 9:01:28 PM  
-**Categories:** -  
-
-About $200 million in Agora Data auto loans back the deal, the first on Figure’s shelf to use loans from an outside originator, the company said.
-
-📖 [Read original article](https://thedefiant.io/converge/tradfi-and-fintech/figure-closes-bond-deal-backed-by-tokenized-auto-loans)
-
----
-
-## 11. Claude Brings Voice Dictation to Other Desktop Apps
-
-**Author:** The Defiant  
-**Published:** 12/17/2026, 8:15:58 PM  
-**Categories:** -  
-
-The quick write beta is rolling out on Free, Pro, Max and Ultra plans. On Mac, it requires microphone and Accessibility permissions.
-
-📖 [Read original article](https://thedefiant.io/frontier/ai/claude-brings-voice-dictation-to-other-desktop-apps)
 
 ---
