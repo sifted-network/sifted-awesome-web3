@@ -2,12 +2,12 @@
 title: "Decrypt - 2026-12-17"
 date: "2026-12-17"
 source: "Decrypt"
-count: 9
+count: 7
 ---
 
 # Decrypt - 2026-12-17
 
-9 items collected.
+7 items collected.
 
 ---
 
@@ -92,29 +92,5 @@ Bitcoin just posted its best day in weeks. Crypto traders are still too scared t
 The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.
 
 📖 [Read original article](https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo)
-
----
-
-## 8. Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
-
-**Author:** Jose Antonio Lanz  
-**Published:** 12/17/2026, 4:26:58 PM  
-**Categories:** , , Technology  
-
-Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.
-
-📖 [Read original article](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin)
-
----
-
-## 9. Morning Minute: AI Takes Aim at Bitcoin’s Cryptography
-
-**Author:** Tyler Warner  
-**Published:** 12/17/2026, 3:27:34 PM  
-**Categories:** , Opinion  
-
-Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?
-
-📖 [Read original article](https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography)
 
 ---
